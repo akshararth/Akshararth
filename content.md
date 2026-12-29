@@ -2,332 +2,538 @@
 
 **Home / Logo / Home** · `/`
 
-### 01.01 · Accounting, tax and loan advice in Ahmedabad
+### 01.01 · Financial Strategy. Structured Funding. Business Growth.
 
-Akshararth helps business owners and families keep their accounts in order, prepare for tax deadlines and plan borrowing. Based in Ahmedabad since 2009, we work with you on a single question or ongoing support.
+Akshararth Financial Advisory helps MSMEs, companies, exporters and importers across India plan their funding, prepare proposals and work with lenders.
 
-[Discuss your needs](#page-42) · [How we work](#page-37)
+[Request a funding assessment](#page-42) · [How we work](#page-37)
 
-### 01.02 · What would you like help with?
+### 01.02 · Our core finance solutions
 
-#### Accounting & Advisory
+#### MSME Finance
 
-Get your books up to date, resolve a GST mismatch, prepare for an audit or review monthly performance with a virtual CFO.
+Business loans, working capital, machinery finance, project finance and eligible MSME financing structures.
 
-[Explore accounting services](#page-02)
+[Explore MSME finance](#page-15)
 
-#### Loans & Financing
+#### Corporate Finance
 
-Estimate the cash needed for an order, compare borrowing options for equipment or discuss a property purchase.
+Financing solutions for established companies, expansion, refinancing, project funding and structured requirements.
 
-[Explore financing options](#page-09)
+[Explore corporate finance](#page-11)
 
-### 01.03 · Find your starting point
+#### Project Finance
 
-- [My sales and bank deposits don’t match](#page-03)
-- [I need help with GST or tax returns](#page-05)
-- [I have a new order to fund](#page-12)
-- [I am buying machinery](#page-17)
-- [I am starting a company](#page-07)
-- [I am buying a home](#page-19)
+Financial structuring and proposal assistance for new projects, expansion, modernisation and capacity enhancement.
 
-### 01.04 · When accounting and funding meet
+[Explore project finance](#page-13)
 
-Imagine a manufacturer with rising sales and less cash in the bank. A review of customer balances shows that a new buyer takes an extra month to pay. We can help the owner compare collection dates with supplier payments, then assess whether a working capital review makes sense.
+#### Export Finance
 
-[See how to estimate a cash gap](#page-39)
+Pre-shipment, post-shipment, export working capital, export bills, BG/LC and specialised export-finance structures.
 
-### 01.05 · Can I keep my current accountant?
+[Explore export finance](#page-23)
 
-Yes. Ask us for a second opinion or help with a specific loan proposal. You can also discuss ongoing accounting support if your needs change.
+#### Import Finance
 
-### 01.06 · Are services available outside Gujarat?
+Import LC, machinery import finance, raw-material finance and eligible trade-finance structures.
 
-We can discuss accounting, tax and advisory work across India. Our lending relationships are mainly regional. Tell us your location so we can check which options are relevant.
+[Explore import finance](#page-24)
 
-### 01.07 · Start with one question
+#### EXIM Bank Finance
 
-Share the decision you are facing and any deadline. You do not need to send statements or identity documents to start.
+Assistance in evaluating eligible financing opportunities involving India Exim Bank and other specialised institutions.
 
-[Request a consultation](#page-42)
+[Explore EXIM Bank finance](#page-26)
 
-#### SEO settings
+### 01.03 · What are you planning?
 
-**Title** — Akshararth | Accounting, Tax & Loan Advisory in Ahmedabad  
-**Description** — Akshararth helps business owners and families keep their accounts in order, prepare for tax deadlines and plan borrowing.  
-**Search themes** — accounting services Ahmedabad, GST advisory, business loan consultant Gujarat
+- [Cover the gap between an order and payment](#page-12)
+- [Buy or replace machinery](#page-17)
+- [Arrange a guarantee or letter of credit](#page-28)
+- [Move an existing loan to a new lender](#page-20)
+- [Increase a banking limit](#page-31)
+- [Combine several facilities](#page-14)
+- [View all finance products](#page-09)
 
-## Page 02
+### 01.04 · Before you invest, check which incentives may apply
 
-**Accounting / Accounts & tax / All accounting services** · `/accounting-advisory/`
+A new production line can change your equipment costs, working capital needs and eligibility for support. We review Central and Gujarat schemes alongside the funding plan.
 
-### 02.01 · Accounting and business advisory in Ahmedabad
+[Explore subsidies and incentives](#page-43)
 
-Get help with day-to-day bookkeeping, a specific filing or the financial decisions behind your next stage of growth.
+### 01.05 · Why Akshararth?
 
-### 02.02 · Choose the work you need
+Every business has a different financial cycle. A manufacturer may need machinery finance and working capital. An exporter may need pre-shipment and post-shipment finance. An importer may require import LC and trade finance.
 
-- [Accounting and bookkeeping](#page-03) — Reconcile payments, prepare monthly accounts and track outstanding bills.
-- [Audit and compliance](#page-04) — Organise schedules, evidence and responsibilities before a review.
-- [Tax and GST](#page-05) — Discuss registration, returns, reconciliations and notices.
-- [Virtual CFO](#page-06) — Review margins, cash forecasts and management decisions.
-- [Start-ups and MSMEs](#page-07) — Set up records and reporting from the first invoice.
-- [M&A and SME IPO readiness](#page-08) — Prepare financial information for a transaction.
+We review your cash flow, existing debt, security and repayment capacity before identifying potential lenders.
 
-### 02.03 · One-time review or ongoing support?
+[About Akshararth](#page-36) · [Industries we serve](#page-35) · [Client voices](#page-44)
 
-If you are behind on a filing, start with the period and deadline. If closing the books takes too long every month, tell us how invoices, payments and stock are recorded. We can then agree which tasks stay with your team, which we handle and how you review the work.
+### 01.06 · Funding Indian businesses for global markets
 
-### 02.04 · Already working with an accountant?
+An exporter may need to pay suppliers months before collecting an invoice. An importer may need to pay an overseas supplier before selling the goods. Our trade desk maps the dates and the finance each stage may need.
 
-We can focus on one issue, such as reconciling marketplace sales or preparing projections for a lender. Agree the scope and permissions before sharing records.
+[Trade finance](#page-22) · [MSME export finance](#page-25) · [EXIM Bank finance](#page-26)
 
-[Discuss accounting support](#page-42)
+### 01.07 · Planning your next business investment?
+
+Share your location, the purpose of the funding and the amount you have in mind. Your first funding discussion is free. The lender decides whether to approve a facility.
+
+**[Request a funding assessment](#page-42)**
 
 #### SEO settings
 
-**Title** — Accounting & Business Advisory in Ahmedabad | Akshararth  
-**Description** — Get help with day-to-day bookkeeping, a specific filing or the financial decisions behind your next stage of growth.  
-**Search themes** — outsourced accounting, GST, audit support, CFO services
+**Title** — MSME Loans & Business Finance Advisory | Akshararth  
+**Description** — Akshararth helps businesses across India plan working capital, project funding and export or import finance from its Ahmedabad office.  
+**Search themes** — MSME loan consultant, Business loan consultant, Corporate finance consultant, Business finance consultant India, MSME finance consultant, Loan consultant India, Business loan advisory, Corporate loan consultant, PSU bank loan consultant, Private bank loan consultant, Working capital finance consultant
 
-## Page 03
+## Page 36
 
-**Accounting / Accounts & tax / Bookkeeping** · `/bookkeeping/`
+**About / Our firm / About Akshararth** · `/about/`
 
-### 03.01 · Accounting and bookkeeping for businesses with multiple sales channels
+### 36.01 · About Akshararth Financial Advisory
 
-We help match invoices, collections and expenses so you can see what customers owe and what you need to pay.
+Akshararth Financial Advisory is a business finance and financial advisory firm focused on helping MSMEs, companies, exporters, importers and growing enterprises navigate the Indian financing ecosystem.
 
-### 03.02 · A marketplace settlement is smaller than your sales report
+### 36.02 · Our focus
 
-A seller records ₹1 lakh of orders but receives ₹86,000. Start by separating refunds, platform charges and settlements still in transit. Reconcile each item against the platform report before treating the ₹14,000 difference as an expense.
+Our core focus is business finance, loan structuring, lender coordination and trade-finance advisory.
 
-### 03.03 · What a monthly close can include
+We work across conventional and specialised financing requirements, including PSU banks, private banks, NBFCs, financial institutions and export-import finance channels.
 
-Bank and ledger reconciliations, customer and supplier balances, unresolved entries and a monthly profit and loss summary. We agree the reporting date and review process with your team.
+[Finance products](#page-09) · [Trade finance](#page-22) · [Subsidies & incentives](#page-43)
 
-### 03.04 · What to tell us first
+### 36.03 · How we work with you
 
-Which accounting system do you use, how many channels do you sell through and which month was last reconciled?
+We start with the business behind the numbers. We consider when the money is needed, what will repay it and how a lender will assess the proposal.
 
-[Related service — Virtual CFO](#page-06)
+#### Business Understanding
 
-[Discuss accounting & bookkeeping](#page-42)
+We understand the purpose behind your funding requirement.
 
-#### SEO settings
+#### Financial Analysis
 
-**Title** — Bookkeeping & E-commerce Accounting in Ahmedabad | Akshararth  
-**Description** — We help match invoices, collections and expenses so you can see what customers owe and what you need to pay.  
-**Search themes** — outsourced accounting, virtual bookkeeping, marketplace reconciliation
+We review financial performance, cash flows, existing liabilities, banking behaviour and funding gaps.
 
-## Page 04
+#### Facility Structuring
 
-**Accounting / Accounts & tax / Audit & compliance** · `/audit-compliance/`
+We help identify an appropriate combination of term loan, working capital, BG, LC and other facilities based on the requirement.
 
-### 04.01 · Audit preparation and compliance coordination
+#### Proposal Preparation
 
-Prepare for a financial review with records that trace each balance back to the underlying transactions.
+We assist in presenting the financial and business case in a lender-friendly format.
 
-### 04.02 · Start with the reviewer’s request
+#### Lender Identification
 
-A supplier balance may differ because an invoice was recorded after year-end or a credit note is missing. We help match the ledger to confirmations, identify differences and record what still needs clarification.
+We help identify potentially suitable PSU banks, private banks, NBFCs and other financial institutions.
 
-### 04.03 · Who takes responsibility for each item?
+#### Bank Coordination
 
-We can coordinate schedules, supporting records and an open-items list. For statutory audits, company law or FEMA matters, confirm the required professional, independence and signing responsibilities before engagement.
+We facilitate communication and follow-up during the credit appraisal process.
 
-### 04.04 · What to tell us first
+#### Documentation Coordination
 
-What review is due, which period does it cover and has the reviewer provided a checklist?
+We help coordinate information and documentation requirements between the borrower and lender.
 
-[Related service — Accounting & bookkeeping](#page-03)
+### 36.04 · Our mission
 
-[Discuss audit & compliance](#page-42)
+To Make Business Finance More Structured, Transparent and Understandable.
 
-#### SEO settings
+We explain how lenders review a proposal, how facilities work and what financial information you may need to prepare.
 
-**Title** — Audit Preparation & Compliance Support in Ahmedabad | Akshararth  
-**Description** — Prepare for a financial review with records that trace each balance back to the underlying transactions.  
-**Search themes** — audit readiness, management review, company law, FEMA coordination
+### 36.05 · Our vision
 
-## Page 05
+To Build a Trusted Financial Advisory Platform for Indian Businesses.
 
-**Accounting / Accounts & tax / Taxation & GST** · `/tax-gst/`
+From a small manufacturing unit to an established exporter or corporate enterprise, we aim to become a long-term financial advisory partner for businesses seeking structured growth capital.
 
-### 05.01 · GST, TDS and business tax support
+### 36.06 · For business owners and promoters
 
-Get help organising tax records, reconciling purchases and preparing information for a filing or notice.
+We review your current debt, security, cash flow and growth plans together. A funding discussion can also offer a second perspective on a proposal you already have.
 
-### 05.02 · When purchase records disagree
+### 36.07 · Explore next
 
-A supplier may have issued a credit note while your ledger still shows the original invoice. We help compare dates, invoice references and values, then separate entries that need correction from questions for the supplier.
+[Industries we serve](#page-35) · [Our process](#page-37) · [Client voices](#page-44) · [Funding health check](#page-33)
 
-### 05.03 · Planning a filing or responding to a notice?
-
-For recurring work, agree who supplies data and who reviews the draft. For a notice, identify the issuing authority, period and response date first. Any response depends on the records and applicable requirements.
-
-### 05.04 · What to tell us first
-
-Which filing or notice do you need help with, and what is the deadline? Please leave tax IDs out of the initial message.
-
-[Related service — Audit & compliance](#page-04)
-
-[Discuss taxation & GST](#page-42)
+**[Talk to a financial advisor](#page-42)**
 
 #### SEO settings
 
-**Title** — GST & Tax Advisory in Ahmedabad | Akshararth  
-**Description** — Get help organising tax records, reconciling purchases and preparing information for a filing or notice.  
-**Search themes** — GST registration, GST reconciliation, TDS returns, corporate taxation
+**Title** — About Akshararth Financial Advisory | Ahmedabad  
+**Description** — Meet the Ahmedabad advisory firm that helps MSMEs, companies and exporters structure loan proposals and work with lenders across India.  
+**Search themes** — About Akshararth, About Akshararth Financial Advisory, Akshararth Financial Advisory
 
-## Page 06
+## Page 35
 
-**Accounting / Business advisory / Virtual CFO** · `/virtual-cfo/`
+**About / Our firm / Industries we serve** · `/industries/`
 
-### 06.01 · Virtual CFO services for growing companies
+### 35.01 · Industries we serve
 
-Bring cash forecasts, budgets and margins into the decisions your management team makes every month.
+The same investment can require different facilities depending on how a business buys stock, delivers an order and collects payment.
 
-### 06.02 · Can you afford a second location?
+### 35.02 · Who we work with
 
-Look at the deposit, fit-out cost and payroll before assuming a new branch can support itself. Compare a planned opening with a three-month delay and identify the month with the lowest cash balance.
+#### MSMEs
 
-### 06.03 · What a management review can cover
+For businesses looking for working capital, expansion, machinery or project finance.
 
-Compare actual sales and gross margins with budget, review overdue accounts and assign follow-up actions. For a growing team, the review can also cover financial controls, ownership records and ESOP planning with appropriate specialists.
+#### Established Companies
 
-### 06.04 · What to tell us first
+For businesses seeking refinancing, enhancement, project finance or structured funding.
 
-Which decision is coming up, and what reports do you currently use to make it?
+#### Exporters
 
-[Related service — Business finance](#page-10)
+For businesses requiring pre-shipment, post-shipment and trade-finance solutions.
 
-[Discuss virtual CFO](#page-42)
+#### Importers
 
-#### SEO settings
+For businesses importing machinery, raw materials, equipment or other eligible goods.
 
-**Title** — Virtual CFO Services in Ahmedabad | Akshararth  
-**Description** — Bring cash forecasts, budgets and margins into the decisions your management team makes every month.  
-**Search themes** — financial controller, management reporting, budgeting and cash flow
+#### Manufacturers
 
-## Page 07
+For capacity expansion, machinery, working capital and project finance.
 
-**Accounting / Business advisory / Start-up & MSME advisory** · `/startup-advisory/`
+#### Traders
 
-### 07.01 · Accounting and advisory for start-ups and MSMEs
+For working capital, LC, BG and import/export finance.
 
-Set up financial records that your founders, accountant and future funding partners can understand.
+#### Start-ups & Growing Businesses
 
-### 07.02 · Before the first invoice
+For eligible businesses with a credible business model and appropriate financial structure.
 
-Map how you will bill, collect money, pay vendors and approve expenses. Identify who maintains the records and which registration questions need specialist review. Establish a simple filing calendar with a named owner.
+#### Corporate Groups
 
-### 07.03 · Preparing for your first funding conversation
+For larger and more complex financing requirements.
 
-Separate founder contributions, customer receipts and borrowing. Compare monthly spending with available cash. If an investor asks about ownership or valuation, reconcile the share records and explain the assumptions behind forecasts.
+### 35.03 · Finance by industry
 
-### 07.04 · What to tell us first
+| Industry | Typical funding discussion |
+| --- | --- |
+| Manufacturing | Plant expansion, machinery, working capital, project finance and trade finance. |
+| Engineering | Capex, working capital, BG/LC and project execution finance. |
+| Chemicals & Pharmaceuticals | Expansion, machinery, working capital, import/export finance and project finance. |
+| Textiles | Working capital, machinery, expansion, export finance and trade facilities. |
+| Ceramics | Plant & machinery, working capital, raw-material finance, import finance and export finance. |
+| Food Processing | Plant expansion, machinery, working capital and project finance. |
+| Trading | Working capital, LC, BG, import finance and trade facilities. |
+| Construction & Infrastructure | Term loans, BG, LC, project finance and working-capital facilities. |
+| Education | Eligible institutional/project finance and other permissible banking facilities, subject to the Trust's legal authority, applicable regulations and lender policy. |
+| Healthcare | Equipment finance, expansion finance, working capital and project finance. |
+| Export-Oriented Enterprises | Pre-shipment, post-shipment, export working capital, trade finance and specialised export-finance solutions. |
+| Exporters & Importers | Specialised trade-finance and cross-border funding. |
 
-Are you setting up, starting sales or preparing to raise funds?
+### 35.04 · Other sectors
 
-[Related service — MSME loans](#page-15)
+We also work with businesses in packaging, plastics, garments, auto components, logistics, technology, professional services and renewable energy. Tell us about your order cycle or project timeline.
 
-[Discuss start-ups & MSMEs](#page-42)
+### 35.05 · Explore next
 
-#### SEO settings
+[Finance products](#page-09) · [Working capital](#page-12) · [Project finance](#page-13) · [Subsidies & incentives](#page-43) · [Trade finance](#page-22)
 
-**Title** — Start-up & MSME Advisory in Ahmedabad | Akshararth  
-**Description** — Set up financial records that your founders, accountant and future funding partners can understand.  
-**Search themes** — business setup, founder reporting, seed valuation preparation
-
-## Page 08
-
-**Accounting / Business advisory / M&A and SME IPOs** · `/transaction-advisory/`
-
-### 08.01 · Prepare your financial records for a sale, merger or SME IPO
-
-Organise the information a buyer, investor or appointed intermediary needs to understand the business.
-
-### 08.02 · What explains a change in earnings?
-
-An unusually large order or one-time expense can change the picture for a single year. Reconcile the reported result to the underlying ledger and document the reason for each adjustment. Keep historical results distinct from forecasts.
-
-### 08.03 · Prepare for due diligence
-
-Assign responsibility for financial statements, debt records, ownership information and material agreements. Track requests, dates and approved recipients. Confirm which formal valuation, legal or issue-management tasks belong to appointed specialists.
-
-### 08.04 · Preparing for a merger or acquisition
-
-A buyer may ask how much revenue depends on a handful of customers. Reconcile sales by customer to the financial statements and flag contracts that are due for renewal. Keep a record of what has been shared, with whom and when.
-
-### 08.05 · Preparing for an SME IPO
-
-Start with a reporting calendar and an inventory of financial records. Compare historical accounts, shareholding records and management reports. Identify unexplained differences for review with your appointed intermediaries before preparing the next set of documents.
-
-### 08.06 · What to tell us first
-
-What transaction is being considered and what information has already been requested?
-
-[Related service — Virtual CFO](#page-06)
-
-[Discuss M&A and SME IPO readiness](#page-42)
+**[Discuss my industry](#page-42)**
 
 #### SEO settings
 
-**Title** — M&A and SME IPO Readiness in Ahmedabad | Akshararth  
-**Description** — Organise the information a buyer, investor or appointed intermediary needs to understand the business.  
-**Search themes** — transaction due diligence, business valuation preparation, SME IPO advisory
+**Title** — Industries We Serve | Akshararth Financial Advisory  
+**Description** — Explore funding needs by industry, from equipment for manufacturers and stock for traders to cash flow between export orders and payment.  
+**Search themes** — Industries we serve, Akshararth Financial Advisory
+
+## Page 37
+
+**About / Our firm / Our process** · `/process/`
+
+### 37.01 · From requirement to financing
+
+We help prepare the proposal and coordinate with lenders. You decide where to apply, and the lender makes the credit decision.
+
+### 37.02 · Understand
+
+We understand your business, financial requirement and funding objective.
+
+### 37.03 · Analyse
+
+We review available financial and business information.
+
+### 37.04 · Structure
+
+We help identify potential facility structures appropriate to the requirement.
+
+### 37.05 · Prepare
+
+We coordinate preparation of relevant financial and proposal documents.
+
+### 37.06 · Identify Lenders
+
+We evaluate potentially suitable lenders based on the case.
+
+### 37.07 · Submit
+
+The proposal is submitted to the selected lender or lenders, subject to client approval.
+
+### 37.08 · Coordinate
+
+We assist with communication, queries and follow-up during appraisal.
+
+### 37.09 · Sanction
+
+The lender independently evaluates and decides the proposal.
+
+### 37.10 · Documentation
+
+We assist in coordinating the documentation process.
+
+### 37.11 · Disbursement
+
+We assist with coordination toward completion of lender conditions and disbursement.
+
+**[Start a funding discussion](#page-42)**
+
+#### SEO settings
+
+**Title** — Business Loan Advisory Process | Akshararth  
+**Description** — Follow the ten stages of a funding proposal, from reviewing your business and selecting lenders to documentation and disbursement.  
+**Search themes** — Our process, From requirement to financing, Akshararth Financial Advisory
+
+## Page 44
+
+**About / Our firm / Client voices** · `/client-voices/`
+
+### 44.01 · Client voices
+
+Explore 15 illustrative stories about the funding challenges businesses face and the support we aim to provide.
+
+### 44.02 · What matters to businesses
+
+#### Business Understanding
+
+We take time to understand the business behind the numbers.
+
+#### Financial Structuring
+
+We look at the requirement as a complete financial structure.
+
+#### Bankability
+
+We focus on making the proposal clear, organised and financially understandable.
+
+#### Funding Strategy
+
+We consider the purpose, timing, repayment capacity and broader business requirements.
+
+#### Documentation
+
+We help bring the relevant financial and supporting information together.
+
+#### Long-Term Perspective
+
+Today's funding requirement can be connected to tomorrow's growth plan.
+
+### 44.03 · Illustrative experiences
+
+#### They looked beyond the loan amount.
+
+Managing Director — Manufacturing Company
+
+“We initially approached Akshararth with a straightforward funding requirement. Instead of immediately discussing a loan amount, their team first understood our business cycle, existing liabilities, working-capital requirement and expansion plans. That changed the way we looked at our funding requirement. We received a much clearer picture of how our financing could be structured.”
+
+**What mattered most** — Understanding the business before discussing the funding.
+
+#### Our numbers finally told a clear story.
+
+Director — Engineering Company
+
+“Our financial statements contained all the information, but we were struggling to present our business properly to a lender. Akshararth helped us organise the financial information, projections and funding requirement into a much clearer proposal. The biggest value for us was not simply documentation—it was learning how to present our business from a lender’s perspective.”
+
+**What mattered most** — Financial analysis and proposal presentation.
+
+#### Takeover was only one part of the requirement.
+
+Promoter — MSME Manufacturing Business
+
+“We were looking at taking over an existing facility and also needed additional funding for expansion. Akshararth helped us look at the requirement as a complete structure rather than treating the takeover and enhancement separately. That gave us a much clearer funding roadmap.”
+
+**What mattered most** — Takeover + enhancement + expansion planning.
+
+#### They helped us understand our actual working-capital requirement.
+
+CFO — Trading & Manufacturing Business
+
+“We knew that we needed additional working capital, but we were not sure how much funding was appropriate or how to explain the requirement. Akshararth helped us analyse our receivables, inventory, creditors and operating cycle. The discussion became much more meaningful once the requirement was connected to the actual business cycle.”
+
+**What mattered most** — Working-capital analysis.
+
+#### The project was bigger than just arranging a term loan.
+
+Promoter — New Manufacturing Project
+
+“Our initial focus was on arranging project finance. During the discussion, Akshararth helped us look at the entire project—project cost, promoter contribution, term funding, working capital, projections and potential government incentives. That broader approach helped us think about the project more systematically.”
+
+**What mattered most** — Integrated project and funding planning.
+
+#### Export finance was completely new territory for us.
+
+Director — Export Company
+
+“We understood our export business very well, but export finance was a different subject for us. Akshararth explained the funding requirements at different stages of the export cycle and helped us understand the relationship between orders, procurement, shipment, receivables and finance.”
+
+**What mattered most** — Export finance understanding and structuring.
+
+#### They didn't simply tell us to apply for a loan.
+
+Business Owner — MSME
+
+“What impressed us was the initial discussion. Instead of asking only how much money we wanted, Akshararth asked why we needed it, how the funds would be used, what our existing obligations were and how the business would repay the proposed funding. It felt more like financial advisory than a conventional loan consultancy.”
+
+**What mattered most** — Requirement-first advisory.
+
+#### We needed a second perspective before proceeding.
+
+Director — Corporate Business
+
+“We already had a proposed funding structure, but before proceeding we wanted another professional perspective. Akshararth reviewed the requirement from a broader business and financial perspective and helped us identify areas that deserved further consideration before moving ahead.”
+
+**What mattered most** — Independent second-opinion perspective.
+
+#### Documentation became much more organised.
+
+Partner — Manufacturing Enterprise
+
+“Our biggest problem was not the business—it was getting the entire financial and supporting documentation organised properly. Akshararth helped us understand what information was required and how the proposal should be structured. The process became much more systematic.”
+
+**What mattered most** — Documentation and proposal readiness.
+
+#### They helped us think beyond today's funding.
+
+Promoter — Growing MSME
+
+“We approached Akshararth for our immediate funding requirement. The discussion also covered our next stage of growth, possible enhancement requirements and how our financial position could be prepared for future funding. That long-term approach was valuable to us.”
+
+**What mattered most** — Funding roadmap and future planning.
+
+#### Government incentives were part of the project discussion.
+
+Director — Industrial Project
+
+“We were concentrating mainly on project finance. Akshararth also encouraged us to examine potentially applicable government incentives and subsidies along with the project structure. This made us look at the project economics more comprehensively.”
+
+**What mattered most** — Finance + subsidy/incentive assessment.
+
+#### They understood the difference between a requirement and a bankable proposal.
+
+Managing Partner — MSME Group
+
+“Having a funding requirement is one thing; presenting it as a properly structured business proposal is another. Akshararth helped us bridge that gap by looking at our business, financials, existing facilities and proposed requirement together.”
+
+**What mattered most** — Bankability and financial presentation.
+
+#### The conversation was practical, not complicated.
+
+Entrepreneur — Gujarat
+
+“Financial terminology can become confusing very quickly. What we appreciated was the effort to explain the requirement in practical terms and connect the numbers with our actual business. That made the financial discussion much easier for us.”
+
+**What mattered most** — Clear and practical financial communication.
+
+#### They asked the questions we hadn't thought about.
+
+Promoter — Industrial Business
+
+“We came with a clear idea of how much funding we wanted. The discussion made us revisit the purpose, timing, repayment structure, working capital and supporting documentation. Some of the questions were exactly the ones we had not considered before.”
+
+**What mattered most** — Structured financial questioning.
+
+#### Our relationship became more than one funding transaction.
+
+Director — Growing Business
+
+“What started as a funding discussion gradually became a broader financial advisory relationship. We now look at funding, expansion, working capital, banking requirements and future plans in a more structured way.”
+
+**What mattered most** — Long-term financial relationship.
+
+### 44.04 · Your next funding discussion
+
+“A funding requirement is only the beginning. The right structure, the right preparation and the right financial story can make the difference in how a business approaches the funding process.”
+
+Akshararth Financial Advisory
+
+### 44.05 · Explore next
+
+[Our process](#page-37) · [Funding health check](#page-33) · [Subsidies & incentives](#page-43)
+
+**[Talk to an advisor](#page-42)**
+
+#### SEO settings
+
+**Title** — Business Funding Examples | Akshararth Client Voices  
+**Description** — Explore 15 illustrative stories about the funding challenges businesses face and the support we aim to provide.  
+**Search themes** — Client voices, Akshararth Financial Advisory
 
 ## Page 09
 
-**Loans / Borrowing options / All loan options** · `/loans/`
+**Funding / Business finance / Finance products** · `/loans/`
 
-### 09.01 · Loans and financing for businesses and families
+### 09.01 · Business finance products
 
-Choose what you need to pay for. We help you estimate the gap, review existing commitments and prepare for a lender discussion.
+We help businesses identify, structure and pursue the right financing solutions across PSU Banks, Private Banks, NBFCs, Financial Institutions and specialised trade-finance institutions.
 
-### 09.02 · What are you planning?
+### 09.02 · Choose a facility
 
-- [Buy stock or manage collections](#page-12) — Cash credit, overdraft and receivables.
-- [Expand a business](#page-10) — Corporate funding, project costs and structured finance.
-- [Finance an MSME or start-up](#page-15) — Business loans and eligible guarantee options.
-- [Buy equipment](#page-17) — Machinery costs, installation and potential leasing questions.
-- [Import, export or pay suppliers](#page-22) — Trade credit, shipment schedules and [supply chain finance](#page-27).
-- [Bid for a contract](#page-28) — Bank guarantees and letters of credit.
-- [Borrow against a property](#page-18) or [buy a home](#page-19).
-- [Review existing debt](#page-20) — Refinancing and consolidation.
+- [MSME Business Loans](#page-15)
+- [Corporate Finance](#page-11)
+- [Working Capital Finance](#page-12)
+- [Term Loans](#page-16)
+- [Project Finance](#page-13)
+- [Bank Guarantee Facilities](#page-29)
+- [Letter of Credit Facilities](#page-30)
+- [Export Finance](#page-23)
+- [Import Finance](#page-24)
+- [Pre-Shipment Finance](#page-23)
+- [Post-Shipment Finance](#page-23)
+- [Trade Finance](#page-22)
+- [EXIM Bank-related financing assistance](#page-26)
+- [Loan Takeover & Refinancing](#page-20)
+- [Enhancement of Existing Facilities](#page-31)
+- [Structured Business Finance](#page-14)
+- [Machinery & Equipment Finance](#page-17)
+- [Commercial Property / LAP Finance](#page-18)
+- [Fund-Based & Non-Fund-Based Facilities](#page-28)
 
-### 09.03 · Before you apply
+### 09.03 · Plan the proposal
 
-Tell us your city, the purpose of the borrowing and when the first payment is due. We review the likely facility, discuss [lender selection](#page-32) and help organise the proposal. Our financing relationships are concentrated in Gujarat. Availability elsewhere depends on the case.
+Before choosing a product, compare the use of funds, payment dates and repayment schedule. We can help you assess the options and prepare a proposal.
 
-### 09.04 · How do I compare repayments?
+[Funding health check](#page-33) · [CMA & project reports](#page-34) · [PSU & private banks](#page-32) · [Our process](#page-37)
 
-For an asset purchase, review the [term loan example](#page-16). For a recurring gap, compare the cost and available drawing capacity of your operating limits. A [credit assessment](#page-33) can identify missing information before submission.
+### 09.04 · Other support
 
-Akshararth advises and coordinates. Only the lender can sanction or disburse funds.
+[CGTMSE & credit support](#page-21) · [Subsidies & incentives](#page-43) · [Industries we serve](#page-35) · [FAQs](#page-41)
 
-[Discuss a financing requirement](#page-42)
+### 09.05 · Who decides?
+
+Funding is subject to lender eligibility, appraisal, documentation, security requirements and applicable regulatory guidelines.
+
+### 09.06 · Explore next
+
+[Business finance](#page-10) · [Trade finance](#page-22) · [Knowledge centre](#page-38)
+
+**[Discuss a funding requirement](#page-42)**
 
 #### SEO settings
 
-**Title** — Business Loans & Financing in Ahmedabad | Akshararth  
-**Description** — Compare business loans, working capital, trade finance and home loan options with Akshararth in Ahmedabad. See what to prepare for a lender discussion.  
-**Search themes** — MSME loan, trade finance, home loan advisory
+**Title** — Business Loan & Trade Finance Options | Akshararth  
+**Description** — Compare 19 funding options for your business, including term loans, working capital, bank guarantees and export finance. See what a proposal needs.  
+**Search themes** — Finance products, Business finance products, Akshararth Financial Advisory
 
 ## Page 15
 
-**Loans / Borrowing options / MSME loans** · `/msme-loans/`
+**Funding / Business finance / MSME finance** · `/msme-loans/`
 
-### 15.01 · MSME loan consultancy for small and growing businesses
+### 15.01 · MSME loans and business finance
 
-An order that doubles monthly sales can put pressure on a small business long before the first invoice is paid. We help micro, small and medium enterprises separate one-time expansion costs from the recurring cash needed to deliver orders.
+A new unit may need a term loan for equipment. An established manufacturer might need more cash credit to handle a larger order. We help match the facility to the stage of the business.
 
-### 15.02 · Build a funding estimate from the order book
-
-Start with confirmed quantities, supplier advances and expected collection dates. Deduct customer advances and allow for existing stock that can be used. Then check whether the current cash credit limit has room for the balance during your busiest weeks.
-
-### 15.03 · MSME facilities we can review
+### 15.02 · Finance for MSMEs
 
 - MSME Term Loans
 - Working Capital Limits
@@ -348,37 +554,202 @@ Start with confirmed quantities, supplier advances and expected collection dates
 - Export Finance
 - Import Finance
 
-### 15.04 · An MSME loan file for a growing workshop
+### 15.03 · How much finance is appropriate?
 
-A workshop adding a second shift may have enough machines but need money for wages and materials. Compare its last three production runs with the proposed order. Note units produced, material cost per unit, supplier terms and days taken to collect. These details help explain the size and timing of the additional requirement.
+Whether you are considering ₹50 lakh, ₹2 crore, ₹10 crore or ₹50 crore, start with the actual cost and the cash available to repay it. These amounts are examples.
 
-### 15.05 · Opening a second unit?
+We review the purpose, cash flow, repayment schedule and available security before outlining a possible structure.
 
-Prepare separate estimates for equipment, installation and the first few operating months. Keep projected sales from the new unit separate from established revenue. This lets a lender see what the existing business can support if commissioning takes longer than planned.
+### 15.04 · Support for eligible enterprises
 
-### 15.06 · Can a new enterprise request a review?
+Eligible Micro and Small Enterprises may be able to access credit facilities supported by applicable credit guarantee mechanisms.
 
-Yes. Where trading history is limited, bring the promoters’ experience, supplier quotations, available contribution and evidence of potential demand. We can identify gaps before you approach a lender. Eligibility varies by institution.
+CGTMSE coverage is not the same as guaranteed loan approval.
 
-### 15.07 · What documents should an MSME organise first?
+[CGTMSE & credit support](#page-21) · [Subsidies & incentives](#page-43)
 
-Start with business registration details, available financial statements, current bank facilities and evidence of the proposed purchase or order. Keep projected sales separate from completed invoices. The final list depends on the lender.
+### 15.05 · Selling overseas?
 
-### 15.08 · Explore next
+Export growth can create significant working-capital requirements.
 
-[Business loans](#page-09) · [Working capital](#page-12) · [Machinery finance](#page-17) · [CGTMSE](#page-21) · [CMA & project reports](#page-34)
+[MSME export finance](#page-25) · [Export finance](#page-23) · [EXIM Bank finance](#page-26)
 
-**[Discuss an MSME loan](#page-42)**
+### 15.06 · Explore next
+
+[Working capital](#page-12) · [Machinery loans](#page-17) · [Project finance](#page-13) · [Funding health check](#page-33)
+
+**[Request a funding assessment](#page-42)**
 
 #### SEO settings
 
-**Title** — MSME Loan Consultant in India – Business Expansion Loans  
-**Description** — Plan an MSME business loan for new machinery, stock, receivables or an additional unit. Learn what to prepare for a lender discussion.  
-**Search themes** — MSME Loan Consultant in India, MSME business loan, small business finance, MSME expansion loan, MSME loan documents
+**Title** — MSME Loan Consultant in India | Akshararth  
+**Description** — Plan MSME working capital, machinery loans and expansion funding. Learn how Akshararth reviews cash flow and helps prepare a business loan proposal.  
+**Search themes** — MSME loan consultant India, MSME business loan, MSME finance consultant, MSME working capital loan, business expansion loan, MSME term loan, machinery loan for MSME, MSME project finance, business finance consultant
+
+## Page 11
+
+**Funding / Business finance / Corporate finance** · `/corporate-finance/`
+
+### 11.01 · Corporate finance advisory
+
+We assist established enterprises and corporate borrowers in evaluating financing structures aligned with their business requirements and financial position.
+
+### 11.02 · Funding for established businesses
+
+- Corporate Term Loans
+- Working Capital Finance
+- Project Finance
+- Capex Finance
+- Debt Refinancing
+- Loan Takeover
+- Enhancement of Existing Facilities
+- Structured Debt
+- Equipment Finance
+- Commercial Property Finance
+- Bank Guarantees
+- Letters of Credit
+- Export Finance
+- Import Finance
+- Trade Finance
+- Overseas/Export-oriented financing avenues
+
+### 11.03 · How we structure a proposal
+
+We review the balance sheet, cash flow, project cost and available security together. We then compare them with the requirements of potential lenders.
+
+Our role is to help the borrower understand the financing requirement, structure the proposal and coordinate with appropriate lenders.
+
+### 11.04 · Combining facilities
+
+A capacity expansion may call for equipment funding, additional working capital and a bank guarantee for a new contract. The amount and timing of each need can differ.
+
+[Structured finance](#page-14) · [Bank guarantees & LCs](#page-28)
+
+### 11.05 · Explore next
+
+[Project finance](#page-13) · [Loan takeover & refinancing](#page-20) · [Loan enhancement](#page-31) · [PSU & private banks](#page-32)
+
+**[Request a funding assessment](#page-42)**
+
+#### SEO settings
+
+**Title** — Corporate Finance Advisory in India | Akshararth  
+**Description** — Plan funding for company expansion, refinancing and new projects. Explore how term loans, working capital and bank guarantees can work together.  
+**Search themes** — corporate finance consultant India, corporate loan consultant, corporate funding consultant, project finance consultant, corporate working capital, business funding consultant, structured finance India
+
+## Page 12
+
+**Funding / Business finance / Working capital** · `/working-capital/`
+
+### 12.01 · Working capital finance
+
+A profitable business can still face a working-capital shortage. A gap can open when suppliers need payment before customers settle their invoices.
+
+### 12.02 · When cash is needed
+
+- Purchase of raw materials
+- Inventory requirements
+- Receivables funding
+- Operating expenses
+- Production cycles
+- Order execution
+- Export orders
+- Seasonal working-capital requirements
+- Business expansion
+- Current asset funding
+
+### 12.03 · Facilities to consider
+
+- Cash Credit
+- Overdraft
+- Working Capital Demand Loan
+- Export Packing Credit
+- Post-Shipment Finance
+- Bill Discounting
+- Receivables Finance
+- Other eligible working-capital structures
+
+The final facility, limit, margin, security and pricing remain subject to the concerned lender's appraisal and applicable norms.
+
+### 12.04 · Estimate your cash gap
+
+List the payments due for each order and the dates of expected receipts. Include customer advances, supplier credit and any facilities you already use. Check what happens if a buyer pays late.
+
+[Working capital vs term loan](#page-39) · [Export order example](#page-40)
+
+### 12.05 · Explore next
+
+[Term loans](#page-16) · [Loan enhancement](#page-31) · [Export finance](#page-23) · [Supply chain finance](#page-27)
+
+**[Review my working capital](#page-42)**
+
+#### SEO settings
+
+**Title** — Working Capital Finance for Businesses | Akshararth  
+**Description** — Estimate the funding gap between paying suppliers and collecting invoices. Compare cash credit, overdrafts and other working capital options.  
+**Search themes** — Working capital, Working capital finance, Akshararth Financial Advisory
+
+## Page 13
+
+**Funding / Business finance / Project finance** · `/project-finance/`
+
+### 13.01 · Project finance and term loans
+
+We help plan the cost, funding mix and repayment schedule for new projects, modernisation, expansion and diversification.
+
+### 13.02 · Projects we support
+
+- New Project Finance
+- Expansion Projects
+- Modernisation
+- Diversification
+- Capacity Expansion
+- Plant & Machinery
+- Technology Upgradation
+- Infrastructure
+- Commercial Projects
+- Renewable Energy Projects
+- Export-oriented Projects
+
+### 13.03 · What goes into the proposal
+
+- Project Cost Assessment
+- Means of Finance
+- Promoter Contribution
+- Financial Projections
+- Cash Flow Analysis
+- Debt Servicing Analysis
+- Repayment Structure
+- CMA / Financial Data
+- Project Report / DPR
+- Sensitivity Analysis
+- Security Structure
+
+### 13.04 · Planning a new unit
+
+A project budget needs to cover installation and the cash required before the first sales arrive. We can evaluate potential incentives alongside promoter funds, a term loan and working capital.
+
+[Subsidies & incentives](#page-43) · [Machinery loans](#page-17) · [Working capital](#page-12)
+
+### 13.05 · Testing the repayment plan
+
+We review projected cash flow, debt service coverage and the effect of delays or higher costs. The lender independently assesses project viability and proposed security.
+
+### 13.06 · Explore next
+
+[Term loans](#page-16) · [CMA & project reports](#page-34) · [Working capital vs term loan](#page-39) · [Structured finance](#page-14)
+
+**[Discuss my project](#page-42)**
+
+#### SEO settings
+
+**Title** — Project Finance Advisory for New Units | Akshararth  
+**Description** — Plan project costs, loan amounts and repayments for a new unit, plant expansion or modernisation. See what goes into a lender proposal.  
+**Search themes** — Project finance, Project finance and term loans, Akshararth Financial Advisory
 
 ## Page 16
 
-**Loans / Borrowing options / Term loans** · `/term-loans/`
+**Funding / Business finance / Term loans** · `/term-loans/`
 
 ### 16.01 · Business term loans for expansion and fixed assets
 
@@ -417,27 +788,19 @@ A single equipment purchase may be supported by a quotation and operating estima
 
 #### SEO settings
 
-**Title** — Business Term Loan Advisory in India – Akshararth  
+**Title** — Business Term Loans for Expansion | Akshararth  
 **Description** — Plan a term loan for equipment, premises improvements or expansion. Compare repayment schedules with expected business cash flow.  
 **Search themes** — business term loan consultant, term loan for business expansion, term loan repayment, capex loan
 
 ## Page 17
 
-**Loans / Borrowing options / Machinery loans** · `/machinery-finance/`
+**Funding / Business finance / Machinery loans** · `/machinery-finance/`
 
-### 17.01 · Machinery finance from supplier advance to production
+### 17.01 · Machinery and equipment finance
 
-The machine price is only part of the cash needed to start production. We help manufacturers and service businesses estimate what must be paid at order, delivery, installation and acceptance, and when the asset can begin earning income.
+Buying a machine involves more than a supplier quotation. Delivery, installation, trial production and first collections all affect the funding schedule.
 
-### 17.02 · Compare quotations on a common basis
-
-Check whether freight, tooling, installation, operator training and testing are included. Identify any site modifications and utility upgrades. Separate costs the lender may finance from amounts the business expects to fund itself.
-
-### 17.03 · Measure the expected benefit
-
-A replacement machine may reduce scrap or downtime without increasing sales. A new line may increase output only after customer approval. Show the expected savings or orders behind the investment and test a slower start.
-
-### 17.04 · Equipment purchases we can review
+### 17.02 · Equipment and investment needs
 
 - New Plant & Machinery
 - Imported Machinery
@@ -452,47 +815,39 @@ A replacement machine may reduce scrap or downtime without increasing sales. A n
 - Pollution-control equipment
 - Quality-control equipment
 
-### 17.05 · Compare replacement and expansion proposals
+### 17.03 · Imported machinery
 
-For replacement equipment, bring repair bills, downtime records and current scrap costs. For an additional line, bring expected orders, utilisation assumptions and labour requirements. A replacement can improve cash generation through lower costs even if sales remain unchanged.
+The supplier may require a deposit or letter of credit. We review payment terms and the time between shipment and commissioning.
 
-### 17.06 · Will the equipment loan cover additional stock?
+[Import finance](#page-24) · [Letters of credit](#page-30)
 
-Confirm the permitted end use with the lender. Estimate the extra material, wages and receivables needed for higher output separately so the first production run has a clear source of cash.
+### 17.04 · Expansion and modernisation
 
-### 17.07 · Is a supplier discount worth paying early?
+We help evaluate whether the proposed investment may qualify under applicable schemes.
 
-Compare the discount with the cost of bringing payment forward and the cash left for normal operations. Check the quote validity, delivery obligation and refund terms before making a commitment.
+[Subsidies & incentives](#page-43) · [Project finance](#page-13)
 
-### 17.08 · Explore next
+### 17.05 · Explore next
 
-[Business loans](#page-09) · [Project finance](#page-13) · [Import finance](#page-24) · [Working capital](#page-12)
+[Term loans](#page-16) · [Working capital vs term loan](#page-39) · [Working capital](#page-12)
 
-**[Review a machinery quotation](#page-42)**
+**[Plan an equipment purchase](#page-42)**
 
 #### SEO settings
 
-**Title** — Machinery & Equipment Finance for Indian Businesses  
-**Description** — Plan equipment finance for a new production line, replacement machinery or imported plant. Estimate installation costs and the first operating cycle.  
-**Search themes** — Machinery & Equipment Finance for Indian Businesses, plant and machinery loan, equipment finance, manufacturing expansion finance
+**Title** — Machinery & Equipment Finance | Akshararth  
+**Description** — Plan finance for new or imported machinery, including delivery, installation and trial runs. Match repayments to expected production and sales.  
+**Search themes** — Machinery loans, Machinery and equipment finance, Akshararth Financial Advisory
 
 ## Page 18
 
-**Loans / Borrowing options / Loan against property** · `/loan-against-property/`
+**Funding / Business finance / Loan against property** · `/loan-against-property/`
 
-### 18.01 · Loan against property for business purposes
+### 18.01 · Commercial property and LAP finance
 
-If you plan to raise funds against an existing property, start with the business purpose and the cash available for repayments. A property valuation alone cannot establish what the business can afford to borrow.
+A loan against property (LAP) can support permitted business purposes. We help borrowers explore options against eligible commercial, residential or industrial property.
 
-### 18.02 · Identify the property and existing commitments
-
-Record the owner, property type, present use and any outstanding borrowing secured against it. Where the owner and borrower differ, flag the relationship early. The lender will need to confirm acceptable ownership, title, valuation and security arrangements.
-
-### 18.03 · Compare repayment with operating cash
-
-For an expansion, estimate when additional receipts will begin. For debt consolidation, compare the full remaining cost and term of the existing facilities with the proposed repayment schedule. A lower monthly instalment over a longer period can increase total payments.
-
-### 18.04 · Potential uses subject to approval
+### 18.02 · Potential uses
 
 - Business expansion
 - Debt consolidation
@@ -501,77 +856,245 @@ For an expansion, estimate when additional receipts will begin. For debt consoli
 - Property-related business requirements
 - Other permitted purposes
 
-### 18.05 · Separate property ownership from borrowing purpose
+### 18.03 · What the lender reviews
 
-A company may use a warehouse owned by one of its promoters. Record who holds title, who will borrow and who receives the operating income. Confirm with the lender and legal adviser which parties would have obligations under the proposed security documents.
+The lender checks title, valuation, repayment capacity and proposed end use. The acceptable security and loan-to-value ratio depend on the lender’s policy.
 
-### 18.06 · Is mortgaging a property risk-free?
+### 18.04 · Explore next
 
-No. A secured loan puts the pledged property at risk if repayment obligations are not met. Review the proposed security documents and default provisions with a qualified adviser before signing.
+[Term loans](#page-16) · [Working capital](#page-12) · [Loan takeover & refinancing](#page-20) · [Funding health check](#page-33)
 
-### 18.07 · Buying a property or borrowing against one?
-
-A purchase involves a seller, acquisition cost and completion date. A loan against an existing asset starts with ownership and the proposed business use of funds. Identify which transaction you are planning before collecting documents.
-
-### 18.08 · Explore next
-
-[Business loans](#page-09) · [Project finance](#page-13) · [Loan takeover](#page-20) · [Credit assessment](#page-33)
-
-**[Discuss property-backed funding](#page-42)**
+**[Discuss property-backed finance](#page-42)**
 
 #### SEO settings
 
-**Title** — Business Loan Against Property – LAP Advisory in India  
-**Description** — Explore a business loan against commercial, industrial or residential property. Prepare ownership, existing charge and repayment details.  
-**Search themes** — Business Loan Against Property, loan against commercial property, business LAP, industrial property loan
+**Title** — Loan Against Property for Business | Akshararth  
+**Description** — Explore business funding against commercial, industrial or residential property. See how lenders review the property and repayment capacity.  
+**Search themes** — Loan against property, Commercial property and LAP finance, Akshararth Financial Advisory
 
-## Page 19
+## Page 43
 
-**Loans / Borrowing options / Home & personal loans** · `/home-personal-loans/`
+**Funding / Funding options / Subsidies & incentives** · `/subsidies-incentives/`
 
-### 19.01 · Discuss a home purchase or personal loan
+### 43.01 · Government subsidy and incentive advisory
 
-We help individuals and families organise borrowing questions before approaching a lender.
+We help businesses evaluate Central and Gujarat Government support for new projects, expansion, modernisation and exports. Start by checking eligibility and deadlines before committing to an investment.
 
-### 19.02 · Buying a home
+### 43.02 · Subsidy and incentive assessment
 
-Start with the purchase price, funds available for the purchase and payment milestones. List other household commitments and check which costs you would have to meet separately. If you already own a property and need business funding, explore a loan against property instead.
+We assist MSMEs, corporates, manufacturers, exporters, importers, startups, new projects and expanding businesses in evaluating applicable government support schemes.
 
-### 19.03 · Comparing personal loan offers
+| Profile | What we review |
+| --- | --- |
+| Business Profile | Industry, Constitution, MSME Status, Location |
+| Investment Profile | Land, Building, Plant & Machinery, Technology, Expansion |
+| Financial Profile | Project Cost, Promoter Contribution, Bank Finance, Working Capital |
+| Operational Profile | Employment, Production, Capacity, Turnover |
+| Trade Profile | Domestic Sales, Export, Import, International Operations |
+| Project Profile | New Unit, Expansion, Modernisation, Diversification, Relocation |
 
-Compare repayment dates, total amount payable, charges and early closure conditions on the same borrowed amount. The lender decides eligibility, documentation, pricing and approval.
+Based on the available information, we help identify potentially relevant incentive categories for further evaluation.
 
-### 19.04 · What to tell us first
+### 43.03 · Central Government incentives
 
-Are you buying a property or covering a personal expense? Share your city and approximate timing only.
+Businesses may be eligible for various Central Government support programmes depending upon their industry, size, location, investment and activities.
 
-[Related service — Property finance](#page-18)
+- MSME development
+- Capital investment
+- Technology upgradation
+- Plant & machinery
+- Quality certification
+- Research & development
+- Innovation
+- Employment generation
+- Skill development
+- Export promotion
+- Manufacturing
+- Food processing
+- Renewable energy
+- Infrastructure
+- Startups and entrepreneurship
+- Sector-specific incentives
+- Credit-linked support
+- Interest-related assistance
+- Credit guarantee-related support
+- Reimbursement-based incentives
+- Customs/duty-related benefits, where applicable
+- Other eligible Central Government programmes
 
-[Discuss home & personal loans](#page-42)
+Scheme availability, eligibility and benefits are subject to the applicable government notification, guidelines, implementing authority and prevailing conditions.
+
+Explore the government’s [myScheme portal](https://www.myscheme.gov.in/) for current programmes.
+
+### 43.04 · Gujarat Government incentives
+
+For businesses operating or investing in Gujarat, we evaluate applicable Gujarat Government industrial incentives, MSME support programmes and sector-specific benefits.
+
+- New industrial projects
+- Expansion projects
+- Diversification
+- Modernisation
+- Plant & machinery investment
+- Manufacturing projects
+- MSME incentives
+- Employment-related incentives
+- Interest assistance
+- Capital investment support
+- Infrastructure-related incentives
+- Power/electricity-related incentives
+- Stamp duty and registration-related benefits
+- Quality and certification support
+- Technology-related incentives
+- Export-oriented projects
+- Sector-specific incentives
+- Location-based incentives
+- Other applicable State Government support
+
+Check the relevant notifications with the [Industries Commissionerate, Gujarat](https://ic.gujarat.gov.in/) for current terms and application dates.
+
+### 43.05 · New projects and bank finance
+
+We consider promoter contribution, the term loan, working capital and potential incentives together. Compare project cash flows with and without a benefit, including the time until a possible reimbursement.
+
+Our team can help incorporate eligible incentive considerations into the broader project-finance planning process.
+
+[Project finance](#page-13) · [Working capital](#page-12) · [Machinery loans](#page-17)
+
+### 43.06 · Expansion and modernisation
+
+An existing business may be eligible when investing in these areas.
+
+- Capacity expansion
+- New machinery
+- Technology upgrade
+- Modernisation
+- Diversification
+- New production lines
+- New manufacturing facilities
+- Energy-efficiency investments
+- Quality improvement
+- Export expansion
+
+We help evaluate whether the proposed investment may qualify under applicable schemes.
+
+### 43.07 · Sector and trade support
+
+Government incentives often differ by industry and project characteristics.
+
+- Chemicals
+- Ceramics
+- Engineering
+- Pharmaceuticals
+- Textiles
+- Food Processing
+- Packaging
+- Auto & Auto Components
+- Renewable Energy
+- Electronics
+- Plastics
+- Industrial Manufacturing
+- Construction-related industries
+- Healthcare
+- Education
+- Logistics
+- Export-oriented businesses
+- Other eligible sectors
+
+#### Exports and imports
+
+We can review support for export promotion, duties, trade facilitation, infrastructure, market development, equipment and technology. These checks can accompany a trade finance review.
+
+#### Who can approach us?
+
+MSMEs, corporate groups, new entrepreneurs, existing manufacturers, exporters and import-dependent businesses can request an initial assessment.
+
+### 43.08 · How we work
+
+| Step | Advisory support |
+| --- | --- |
+| 01 · Understand | We understand your business, project, investment and objectives. |
+| 02 · Profile | We prepare a preliminary business/project incentive profile. |
+| 03 · Identify | We identify potentially relevant Central and State Government schemes. |
+| 04 · Verify | We review applicable eligibility criteria and scheme conditions. |
+| 05 · Structure | We evaluate the incentive along with project cost, funding and financing requirements. |
+| 06 · Prepare | We assist with relevant financial and supporting documentation. |
+| 07 · Apply | We assist with the applicable application and submission process. |
+| 08 · Coordinate | We support clarification and follow-up requirements. |
+| 09 · Claim | Where applicable, we assist with understanding the claim/reimbursement process. |
+
+### 43.09 · Documents and applications
+
+Documentation requirements vary from scheme to scheme.
+
+- Company/firm constitution documents
+- PAN
+- GST
+- Udyam/MSME registration
+- Project report
+- Detailed Project Report
+- Fixed asset details
+- Machinery quotations
+- Invoices
+- Bank sanction letters
+- Financial statements
+- ITR
+- GST returns
+- Land documents
+- Building documents
+- Pollution/environmental approvals
+- Factory/industrial approvals
+- Employment details
+- Production details
+- Investment evidence
+- Export documents
+- Other scheme-specific documents
+
+This is a preparation list. Do not attach these documents to the initial enquiry.
+
+### 43.10 · After approval
+
+A scheme may require evidence that investment, production, employment and other conditions have been met. We help identify the claim and reporting steps.
+
+- Investment conditions
+- Commercial production requirements
+- Documentation
+- Asset verification
+- Employment conditions
+- Production requirements
+- Periodic reporting
+- Claim submission
+- Reimbursement procedures
+- Compliance requirements
+
+### 43.11 · Important conditions
+
+Government subsidies, incentives, reimbursements, concessions and other benefits are subject to the applicable Central or State Government policy, scheme guidelines, eligibility conditions, notifications, implementing authority, application timelines, documentation, verification and approval.
+
+Akshararth Financial Advisory provides advisory, assessment, documentation and coordination support and does not represent that any particular subsidy, incentive or government benefit will necessarily be available, sanctioned or disbursed.
+
+Eligibility and benefits should be confirmed against the applicable official scheme/policy before making investment or financial decisions.
+
+### 43.12 · Explore next
+
+[Project finance](#page-13) · [Machinery loans](#page-17) · [CGTMSE & credit support](#page-21) · [Trade finance](#page-22)
+
+**[Request a subsidy assessment](#page-42)**
 
 #### SEO settings
 
-**Title** — Home & Personal Loan Advisory in Ahmedabad | Akshararth  
-**Description** — We help individuals and families organise borrowing questions before approaching a lender.  
-**Search themes** — home purchase finance, individual borrowing, family loan enquiry
+**Title** — Gujarat & Central Government Subsidies | Akshararth  
+**Description** — Check potential incentives for new units, machinery and expansion in Gujarat. Explore eligibility, application timing, documents and claim support.  
+**Search themes** — Gujarat industrial incentives, Central Government subsidy assessment, MSME subsidy advisory
 
 ## Page 20
 
-**Loans / Loan support / Takeover & refinancing** · `/loan-takeover/`
+**Funding / Funding options / Loan takeover & refinancing** · `/loan-takeover/`
 
-### 20.01 · Business loan takeover and refinancing advisory
+### 20.01 · Loan takeover and refinancing
 
-A lower quoted interest rate is only one part of a refinancing decision. We compare the current arrangement with the proposed facility over the same period, including what it would cost to move and how the transition could affect operations.
+Businesses sometimes find that their existing banking arrangement no longer matches their current requirements.
 
-### 20.02 · Compare the full cost of moving
-
-Ask for the outstanding balance, closure terms, proposed fees, valuation expenses and new repayment schedule. If estimated savings are ₹10,000 a month and switching costs are ₹1.2 lakh, a simple break-even estimate is 12 months, assuming constant savings and ignoring the time value of money.
-
-### 20.03 · Protect continuity during a takeover
-
-List security documents, outstanding guarantees, open LCs and payroll dates. Ask both institutions how they expect to coordinate settlement and release. Build the sequence around dates when the business needs access to funds.
-
-### 20.04 · Refinancing routes to compare
+### 20.02 · Options to evaluate
 
 - Loan Takeover
 - Bank-to-Bank Takeover
@@ -582,118 +1105,456 @@ List security documents, outstanding guarantees, open LCs and payroll dates. Ask
 - Facility Enhancement
 - Interest-cost restructuring
 - Security restructuring
+- Consolidation of eligible facilities
 
-### 20.05 · Build a transition checklist
+### 20.03 · When to reconsider borrowing
 
-Ask the existing lender for the outstanding amount on a proposed settlement date. Identify who holds original security documents, which charges remain registered and which direct debits will need attention. Ask the incoming lender to confirm the order of settlement and release in writing.
+- Expansion in business size
+- Increased working-capital requirement
+- Need for additional banking limits
+- Change in business strategy
+- Existing facility structure no longer matching cash flows
+- Requirement for additional non-fund-based limits
+- Desire to evaluate alternative banking relationships
 
-### 20.06 · Can the new bank increase my limit too?
+### 20.04 · Takeover with enhancement
 
-You can request both. Explain the amount needed to close existing facilities separately from the additional amount required for growth. Each element requires appraisal.
+A business with ₹10 crore in borrowing and a further ₹5 crore expansion requirement may need a takeover and an increased limit. We review the combined need and repayment capacity before approaching a lender.
 
-### 20.07 · What if the business expects to repay early?
+Any takeover or refinancing remains subject to the new lender's credit appraisal and existing lender closure requirements.
 
-Compare the costs over the period you realistically expect to keep the loan. A refinancing option that breaks even in twelve months may offer little benefit if the business expects to settle in six.
+[Loan enhancement](#page-31) · [Structured finance](#page-14)
 
-### 20.08 · Explore next
+### 20.05 · Explore next
 
-[Business loans](#page-09) · [Limit enhancement](#page-31) · [Lender selection](#page-32) · [Structured finance](#page-14)
+[Working capital](#page-12) · [Term loans](#page-16) · [PSU & private banks](#page-32) · [Funding health check](#page-33)
 
-**[Compare refinancing options](#page-42)**
+**[Request a funding assessment](#page-42)**
 
 #### SEO settings
 
-**Title** — Business Loan Takeover & Refinancing in India  
-**Description** — Compare your current business loan with a potential takeover. Review total costs, repayment dates, security release and continuity of limits.  
-**Search themes** — Business Loan Takeover & Refinancing in India, business loan balance transfer, bank loan takeover, debt refinancing, NBFC refinance
+**Title** — Business Loan Takeover & Refinancing | Akshararth  
+**Description** — Compare the costs and terms of moving an existing business loan to another lender. Review refinancing and requests for a higher limit together.  
+**Search themes** — business loan takeover, loan takeover consultant, bank loan takeover, NBFC loan takeover, loan refinancing consultant, business loan refinancing, loan enhancement consultant, PSU bank loan takeover
+
+## Page 31
+
+**Funding / Funding options / Loan enhancement** · `/limit-enhancement/`
+
+### 31.01 · Loan and limit enhancement
+
+Your business has grown. Has your banking limit kept pace? We review the additional finance needed and the evidence for a higher limit.
+
+### 31.02 · Reasons for an increase
+
+- Sales growth
+- Order book
+- Receivable cycle
+- Inventory
+- Capacity expansion
+- New machinery
+- Export growth
+- Increased project size
+- Increased BG/LC requirement
+
+### 31.03 · Limits we can review
+
+- CC Enhancement
+- OD Enhancement
+- Term Loan Enhancement
+- BG Enhancement
+- LC Enhancement
+- Export Limit Enhancement
+- Project Finance Enhancement
+
+### 31.04 · What to prepare
+
+Bring a summary of existing limits and utilisation, the latest order book, sales trends, receivable dates and any new investment. Lenders decide whether to approve a change.
+
+### 31.05 · Explore next
+
+[Loan takeover & refinancing](#page-20) · [Working capital](#page-12) · [Bank guarantees & LCs](#page-28) · [Funding health check](#page-33)
+
+**[Review my existing limit](#page-42)**
+
+#### SEO settings
+
+**Title** — Working Capital & Loan Limit Enhancement | Akshararth  
+**Description** — Is your existing bank limit keeping pace with sales? See what to prepare when requesting more cash credit, working capital or trade facilities.  
+**Search themes** — Loan enhancement, Loan and limit enhancement, Akshararth Financial Advisory
+
+## Page 14
+
+**Funding / Funding options / Structured finance** · `/structured-finance/`
+
+### 14.01 · Structured business finance
+
+A single investment can involve several facilities. We help align their amounts, payment dates and sources of repayment.
+
+### 14.02 · When a combination may help
+
+- Complex cash-flow cycles
+- Multiple existing lenders
+- Takeover + enhancement
+- Project + working capital
+- Export + import requirements
+- High-value machinery acquisition
+- Multiple security assets
+- Promoter contribution planning
+- Existing debt restructuring
+- Business expansion
+
+### 14.03 · Illustrative funding combinations
+
+| Situation | What to assess |
+| --- | --- |
+| Takeover and enhancement | ₹10 crore of existing borrowing and an additional ₹5 crore requirement. |
+| Project and working capital | A ₹25 crore project and ₹5 crore for the operating cycle. |
+| Exports and imports | Imported materials, production costs and collection on an export order. |
+| Term loan, guarantee and LC | Capital expenditure, contract execution and supplier payments. |
+
+### 14.04 · How the pieces fit
+
+Our approach is to understand the underlying economics of the transaction before identifying potential financing structures.
+
+These illustrations do not represent sanctioned amounts or an offer of finance.
+
+### 14.05 · Explore next
+
+[Corporate finance](#page-11) · [Project finance](#page-13) · [Trade finance](#page-22) · [Subsidies & incentives](#page-43)
+
+**[Discuss a combined requirement](#page-42)**
+
+#### SEO settings
+
+**Title** — Structured Business Finance | Akshararth  
+**Description** — See how term loans, working capital and trade facilities can fit one investment plan. Explore examples of matching borrowing to payment dates.  
+**Search themes** — Structured finance, Structured business finance, Akshararth Financial Advisory
 
 ## Page 21
 
-**Loans / Loan support / CGTMSE guidance** · `/cgtmse/`
+**Funding / Funding options / CGTMSE & credit support** · `/cgtmse/`
 
-### 21.01 · CGTMSE credit guarantee guidance for micro and small enterprises
+### 21.01 · CGTMSE and MSME credit support
 
-If your enterprise needs credit and has limited collateral, you may want to ask whether the proposed facility can be considered under a credit guarantee scheme. CGTMSE provides guarantee support to eligible lending institutions. The business applies for credit through a member lender.
+Eligible Micro and Small Enterprises may be able to access credit facilities backed by applicable credit guarantee mechanisms.
 
-### 21.02 · What the business prepares
+### 21.02 · What a guarantee covers
 
-Describe the activity, proposed use of funds and expected repayment source. Bring registration information, available financial records, existing sanctions and quotations or orders supporting the amount requested. We help organise these details for the discussion.
+The Ministry of MSME and SIDBI established the Credit Guarantee Fund Trust for Micro and Small Enterprises. An eligible lender may consider guarantee cover for a qualifying facility under the applicable scheme.
 
-### 21.03 · What to ask the member lender
+### 21.03 · How we help
 
-Ask whether the enterprise and facility qualify under the current scheme, what security and contribution are required, which fees apply and how the lender handles cover. Confirm the terms for your case before including them in a business plan.
+- Preliminary eligibility assessment
+- Understanding the financing requirement
+- Proposal structuring
+- Financial information preparation
+- Lender identification
+- Coordination with the lending institution
+- Documentation coordination
 
-### 21.04 · How the guarantee request moves forward
+### 21.04 · Who makes the decision?
 
-The micro or small enterprise approaches a member lending institution for credit. The institution assesses the proposal and handles the guarantee process for eligible facilities. Prepare questions about fees, security, coverage and repayment alongside your business plan.
+CGTMSE coverage is not the same as guaranteed loan approval.
 
-### 21.05 · Does guarantee cover remove the repayment obligation?
+The lending institution independently evaluates the borrower and determines whether the facility can be sanctioned under the applicable framework.
 
-No. The borrower remains responsible for repayment under the loan terms. Cover is subject to scheme conditions and the lender’s assessment. Akshararth cannot issue a guarantee or promise a collateral-free sanction.
+Check the [current CGTMSE guidance](https://www.cgtmse.in/) with the member lending institution before applying.
 
-### 21.06 · Where should I check the process?
+### 21.05 · Explore next
 
-Use the [official CGTMSE borrower process](https://www.cgtmse.in/Default/ViewFile/?id=1749476328671_Credit+Guarantee+Coverage+Process+for+MSEs.pdf&path=Page) and confirm current conditions with the member institution. A preliminary discussion cannot establish a right to coverage.
+[MSME finance](#page-15) · [PSU & private banks](#page-32) · [CMA & project reports](#page-34) · [Subsidies & incentives](#page-43)
 
-### 21.07 · Explore next
-
-[Business loans](#page-09) · [MSME loans](#page-15) · [Credit assessment](#page-33) · [CMA & project reports](#page-34)
-
-**[Prepare for a CGTMSE discussion](#page-42)**
+**[Discuss credit guarantee eligibility](#page-42)**
 
 #### SEO settings
 
-**Title** — CGTMSE Loan Advisory for Micro & Small Enterprises  
-**Description** — Understand the role of a member lender in CGTMSE-backed credit and prepare your micro or small enterprise for an eligibility discussion.  
-**Search themes** — CGTMSE Loan Advisory for Micro & Small Enterprises, CGTMSE scheme guidance, MSE credit guarantee, collateral free loan eligibility
+**Title** — CGTMSE Credit Guarantee Advisory for MSMEs | Akshararth  
+**Description** — Understand what a CGTMSE guarantee may cover for eligible micro and small enterprises, how to prepare a proposal and who makes the credit decision.  
+**Search themes** — CGTMSE & credit support, CGTMSE and MSME credit support, Akshararth Financial Advisory
+
+## Page 10
+
+**Funding / Funding options / Business finance** · `/finance/`
+
+### 10.01 · Business finance advisory
+
+Start with what the business needs to pay for, when payment falls due and how the business expects to repay the borrowing.
+
+### 10.02 · What the business needs
+
+| Business situation | Facilities to discuss |
+| --- | --- |
+| Shortfall before invoices are paid | [Working capital](#page-12), [Supply chain finance](#page-27) |
+| Equipment or expansion | [Machinery loans](#page-17), [Term loans](#page-16), [Project finance](#page-13) |
+| Tender or supplier contract | [Bank guarantees](#page-29), [Letters of credit](#page-30) |
+| Cross-border order | [Export finance](#page-23), [Import finance](#page-24), [EXIM Bank finance](#page-26) |
+| Existing debt and new limits | [Loan takeover & refinancing](#page-20), [Loan enhancement](#page-31), [Structured finance](#page-14) |
+
+### 10.03 · What lenders look at
+
+A lender evaluates the business model, cash flow, repayment capacity, banking conduct, leverage, security, promoter profile, industry, transaction structure and several other parameters.
+
+We therefore focus on financial structuring and proposal readiness, not just submitting an application.
+
+### 10.04 · Which lender might fit?
+
+We work across conventional and specialised financing requirements, including PSU banks, private banks, NBFCs, financial institutions and export-import finance channels.
+
+[PSU & private banks](#page-32)
+
+### 10.05 · Explore next
+
+[Finance products](#page-09) · [Funding health check](#page-33) · [CMA & project reports](#page-34) · [Subsidies & incentives](#page-43)
+
+**[Request a funding assessment](#page-42)**
+
+#### SEO settings
+
+**Title** — Business Finance Advisory in Ahmedabad | Akshararth  
+**Description** — Discuss your funding needs with Akshararth in Ahmedabad. Review the purpose, timing and repayment plan before choosing a lender or facility.  
+**Search themes** — Business finance, Business finance advisory, Akshararth Financial Advisory
+
+## Page 28
+
+**Funding / Working with lenders / Bank guarantees & LCs** · `/banking-solutions/`
+
+### 28.01 · Bank guarantees and letters of credit
+
+Guarantees and letters of credit can support contracts and purchases without an immediate cash advance. We help you compare the obligation, amount and dates involved.
+
+### 28.02 · Bank guarantees
+
+- Performance Guarantees
+- Financial Guarantees
+- Advance Payment Guarantees
+- Tender / Bid Guarantees
+- Contract-related Guarantees
+- Other permissible BG structures
+
+[Bank guarantees](#page-29)
+
+### 28.03 · Letters of credit
+
+- Inland LC
+- Import LC
+- Export LC-related facilities
+- Usance LC
+- Sight LC
+- Trade-related non-fund-based facilities
+
+[Letters of credit](#page-30)
+
+### 28.04 · Combining funded and non-funded limits
+
+A company may need working capital to execute a contract, a guarantee for performance and an LC for materials. We review the timing, margins and exposure across all three.
+
+### 28.05 · Explore next
+
+[Working capital](#page-12) · [Trade finance](#page-22) · [Loan enhancement](#page-31)
+
+**[Discuss BG and LC limits](#page-42)**
+
+#### SEO settings
+
+**Title** — Bank Guarantees vs Letters of Credit | Akshararth  
+**Description** — Compare bank guarantees and letters of credit for contracts and purchases. Plan how these facilities fit alongside your working capital limits.  
+**Search themes** — Bank guarantees & LCs, Bank guarantees and letters of credit, Akshararth Financial Advisory
+
+## Page 29
+
+**Funding / Working with lenders / Bank guarantees** · `/bank-guarantees/`
+
+### 29.01 · Bank guarantees
+
+A contract may require a bank undertaking in favour of the buyer or project owner. We help identify what the guarantee must cover and when it can be released.
+
+### 29.02 · Types of guarantee
+
+- Performance Guarantees
+- Financial Guarantees
+- Advance Payment Guarantees
+- Tender / Bid Guarantees
+- Contract-related Guarantees
+- Other permissible BG structures
+
+### 29.03 · What to check
+
+Review the tender or contract, beneficiary name, required wording, guarantee amount, validity and claim period. The issuing bank assesses the wording, security and margin before issue.
+
+### 29.04 · Explore next
+
+[Bank guarantees & LCs](#page-28) · [Letters of credit](#page-30) · [Loan enhancement](#page-31)
+
+**[Discuss a bank guarantee](#page-42)**
+
+#### SEO settings
+
+**Title** — Bank Guarantee Advisory for Businesses | Akshararth  
+**Description** — Explore bid, performance and advance payment guarantees. Check contract wording, the guarantee amount, validity and claim period before applying.  
+**Search themes** — Bank guarantees, Akshararth Financial Advisory
+
+## Page 30
+
+**Funding / Working with lenders / Letters of credit** · `/letters-of-credit/`
+
+### 30.01 · Letters of credit
+
+A letter of credit (LC) sets out the documents a seller must present to receive payment under the bank’s undertaking. The terms need to match the commercial agreement.
+
+### 30.02 · Facilities to explore
+
+- Inland LC
+- Import LC
+- Export LC-related facilities
+- Usance LC
+- Sight LC
+- Trade-related non-fund-based facilities
+
+### 30.03 · Sight or usance?
+
+A sight LC provides for payment against a compliant presentation. A usance LC provides for payment at a future date set by the credit. Consider the payment date alongside delivery, inventory and customer collections.
+
+### 30.04 · Prepare for a discussion
+
+Bring the supplier’s terms, expected shipment date, currency, invoice amount, planned payment date and required documents.
+
+### 30.05 · Explore next
+
+[Bank guarantees & LCs](#page-28) · [Import finance](#page-24) · [Export finance](#page-23)
+
+**[Discuss a letter of credit](#page-42)**
+
+#### SEO settings
+
+**Title** — Sight & Usance Letters of Credit | Akshararth  
+**Description** — Compare sight and usance letters of credit for domestic and international purchases. Review payment dates, trade documents and supplier terms.  
+**Search themes** — Letters of credit, Akshararth Financial Advisory
+
+## Page 32
+
+**Funding / Working with lenders / PSU & private banks** · `/lender-selection/`
+
+### 32.01 · PSU banks, private banks and other lenders
+
+We help businesses compare public sector banks, private banks, NBFCs, financial institutions and specialised trade finance channels.
+
+### 32.02 · How lenders differ
+
+- Credit policies
+- Industry preferences
+- Security requirements
+- Financial parameters
+- Pricing structures
+- Documentation requirements
+- Exposure limits
+- Turnaround processes
+
+### 32.03 · Selecting a lender
+
+We consider your industry, existing banking relationships, proposed facility and financial profile. We seek your approval before submitting the proposal.
+
+We do not represent that any lender will approve a particular proposal or that a particular lender will necessarily provide the lowest cost of finance.
+
+### 32.04 · Explore next
+
+[Funding health check](#page-33) · [CMA & project reports](#page-34) · [EXIM Bank finance](#page-26) · [Our process](#page-37)
+
+**[Discuss banking options](#page-42)**
+
+#### SEO settings
+
+**Title** — Choosing a Business Lender in India | Akshararth  
+**Description** — Compare public sector banks, private banks, NBFCs and specialised lenders for your funding requirement, business profile and repayment cycle.  
+**Search themes** — PSU & private banks, PSU banks, private banks and other lenders, Akshararth Financial Advisory
 
 ## Page 33
 
-**Loans / Loan support / Credit assessment** · `/credit-assessment/`
+**Funding / Working with lenders / Funding health check** · `/credit-assessment/`
 
-### 33.01 · Business credit assessment before a loan application
+### 33.01 · Free business funding health check
 
-A readiness review asks whether the amount, purpose and repayment plan in your application agree with your business records. We examine financial performance alongside how the business actually uses its banking facilities.
+Understand your financing position before approaching a bank. An initial discussion covers the purpose, timing and affordability of the proposed borrowing.
 
-### 33.02 · Follow the cash behind the profit
+### 33.02 · What we review
 
-Sales can rise while collections slow down. Compare reported earnings with money held in stock and receivables, then account for scheduled repayments. We look for periods when a profitable business may still have limited cash available for debt service.
+#### Business profile
 
-### 33.03 · Put financial ratios in context
+- Promoter background
+- Business vintage
+- Industry
+- Turnover
+- Profitability
+- Banking conduct
 
-Debt service coverage compares cash available for debt payments with the payments due. The current ratio compares current assets with current liabilities. We review the underlying figures and ask how much stock can sell and when customers are likely to pay. Lender calculations can differ.
+#### Financial profile
 
-### 33.04 · Identify the questions a lender may ask
+- Net worth
+- Debt-equity
+- Current ratio
+- DSCR
+- TOL/TNW
+- EBITDA
+- Cash flow
+- Working-capital cycle
 
-Compare the last completed year with current trading. If revenue increased but operating cash fell, identify whether stock, credit sales or overdue invoices absorbed the difference. If a one-off gain improved earnings, show operating results separately so repayment projections have a clear basis.
+#### Banking profile
 
-### 33.05 · Will this give me a bank credit rating?
+- Existing limits
+- Utilisation
+- Repayment history
+- Security
+- Existing lenders
+- Proposed enhancement
 
-No. The review helps identify evidence to collect, assumptions to test and questions to resolve. A lender conducts its own credit assessment and may use a different methodology.
+#### Funding profile
 
-### 33.06 · What should I take away from a review?
+- Requirement
+- Purpose
+- Amount
+- Tenure
+- Repayment capacity
+- Security availability
+- Proposed structure
 
-A useful review distinguishes figures supported by records, estimates that need testing and documents still to be collected. This gives the promoter and accountant a practical list of next steps before submission.
+### 33.03 · The first discussion
 
-### 33.07 · Explore next
+- Business Type
+- Location
+- Annual Turnover
+- Existing Loans
+- Required Funding
+- Purpose of Funding
+- Export/Import Activity
+- Available Security
+- Existing Bank
+- Approximate Funding Timeline
 
-[CMA & project reports](#page-34) · [Working capital](#page-12) · [Lender selection](#page-32)
+### 33.04 · What you take away
 
-**[Request a readiness review](#page-42)**
+We discuss how much funding the business may need, how it could repay it and which structures merit a closer look. We also flag gaps in your proposal and documents.
+
+An enquiry does not guarantee loan approval.
+
+### 33.05 · Explore next
+
+[CMA & project reports](#page-34) · [Our process](#page-37) · [PSU & private banks](#page-32)
+
+**[Request a free funding assessment](#page-42)**
 
 #### SEO settings
 
-**Title** — Business Credit Assessment – Loan Readiness Review  
-**Description** — Review cash flow, debt servicing, borrowing limits and proposal gaps before you approach a bank for business finance.  
-**Search themes** — Business Credit Assessment, loan eligibility review, cash flow assessment, DSCR analysis, business credit profile
+**Title** — Free Business Funding Health Check | Akshararth  
+**Description** — Request an initial review of cash flow, existing borrowing and proposed funding. Find out what to prepare before approaching a bank.  
+**Search themes** — Funding health check, Free business funding health check, Akshararth Financial Advisory
 
 ## Page 34
 
-**Loans / Loan support / CMA & project reports** · `/credit-proposals/`
+**Funding / Working with lenders / CMA & project reports** · `/credit-proposals/`
 
-### 34.01 · CMA data and project reports for bank loans
+### 34.01 · CMA data and credit proposals
 
-A bank proposal should make it possible to trace a requested amount back to actual orders, costs and cash flows. We help organise historical results, estimates and projections so that each figure has a clear basis.
+We organise business information, financial statements and projections into a proposal that a lender can assess.
 
 ### 34.02 · Documents we can help prepare
 
@@ -713,430 +1574,165 @@ A bank proposal should make it possible to trace a requested amount back to actu
 - Sensitivity Analysis
 - Repayment Analysis
 
-### 34.03 · Check the proposal across documents
+### 34.03 · Financial information that fits together
 
-If the project report assumes production begins in October, the sales forecast should reflect the time needed to manufacture, dispatch and collect. Check that borrowing in the proposed balance sheet agrees with the repayment schedule and that interest appears in the forecast.
+Project costs, promoter funds, borrowing and repayment assumptions should agree across the detailed project report, cash flow and Credit Monitoring Arrangement (CMA) data. We check consistency and identify figures that need an explanation.
 
-### 34.04 · When is CMA data useful?
+### 34.04 · Sharing information
 
-Credit Monitoring Arrangement (CMA) data brings financial statements and projections into the format requested by a lender. For working capital, check that projected sales, stock and collection periods agree with the operating cycle described in the proposal.
+Start with a short description. Please leave identity documents, account numbers and statements out of the enquiry form. Confirm a suitable channel before sharing records.
 
-### 34.05 · What belongs in a detailed project report?
+### 34.05 · Explore next
 
-Explain the product, market, promoter experience, capacity and implementation schedule. Connect quotations to project costs, then reconcile total costs with promoter funds, proposed debt and other confirmed sources. Show when production and collections begin.
-
-### 34.06 · What if two versions of a forecast disagree?
-
-Keep the dated versions and identify what changed. A revised machinery price or delayed start should flow through the funding requirement, cash forecast and repayment analysis before submission.
-
-### 34.07 · Can a lender ask for a revised forecast?
-
-Yes. Keep the earlier version, date the revision and explain what changed. A short note linking the revision to an updated quote or confirmed order helps everyone review the same assumptions.
-
-### 34.08 · Explore next
-
-[Credit assessment](#page-33) · [Project finance](#page-13) · [MSME loans](#page-15)
+[Project finance](#page-13) · [Funding health check](#page-33) · [Our process](#page-37)
 
 **[Discuss proposal preparation](#page-42)**
 
 #### SEO settings
 
-**Title** — CMA Data & Project Reports for Bank Loan Proposals  
-**Description** — Prepare consistent CMA data, detailed project reports, financial forecasts and credit notes for working capital or project loan discussions.  
-**Search themes** — CMA Data & Project Reports for Bank Loan Proposals, CMA data for bank loan, detailed project report, financial projections, bank proposal preparation
-
-## Page 10
-
-**Finance / Business finance / Finance overview** · `/finance/`
-
-### 10.01 · Plan business finance around your cash flow
-
-A busy factory can run short of cash even when its order book is full. Materials arrive before invoices go out, and the next batch may start before the last customer pays. At Akshararth, we help Indian businesses put those dates and amounts into a funding plan.
-
-### 10.02 · How we build your financing plan
-
-**First, separate investment from operations.** A new plant needs equipment and installation money. It also needs materials and payroll before the first customer pays. We estimate each separately so the same amount of cash is never assigned to two jobs.
-
-**Next, find the month under most pressure.** We compare expected receipts, committed expenditure and existing repayments. Where revenue depends on a new contract, we also examine what happens if it starts later than planned.
-
-**Then, prepare the lender discussion.** We connect each proposed facility to its purpose, amount, timing and repayment source. A lender can then see how an expansion fits the existing business and which figures depend on future sales.
-
-### 10.03 · An expansion example
-
-A manufacturer budgets ₹50 lakh for equipment and ₹12 lakh for the first production cycle. The promoters can contribute ₹15 lakh towards equipment. Of an existing working capital facility, ₹4 lakh is available for the new orders. That leaves two questions to explore with a lender.
-
-- How can the ₹35 lakh equipment gap be paid across supplier milestones?
-- Can existing operating limits accommodate another ₹8 lakh at peak production?
-
-The combined gap is ₹43 lakh under these assumptions. The two needs arise at different times and can have different repayment schedules. These figures illustrate planning, not eligibility.
-
-### 10.04 · Which part of your business needs capital?
-
-| Your priority | What we examine | Start here |
-|---|---|---|
-| Fill larger orders | Stock purchases, supplier credit and collections | [Working capital](#page-12) |
-| Build or expand a unit | Project costs, promoter contribution and drawdowns | [Project finance](#page-13) |
-| Manage group borrowing | Debt maturities, shared security and entity cash flows | [Corporate finance](#page-11) |
-| Coordinate several facilities | Dependencies between loans, LCs and guarantees | [Structured finance](#page-14) |
-| Fund international trade | Currency, shipping dates and settlement terms | [Trade finance](#page-22) |
-
-### 10.05 · Already know the amount?
-
-Visit [Business loans](#page-09) to compare borrowing routes. If estimates are still changing, start with your largest upcoming payment and the receipt expected to cover it.
-
-### 10.06 · Explore next
-
-[Our process](#page-37) · [Credit assessment](#page-33)
-
-**[Plan my business finance](#page-42)**
-
-#### SEO settings
-
-**Title** — Business Finance Advisory in India – Akshararth  
-**Description** — Compare working capital, project finance and corporate debt options. Map cash needs, investment milestones and repayments with Akshararth.  
-**Search themes** — business finance advisory India, corporate debt advisory, capital expenditure finance, working capital assessment
-
-## Page 11
-
-**Finance / Business finance / Corporate finance** · `/corporate-finance/`
-
-### 11.01 · Corporate finance advisory for expansion and debt planning
-
-When several divisions share banking facilities, a consolidated balance can hide where cash is tight. We help management teams review debt by entity, lender, purpose and maturity before approaching banks for new capital.
-
-### 11.02 · Prepare a borrowing schedule management can use
-
-For each facility, record the sanctioned amount, outstanding balance, renewal date, security and next repayment. Identify limits shared across divisions and any conditions affecting new borrowing. That gives management a common basis for evaluating alternatives.
-
-### 11.03 · Test the expansion plan against existing repayments
-
-A plant expansion may start generating sales in the same quarter that an existing loan falls due. We compare the base budget with a delayed start and slower collections. The resulting schedule shows when the business may need extra liquidity and which assumptions deserve closer review.
-
-### 11.04 · Corporate borrowing options
-
-- Corporate Term Loans
-- Working Capital Finance
-- Project Finance
-- Capex Finance
-- Debt Refinancing
-- Loan Takeover
-- Enhancement of Existing Facilities
-- Structured Debt
-- Equipment Finance
-- Commercial Property Finance
-- Bank Guarantees
-- Letters of Credit
-- Export Finance
-- Import Finance
-- Trade Finance
-- Overseas/Export-oriented financing avenues
-
-### 11.05 · Prepare a borrowing proposal for management review
-
-Bring the annual investment budget and the next twelve months of debt maturities together. For each proposed drawdown, identify the paying entity, revenue source and any approval still required. This prevents a cash surplus in one subsidiary from being assumed available to another.
-
-### 11.06 · Can we review one subsidiary separately?
-
-Yes. Identify the proposed borrower and the entity receiving the revenue. Flag any group guarantees or shared assets so the lender can assess how the proposal fits existing obligations.
-
-### 11.07 · What should the finance team compare before selecting an offer?
-
-Alongside total cost, record reporting obligations, restrictions on additional debt, security sharing and renewal dates. Flag terms that could affect a planned acquisition or further borrowing.
-
-### 11.08 · Explore next
-
-[Business finance](#page-10) · [Structured finance](#page-14) · [Loan takeover](#page-20) · [Project finance](#page-13) · [Lender selection](#page-32)
-
-**[Plan a corporate debt review](#page-42)**
-
-#### SEO settings
-
-**Title** — Corporate Finance Consultant in India – Debt Advisory  
-**Description** — Review corporate debt, expansion budgets and banking limits with Akshararth. Prepare a consolidated view of repayments, security and cash flow.  
-**Search themes** — Corporate Finance Consultant in India, corporate borrowing, corporate debt refinancing, capex funding, group finance
-
-## Page 12
-
-**Finance / Business finance / Working capital** · `/working-capital/`
-
-### 12.01 · Working capital finance for stock, orders and receivables
-
-How many days pass between paying a supplier and collecting from your customer? Working capital finance can help cover that interval. We map payments and receipts by week to find the largest shortfall and how often it occurs.
-
-### 12.02 · An example from a trading business
-
-A distributor pays suppliers on day 15, sells stock on day 35 and collects on day 65. Cash is tied up for 50 days after supplier payment. If another consignment arrives before collection, the distributor may have to pay for two batches at once.
-
-### 12.03 · Compare facilities using the same cash forecast
-
-Ask how much of a cash credit (CC) limit would be available against eligible stock and receivables. For an overdraft (OD), check drawing conditions and any scheduled reductions. Where only a few large invoices cause the gap, explore whether those bills qualify for discounting.
-
-### 12.04 · Uses of working capital
-
-- Purchase of raw materials
-- Inventory requirements
-- Receivables funding
-- Operating expenses
-- Production cycles
-- Order execution
-- Export orders
-- Seasonal working-capital requirements
-- Business expansion
-- Current asset funding
-- Cash Credit
-- Overdraft
-- Working Capital Demand Loan
-- Export Packing Credit
-- Post-Shipment Finance
-- Bill Discounting
-- Receivables Finance
-- Other eligible working-capital structures
-
-### 12.05 · Calculate the peak cash shortfall
-
-Start a weekly schedule with unrestricted cash. Add collections expected that week and subtract supplier payments, wages and other commitments. Carry the closing balance into the next week. Keep unconfirmed receipts in a separate scenario. The lowest projected balance shows where pressure is greatest before new borrowing.
-
-### 12.06 · Why can a sanctioned limit still feel too small?
-
-The amount available to draw can depend on eligible assets, margins, current utilisation and facility terms. Compare the latest drawing power statement with actual stock and overdue invoices before requesting an increase.
-
-### 12.07 · How does this work in figures?
-
-With ₹3 lakh opening cash, ₹2 lakh collections and ₹8 lakh payments, the week ends ₹3 lakh short. If the ₹2 lakh receipt is delayed, the gap grows to ₹5 lakh. Check how much unused drawing capacity is actually available before requesting additional funds.
-
-### 12.08 · Explore next
-
-[Business finance](#page-10) · [Limit enhancement](#page-31) · [Export finance](#page-23) · [Working capital vs term loan](#page-39)
-
-**[Review my working capital cycle](#page-42)**
-
-#### SEO settings
-
-**Title** — Working Capital Finance in India – Cash Credit & OD  
-**Description** — Estimate your peak cash requirement and compare cash credit, overdraft, bill discounting and other working capital facilities for your business.  
-**Search themes** — Working Capital Finance in India, working capital loan, cash credit limit, overdraft facility, receivables finance
-
-## Page 13
-
-**Finance / Business finance / Project finance** · `/project-finance/`
-
-### 13.01 · Project finance for new units and factory expansion
-
-A project budget tells you how much a new unit costs. A funding schedule tells you when the money has to be available. We help promoters connect supplier milestones and construction payments to expected contributions, loan drawdowns and operating cash flow.
-
-### 13.02 · Build the project cost from quotations
-
-Separate site preparation, civil works, machinery, installation and trial production. Mark which amounts are estimates and which are backed by orders. Match each cost to a proposed funding source and flag expenses whose eligibility needs confirmation.
-
-### 13.03 · Projects we can help assess
-
-- New Project Finance
-- Expansion Projects
-- Modernisation
-- Diversification
-- Capacity Expansion
-- Plant & Machinery
-- Technology Upgradation
-- Infrastructure
-- Commercial Projects
-- Renewable Energy Projects
-- Export-oriented Projects
-
-### 13.04 · Link the project budget to release dates
-
-A civil contractor may require payment when foundations are complete while the equipment supplier wants an advance at order placement. List each milestone, supporting invoice and intended source of funds. Mark expenditure that has already been paid and identify who paid it to avoid counting promoter funds twice.
-
-### 13.05 · What if commissioning slips by three months?
-
-Move the first commercial sale and collection dates forward in the model while keeping committed payments on their contractual dates. Review the effect on cash balances and debt servicing. This gives the promoter a clear question for the lender about repayment timing.
-
-### 13.06 · Do I need a detailed project report?
-
-The lender will specify its format. For a substantial project, a detailed project report can bring together market demand, technical capacity, implementation milestones and financial projections. We help reconcile those figures with the loan request.
-
-### 13.07 · How do you plan for a cost overrun?
-
-Create a second budget using the revised supplier quote. Identify which costs are committed and which can be deferred. Discuss any change to the funding mix with the lender before relying on extra credit.
-
-### 13.08 · Explore next
-
-[Business finance](#page-10) · [Machinery finance](#page-17) · [CMA & project reports](#page-34) · [Structured finance](#page-14)
-
-**[Discuss a project budget](#page-42)**
-
-#### SEO settings
-
-**Title** — Project Finance Consultant in India  
-**Description** — Prepare a project loan proposal with cost estimates, promoter contribution, staged drawdowns and repayment projections for a new unit or expansion.  
-**Search themes** — Project Finance Consultant in India, project loan consultant, greenfield project finance, factory expansion loan, DPR preparation
-
-## Page 14
-
-**Finance / Business finance / Structured finance** · `/structured-finance/`
-
-### 14.01 · Structured business finance for linked funding needs
-
-Some transactions depend on several facilities becoming available in a particular order. We map those dependencies so that management can see which commitment must be in place before it signs a contract or releases an advance.
-
-### 14.02 · An imported production line with an export order
-
-The equipment supplier wants an LC. The installer needs a milestone payment. An export customer wants a performance guarantee and allows credit after shipment. Each obligation has its own date and repayment source, even though all relate to one expansion.
-
-### 14.03 · Build one view across lenders
-
-List which assets already secure borrowing, whether any limits are shared and which approvals are outstanding. Compare the planned drawdowns with existing repayments. Highlight any period in which two facilities depend on the same asset or expected receipt.
-
-### 14.04 · Situations we can assess
-
-- Complex cash-flow cycles
-- Multiple existing lenders
-- Takeover + enhancement
-- Project + working capital
-- Export + import requirements
-- High-value machinery acquisition
-- Multiple security assets
-- Promoter contribution planning
-- Existing debt restructuring
-- Business expansion
-
-### 14.05 · Decide which approval comes first
-
-A new lender may require confirmation about shared security before releasing funds. The existing lender may need details of the proposed borrowing before responding. Record each dependency, who can resolve it and the latest date for action. This exposes circular conditions early.
-
-### 14.06 · Can the proposal include a takeover?
-
-Yes. We separate the takeover amount, additional funding and interim cash requirement. Any transfer depends on the existing lender’s closure conditions and the new lender’s approval.
-
-### 14.07 · What if one facility is delayed?
-
-Identify purchases that can wait and payments already committed. Recalculate the cash position without the delayed facility and discuss the revised sequence with the parties before promising a delivery date.
-
-### 14.08 · Explore next
-
-[Business finance](#page-10) · [Corporate finance](#page-11) · [Loan takeover](#page-20) · [Trade finance](#page-22)
-
-**[Map a complex funding requirement](#page-42)**
-
-#### SEO settings
-
-**Title** — Structured Business Finance – Multiple Banking Facilities  
-**Description** — Coordinate term debt, working capital, guarantees and trade limits for a complex business expansion or multi-lender borrowing requirement.  
-**Search themes** — Structured Business Finance, structured debt advisory, multi-lender finance, integrated project funding
+**Title** — CMA Data & Project Reports for Business Loans | Akshararth  
+**Description** — Prepare a credit proposal with financial statements, projections, CMA data and project reports. See what information to gather for a lender.  
+**Search themes** — CMA & project reports, CMA data and credit proposals, Akshararth Financial Advisory
 
 ## Page 22
 
-**Finance / Trade finance / Trade finance overview** · `/trade-finance/`
+**Trade / International trade / Trade finance** · `/trade-finance/`
 
-### 22.01 · Trade finance advisory for cross-border business
+### 22.01 · Trade finance advisory
 
-Where a business imports components and exports finished goods, the purchase and sale belong on the same cash calendar. We bring both contracts together to show how long the business carries the cost and what banking support each stage may require.
+We help exporters and importers plan supplier payments, production, shipment and collection across borders.
 
-### 22.02 · Find the right trade finance service
+### 22.02 · Export and import cycles
 
-| Transaction | Facility to discuss | Key date |
-|---|---|---|
-| Purchase materials for an overseas order | [Export finance](#page-23) | First supplier payment |
-| Start exporting alongside domestic sales | [MSME exporters](#page-25) | Next overlapping order |
-| Import a production line | [Import finance](#page-24) | Supplier balance due |
-| Agree documentary payment terms | [Letters of credit](#page-30) | Latest presentation date |
-| Bid for an overseas project | [India Exim Bank](#page-26) | Tender deadline |
+#### Export orders
 
-### 22.03 · Buying overseas
+Trace each order through procurement, production, packing, shipment, invoicing and final collection.
 
-Identify the supplier deposit, shipment terms, currency and payment maturity. Check the proposed LC wording with the bank and estimate the local costs payable before materials reach the factory.
+#### Imports
 
-### 22.04 · Selling overseas
+Map supplier terms, shipment, import payment, stock, sales and customer receipts.
 
-Record the buyer’s advance, any performance guarantee, inspection dates and collection terms. Compare the export receipt date with import payments already committed. A delay in acceptance can affect the next purchase even when the sale is profitable.
+### 22.03 · Export desk
 
-### 22.05 · Where should a project exporter start?
+- Pre-Shipment Finance
+- Packing Credit
+- Post-Shipment Finance
+- Export Bill Finance
+- Export LC
+- Bank Guarantees
+- Export Working Capital
+- Export Factoring
+- EXIM Bank-related solutions
+- Buyer-credit-related structures
+- Project Export Finance
 
-Bring the tender payment schedule and guarantee clauses. Separate equipment supply from installation and acceptance milestones. We can then explore bank facilities and specialist export finance routes appropriate to the parties involved.
+[Export finance](#page-23) · [MSME export finance](#page-25)
 
-### 22.06 · Which side of the trade needs support?
+### 22.04 · Import desk
 
-If you are paying a supplier, start with [Import finance](#page-24). If a buyer owes you money after dispatch, explore [Export finance](#page-23). If the contract sets documentary payment conditions, review [Letters of credit](#page-30). If the buyer wants an undertaking for performance, check [Bank guarantees](#page-29) before signing.
+- Import LC
+- Import Finance
+- Machinery Import Finance
+- Raw Material Import Finance
+- Trade Working Capital
+- Usance Import Transactions
+- Buyer/Supplier Credit-related structures
+- Foreign Currency Financing, where applicable
 
-### 22.07 · What happens when both sides overlap?
+[Import finance](#page-24) · [Letters of credit](#page-30)
 
-Create a single calendar showing supplier deposits, production, dispatch, payment maturity and collection. Mark each currency separately. We check where existing trade limits are already committed and which dates require a bank discussion.
+### 22.05 · Cross-border requirements
 
-### 22.08 · Explore next
+- Overseas Investment Finance
+- Export Project Finance
+- International Trade Structures
+- Export Receivables Financing
+- Trade Risk Mitigation
 
-[Export finance](#page-23) · [Import finance](#page-24) · [Letters of credit](#page-30) · [India Exim Bank](#page-26)
+[EXIM Bank finance](#page-26)
 
-**[Discuss a trade transaction](#page-42)**
+### 22.06 · Explore next
+
+[Bank guarantees & LCs](#page-28) · [Supply chain finance](#page-27) · [Export order example](#page-40)
+
+**[Talk to the trade finance desk](#page-42)**
 
 #### SEO settings
 
-**Title** — Trade Finance Advisory for Exporters & Importers  
-**Description** — Connect overseas supplier payments, bank guarantees, letters of credit and export collections in a single trade finance plan.  
-**Search themes** — Trade Finance Advisory for Exporters & Importers, trade finance consultant India, export import finance, cross-border banking
+**Title** — Trade Finance for Importers & Exporters | Akshararth  
+**Description** — Plan funding across the trade cycle, from paying suppliers and making goods to shipping orders and collecting international invoices.  
+**Search themes** — Trade finance, Trade finance advisory, Akshararth Financial Advisory
 
 ## Page 23
 
-**Finance / Trade finance / Export finance** · `/export-finance/`
+**Trade / International trade / Export finance** · `/export-finance/`
 
-### 23.01 · Export finance from confirmed order to payment
+### 23.01 · Export finance
 
-An exporter can face two separate cash gaps on one order. Materials and processing must be paid for before dispatch. After shipment, the buyer may have several weeks to pay. We estimate both periods and check how they overlap with other orders.
+The cost of producing an export order often falls due well before the buyer pays. We help you plan finance for both sides of the shipment date.
 
-### 23.02 · Before shipment • packing credit
+### 23.02 · From procurement to payment
 
-Start with the export order or LC, then list procurement, processing, packing and dispatch costs. Identify the buyer’s advance and supplier credit. The remaining timing gap is the starting point for a packing credit discussion with the bank.
+#### Pre-Shipment Finance
 
-### 23.03 · After shipment • export bills
+Financing requirements before shipment, including eligible production, procurement, processing and order-execution requirements.
 
-Once goods ship, record the invoice value, documents presented, payment terms and expected receipt date. Ask the lender which bills are eligible for post-shipment finance and how proceeds would settle outstanding advances.
+#### Post-Shipment Finance
 
-### 23.04 · Facilities to explore
+Financing against eligible export receivables and export bills after shipment.
 
-- Packing credit
-- Export bill finance
-- Export working capital
-- Export guarantees and LC facilities
+#### Export Working Capital
 
-### 23.05 · Build an export funding calendar
+Structured working-capital support for exporters based on business cycle and eligible export requirements.
 
-For each order, capture the date material is purchased, the expected shipment date, the event that starts the buyer’s credit period and the expected receipt. A contract payable 60 days after acceptance can create a longer funding need than one payable 60 days after shipment.
+#### Export Bill Finance
 
-### 23.06 · What if a second order starts before the first buyer pays?
+Assistance in exploring financing structures against eligible export receivables/bills.
 
-Place both orders on one calendar. Include the second supplier advance while the first invoice remains unpaid. The peak requirement across the two orders helps explain why annual turnover alone can miss the cash pressure.
+#### Export Guarantees & LC Facilities
 
-### 23.07 · Which evidence helps with an export bill discussion?
+Assistance with suitable non-fund-based trade facilities.
 
-Organise the order or LC, invoice, shipping evidence and any communications affecting acceptance or payment. Flag partial shipments and deductions. Ask the bank which documents it requires for the specific bill.
+### 23.03 · Questions for exporters
 
-### 23.08 · Explore next
+- How much working capital does each export order require?
+- How long is your order-to-realisation cycle?
+- Can your existing bank limit support your export growth?
+- Do you require additional BG/LC limits?
+- Can receivables be financed?
+- Do you need pre-shipment or post-shipment funding?
+- Would an export-oriented term-finance structure be relevant?
+- Are you evaluating new international markets?
 
-[Trade finance](#page-22) · [MSME exporters](#page-25) · [India Exim Bank](#page-26) · [Letters of credit](#page-30) · [Export order example](#page-40)
+The answer depends on your business, transaction structure, financials, trade cycle and lender requirements.
 
-**[Map an export order](#page-42)**
+### 23.04 · An export order in practice
+
+Compare production costs, advances and collection dates to estimate the cash tied up at each stage.
+
+[Export order example](#page-40) · [MSME export finance](#page-25)
+
+### 23.05 · Explore next
+
+[Trade finance](#page-22) · [EXIM Bank finance](#page-26) · [Working capital](#page-12) · [Letters of credit](#page-30)
+
+**[Request a funding assessment](#page-42)**
 
 #### SEO settings
 
-**Title** — Export Finance in India – Packing Credit & Export Bills  
-**Description** — Map export order costs from procurement to collection. Explore packing credit, post-shipment finance and export bill funding with Akshararth.  
-**Search themes** — Export Finance in India, pre-shipment finance, packing credit, post-shipment credit, export bill discounting
+**Title** — Export Finance Advisory in India | Akshararth  
+**Description** — Explore packing credit, pre-shipment and post-shipment finance. See how Indian exporters can plan cash flow from procurement to buyer payment.  
+**Search themes** — export finance consultant India, export finance, pre shipment finance, post shipment finance, packing credit, export working capital, export bill finance, EXIM Bank finance consultant, export loan consultant India
 
 ## Page 24
 
-**Finance / Trade finance / Import finance** · `/import-finance/`
+**Trade / International trade / Import finance** · `/import-finance/`
 
-### 24.01 · Import finance for machinery and raw materials
+### 24.01 · Import finance
 
-An overseas supplier may expect payment well before imported goods generate revenue in India. We compare the supplier’s terms with transit, clearance, installation or resale dates to identify when the business needs funds.
+Importers frequently face a mismatch between the date of purchase/payment and the date on which inventory is sold or converted into cash.
 
-### 24.02 · Raw materials and repeat shipments
-
-Plot the deposit, balance payment, freight and local expenses for each shipment. Add the time required for production and customer collections. A delayed shipment can push receipts back even when a supplier payment remains due on its original date.
-
-### 24.03 · Imported equipment and commissioning
-
-Separate the supplier payment from installation, testing and site preparation. A letter of credit may address the supplier’s payment requirement while a term facility may be relevant for the longer period over which the equipment earns revenue.
-
-### 24.04 · Import arrangements to discuss
+### 24.02 · Options for importers
 
 - Import Finance
 - Import Letter of Credit
@@ -1148,113 +1744,133 @@ Separate the supplier payment from installation, testing and site preparation. A
 - Import bill-related facilities
 - Foreign currency financing avenues, where applicable
 
-### 24.05 · Check the cost beyond the supplier invoice
+### 24.03 · Equipment, stock and supplier terms
 
-For a component purchase, separate the foreign currency invoice from freight, insurance, clearance and inland delivery. Note which costs fall due before goods can be used. Where the final rupee cost is uncertain, test a higher cost scenario and identify how the difference would be met.
+An imported production line has a different repayment timetable from a batch of raw materials. Review currency, supplier credit, the import LC, installation dates and when the goods will generate cash.
 
-### 24.06 · Can we explore overseas credit terms?
+The actual structure depends upon the nature of the import, transaction terms, borrower profile, lender policy and applicable FEMA/RBI requirements.
 
-Bring the proposed currency, supplier country, goods description and payment schedule. Buyer’s or supplier’s credit and other foreign currency arrangements require transaction-specific review by the authorised dealer bank under applicable rules.
+### 24.04 · Businesses we support
 
-### 24.07 · How can a shipment delay affect funding?
+- Manufacturers
+- Engineering Companies
+- Chemical Companies
+- Pharmaceutical Companies
+- Textile Companies
+- Machinery Importers
+- Raw Material Importers
 
-A ten-day delay can move production and local collections into the following month. Check whether payment maturity moves too. Your bank can confirm how the relevant trade documents affect that date.
+### 24.05 · Explore next
 
-### 24.08 · Explore next
+[Trade finance](#page-22) · [Letters of credit](#page-30) · [Machinery loans](#page-17) · [EXIM Bank finance](#page-26)
 
-[Trade finance](#page-22) · [Letters of credit](#page-30) · [Machinery finance](#page-17)
-
-**[Review import payment terms](#page-42)**
-
-#### SEO settings
-
-**Title** — Import Finance in India – Machinery & Raw Materials  
-**Description** — Plan supplier advances, import LC maturities and local cash needs for machinery, equipment and raw material purchases from overseas.  
-**Search themes** — Import Finance in India, import letter of credit, machinery import loan, supplier credit, import working capital
-
-## Page 25
-
-**Finance / Trade finance / MSME exporters** · `/msme-export-finance/`
-
-### 25.01 · MSME export finance for first and repeat orders
-
-A first overseas order often shares machinery, staff and raw materials with domestic sales. We help small exporters estimate the extra cash needed to take on that order while keeping existing customer commitments on schedule.
-
-### 25.02 · Prepare a first-order budget
-
-Record the buyer’s advance, supplier deposits, packaging specifications, inspection costs and shipment date. Mark expenses payable in another currency. Include when the bank expects documents and when the buyer is due to pay.
-
-### 25.03 · Check what remains for domestic orders
-
-Suppose the business has ₹8 lakh of unused drawing capacity and needs ₹6 lakh for domestic purchases next week. Only ₹2 lakh remains before considering facility restrictions. A ₹5 lakh export purchase creates a potential ₹3 lakh gap if no receipts arrive in between.
-
-### 25.04 · Prepare for the move from one order to repeat shipments
-
-After the first shipment, compare the planned and actual cost of packaging, inspection and freight. Record the time between dispatch and payment. Use these actual dates to estimate how many orders the business could have outstanding during its busiest month.
-
-### 25.05 · When should we discuss repeat orders?
-
-As soon as the next order dates are known. Bring the first shipment’s actual costs and collection dates so we can compare estimates with experience and review packing credit, bill finance or eligible factoring options.
-
-### 25.06 · What if the buyer changes payment terms?
-
-Rework the order calendar before accepting the change. An extra 30 days of buyer credit could overlap with a new supplier deposit even when the selling price stays the same.
-
-### 25.07 · Explore next
-
-[Trade finance](#page-22) · [Export finance](#page-23) · [Working capital](#page-12) · [Export order example](#page-40)
-
-**[Plan my next export shipment](#page-42)**
+**[Request a funding assessment](#page-42)**
 
 #### SEO settings
 
-**Title** — MSME Export Finance – First Orders & Repeat Shipments  
-**Description** — Prepare for a first overseas order or larger export volumes. Estimate what your domestic operations and export orders need at the same time.  
-**Search themes** — MSME Export Finance, MSME export working capital, export order finance, small exporter packing credit
+**Title** — Import Finance & Import LC Advisory | Akshararth  
+**Description** — Plan import finance for machinery, raw materials and stock. Compare supplier terms, import letters of credit and working capital requirements.  
+**Search themes** — import finance consultant India, import finance, import LC finance, machinery import finance, trade finance consultant India, import working capital, import loan consultant
 
 ## Page 26
 
-**Finance / Trade finance / India Exim Bank** · `/india-exim-bank-advisory/`
+**Trade / International trade / EXIM Bank finance** · `/india-exim-bank-advisory/`
 
-### 26.01 · Advisory on India Exim Bank financing options
+### 26.01 · EXIM Bank finance
 
-The first question for an international contract is who needs the credit. An Indian exporter buying equipment, an overseas buyer seeking time to pay and a contractor bidding abroad each present a different financing requirement.
+Akshararth Financial Advisory assists eligible businesses in evaluating financing opportunities involving India Exim Bank and other appropriate trade-finance institutions.
 
-### 26.02 · When the overseas buyer needs credit
+### 26.02 · Financing areas to explore
 
-India Exim Bank’s buyer’s credit supports eligible overseas purchases of Indian goods or services. Identify the buyer, country, contract value, Indian supply component and requested repayment period. This is a different enquiry from an Indian importer seeking to pay a foreign supplier.
+- Export Finance
+- Pre-Shipment Credit
+- Post-Shipment Credit
+- Export Working Capital
+- Import Finance
+- Export-oriented Term Loans
+- Project Export Finance
+- Equipment Finance
+- Guarantees & LC-related facilities
+- Buyer's Credit-related opportunities
+- Overseas Investment Finance
+- Export Product Development
+- Export Competitiveness-related finance
+- Trade Finance Structures
 
-### 26.03 · When the exporter needs capital
+### 26.03 · International buyers and suppliers
 
-For an export-oriented expansion, assemble the equipment budget, export history and expected capacity use. For a project abroad, include the tender, execution milestones, payment schedule and guarantee clauses. We help identify which questions to take to the institution.
+Depending on the contract, it may be worth evaluating buyer’s credit, supplier’s credit or an eligible line of credit. For equipment and project exports, compare the buyer’s payment schedule with delivery milestones.
 
-### 26.04 · Prepare a cross-border transaction summary
+### 26.04 · Entering new markets
 
-Start with a diagram of the parties. Identify the Indian supplier, overseas purchaser, end user and proposed borrower. Add the country of delivery, contract currency, delivery stages and any payment support requested. Separate the confirmed scope from optional future orders.
+Exporters and export-oriented units can explore support for product development, capacity, competitiveness and overseas investment. See [India Exim Bank](https://www.eximbankindia.in/) for its current programmes.
 
-### 26.05 · Does Akshararth approve applications for India Exim Bank?
+### 26.05 · Eligibility and decisions
 
-No. Our role is advisory and facilitative. Any programme fit, eligibility, sanction and terms must be confirmed directly with the relevant institution.
+EXIM Bank financing is subject to the institution's applicable programme, eligibility criteria, appraisal, documentation and approval.
 
-### 26.06 · Where can I verify programme details?
+Akshararth provides advisory and coordination support. The institution makes its own decision.
 
-Review the institution’s published [buyer’s credit information](https://www.eximbankindia.in/buyers-credit) and confirm current terms directly. A discussion with Akshararth does not imply endorsement or appointment by India Exim Bank.
+### 26.06 · Explore next
 
-### 26.07 · Explore next
+[Export finance](#page-23) · [Import finance](#page-24) · [MSME export finance](#page-25) · [Trade finance](#page-22)
 
-[Trade finance](#page-22) · [Export finance](#page-23) · [Bank guarantees](#page-29) · [Project finance](#page-13)
-
-**[Discuss an international contract](#page-42)**
+**[Request a funding assessment](#page-42)**
 
 #### SEO settings
 
-**Title** — India Exim Bank Financing – Independent Advisory  
-**Description** — Explore whether an Indian export contract, overseas buyer requirement or capacity expansion merits a discussion with India Exim Bank.  
-**Search themes** — India Exim Bank Financing, India Exim Bank advisory, project export finance, overseas buyer credit
+**Title** — India Exim Bank Finance Advisory | Akshararth  
+**Description** — Explore India Exim Bank financing options for exports, overseas buyers and international projects. Learn how Akshararth helps assess eligibility.  
+**Search themes** — EXIM Bank finance consultant, EXIM Bank loan consultant, EXIM Bank finance India, EXIM Bank export finance, EXIM Bank import finance, EXIM Bank consultant, export finance consultant India
+
+## Page 25
+
+**Trade / International trade / MSME export finance** · `/msme-export-finance/`
+
+### 25.01 · Export finance for MSMEs
+
+An overseas order can stretch the working capital of a growing business. We assess the gap from purchasing materials to receiving payment.
+
+### 25.02 · Follow the order
+
+List costs at procurement, production and packing. Mark the day of shipment and the expected dates of buyer acceptance and payment. Advances, overlapping orders and delayed receipts can all change the peak cash requirement.
+
+[Export order example](#page-40)
+
+### 25.03 · Options across the export cycle
+
+- Export Working Capital
+- Packing Credit
+- Post-Shipment Finance
+- Export Bill Finance
+- Export LC facilities
+- Bank Guarantees
+- Import of raw materials for export production
+- Machinery finance
+- Export-oriented project finance
+- Receivables financing
+- Export factoring opportunities
+- EXIM Bank-related financing
+
+### 25.04 · Financing export receivables
+
+If a customer pays on credit, the exporter can explore whether eligible invoices can be financed. The buyer, payment terms, fees and responsibility for non-payment all matter.
+
+### 25.05 · Explore next
+
+[Export finance](#page-23) · [EXIM Bank finance](#page-26) · [Working capital](#page-12) · [CGTMSE & credit support](#page-21)
+
+**[Discuss an MSME export order](#page-42)**
+
+#### SEO settings
+
+**Title** — Export Working Capital for MSMEs | Akshararth  
+**Description** — Follow an MSME export order from purchase to payment. Identify when working capital is needed and explore options for financing export invoices.  
+**Search themes** — MSME export finance, Export finance for MSMEs, Akshararth Financial Advisory
 
 ## Page 27
 
-**Finance / Trade finance / Supply chain finance** · `/supply-chain-finance/`
+**Trade / International trade / Supply chain finance** · `/supply-chain-finance/`
 
 ### 27.01 · Supply chain finance for suppliers and distributors
 
@@ -1278,421 +1894,179 @@ Who pays whom, what starts the payment period and how often do you deliver?
 
 #### SEO settings
 
-**Title** — Supply Chain Finance Advisory in Gujarat | Akshararth  
-**Description** — Review the gap between paying for stock and collecting against accepted invoices.  
+**Title** — Supply Chain Finance in Gujarat | Akshararth  
+**Description** — Explore supply chain finance for suppliers and distributors. Review the cash gap between paying for stock and collecting accepted invoices.  
 **Search themes** — vendor finance, invoice funding, supplier payments
-
-## Page 28
-
-**Finance / Banking / Banking overview** · `/banking-solutions/`
-
-### 28.01 · Business banking facilities for purchases, bids and contracts
-
-A buyer may want a performance guarantee before releasing an order. A supplier may want a letter of credit before dispatching material. Your team still needs money to execute the work. We help you list these commitments separately and compare them with existing bank limits.
-
-### 28.02 · How shared limits can change a decision
-
-Imagine a composite facility capped at ₹80 lakh, with a ₹30 lakh LC sub-limit. Existing drawings total ₹55 lakh and open LCs account for another ₹15 lakh. Under a simple shared cap, only ₹10 lakh remains overall, even though the LC sub-limit appears to have ₹15 lakh left.
-
-Check the sanction wording with your bank. Limits can be independent, interchangeable or subject to separate restrictions. The example assumes every exposure counts against the same cap.
-
-### 28.03 · Before signing the next contract
-
-Ask your accounts team for the latest sanction letter and utilisation statement. Ask operations for tender deadlines, supplier terms and expected completion dates. We compare those records to identify expected overlaps, margin deposits and release conditions.
-
-### 28.04 · Cash access or a bank undertaking?
-
-| Business requirement | Facility to explore | Question to resolve |
-|---|---|---|
-| Pay for stock before collection | [Working capital](#page-12) | How much is available to draw today? |
-| Submit a tender | [Bank guarantees](#page-29) | When can the instrument be released? |
-| Arrange payment against shipping documents | [Letters of credit](#page-30) | Which documents must the seller present? |
-| Increase a facility for upcoming orders | [Limit enhancement](#page-31) | How much extra capacity is needed and for how long? |
-
-### 28.05 · Should we change banks or request more capacity?
-
-First identify whether the constraint is total exposure, a particular sub-limit or the way the facility operates. A review with the existing lender may answer the question. If you want to compare alternatives, see [Lender selection](#page-32) and [Loan takeover](#page-20).
-
-### 28.06 · Explore next
-
-[Our process](#page-37) · [Credit assessment](#page-33)
-
-**[Review my banking facilities](#page-42)**
-
-#### SEO settings
-
-**Title** — Business Banking Advisory – CC, OD, BG & LC Facilities  
-**Description** — Compare cash credit, overdraft, guarantee and letter of credit requirements. Check available bank limits against upcoming contracts.  
-**Search themes** — business banking facilities, fund based and non fund based limits, bank limit review, BG LC consultant
-
-## Page 29
-
-**Finance / Banking / Bank guarantees** · `/bank-guarantees/`
-
-### 29.01 · Bank guarantees for tenders and contract performance
-
-A tender may require a bid guarantee today and a performance guarantee after award. If both remain outstanding together, the amount of bank guarantee (BG) limit you need may exceed the value of either document alone.
-
-### 29.02 · Read the guarantee clause before bidding
-
-Identify the beneficiary, amount, required wording, issue deadline, expiry and claim period. Check whether the contract also calls for a guarantee against an advance. Ask the issuing bank to review the proposed wording and margin requirements early.
-
-### 29.03 · Plan for overlapping contracts
-
-List each live guarantee and its expected release date. Add upcoming bids and extensions. If a ₹20 lakh instrument remains outstanding when another ₹15 lakh instrument is required, the combined exposure during that overlap is ₹35 lakh. Confirm with the bank when limits will actually be released.
-
-### 29.04 · Follow the guarantee from tender to release
-
-A bid security may be followed by a performance guarantee and an advance payment guarantee. Record the contract reference and beneficiary for each one. When a contract is amended, check whether the amount, validity or claim period also needs to change. Ask the bank what evidence is required to release the exposure.
-
-### 29.05 · Will the guarantee pay for materials?
-
-A BG provides an undertaking under its terms. It does not put purchasing cash into your account. Estimate the cash needed to execute the contract separately.
-
-### 29.06 · Can the limit be reused on the project completion date?
-
-Do not assume completion releases the guarantee. Check its wording, the beneficiary’s requirements and the issuing bank’s confirmation before allocating the same capacity to another tender.
-
-### 29.07 · Explore next
-
-[Banking solutions](#page-28) · [Letters of credit](#page-30) · [Working capital](#page-12) · [Limit enhancement](#page-31)
-
-**[Review a guarantee requirement](#page-42)**
-
-#### SEO settings
-
-**Title** — Bank Guarantee Advisory – Tender & Performance BGs  
-**Description** — Review tender, performance and advance payment guarantee requirements. Plan bank limits around issue dates, expiry terms and overlapping contracts.  
-**Search themes** — Bank Guarantee Advisory, performance bank guarantee, bid bond, advance payment BG, BG limit
-
-## Page 30
-
-**Finance / Banking / Letters of credit** · `/letters-of-credit/`
-
-### 30.01 · Letter of credit advisory for buyers and sellers
-
-A letter of credit (LC) sets out the documents a seller must present for payment under the instrument. Before you accept a purchase contract, check that the shipment, inspection and document deadlines are achievable.
-
-### 30.02 · Check the documents against the shipment
-
-Compare product descriptions, quantities and dates across the purchase order and proposed LC. If an inspection certificate is required, identify who issues it and when. Resolve discrepancies with the parties and bank before dispatch wherever possible.
-
-### 30.03 · A document check before the LC is issued
-
-An equipment seller may agree to ship in June while a required inspection company can issue a certificate only in July. Compare the latest shipment date and presentation period with when each document will actually be available. Resolve the inconsistency before the parties rely on the proposed terms.
-
-### 30.04 · Sight or usance payment?
-
-A sight LC provides for payment against a complying presentation following examination. A usance LC provides for payment at a future maturity under its terms. For deferred payment, identify the event from which the credit period starts. Two offers quoting the same number of days may produce different due dates.
-
-### 30.05 · What should an importer bring?
-
-Bring the supplier quotation, currency, shipment schedule, draft payment clause and expected resale date. We can compare the LC maturity with expected customer collections and identify a possible funding gap.
-
-### 30.06 · Is the LC enough to verify product quality?
-
-An LC deals with stipulated documents. Discuss product specifications, inspection arrangements and acceptance criteria in the commercial contract with appropriate professional advisers.
-
-### 30.07 · Explore next
-
-[Banking solutions](#page-28) · [Import finance](#page-24) · [Export finance](#page-23) · [Trade finance](#page-22)
-
-**[Discuss an LC transaction](#page-42)**
-
-#### SEO settings
-
-**Title** — Letter of Credit Advisory – Inland, Import & Export LC  
-**Description** — Compare sight and usance letters of credit, prepare supplier payment schedules and identify document questions before agreeing trade terms.  
-**Search themes** — Letter of Credit Advisory, import LC, inland LC, usance LC vs sight LC, documentary credit
-
-## Page 31
-
-**Finance / Banking / Increase a bank limit** · `/limit-enhancement/`
-
-### 31.01 · Review your banking limits as business needs change
-
-A full cash credit account can reflect higher volumes, slower collections or a temporary seasonal peak. We examine which explanation fits your records before preparing a request for additional limits.
-
-### 31.02 · Explain the change since your last sanction
-
-Compare monthly sales, stock, receivable ageing and supplier credit with the assumptions behind your existing sanction. Show which new orders are confirmed and which are forecasts. A month-by-month comparison makes a seasonal peak easier to distinguish from sustained growth.
-
-### 31.03 · Separate cash needs from contract commitments
-
-A larger tender book may require more BG capacity even when cash use is stable. A new supplier may require an LC while existing suppliers continue to offer open credit. Show each facility’s peak month and purpose separately.
-
-### 31.04 · Evidence for an enhancement request
-
-- Sales growth
-- Order book
-- Receivable cycle
-- Inventory
-- Capacity expansion
-- New machinery
-- Export growth
-- Increased project size
-- Increased BG/LC requirement
-- CC Enhancement
-- OD Enhancement
-- Term Loan Enhancement
-- BG Enhancement
-- LC Enhancement
-- Export Limit Enhancement
-- Project Finance Enhancement
-
-### 31.05 · Show the lender what changed
-
-A distributor that previously collected in 30 days may now supply supermarkets on 60-day terms. Provide the revised contracts, monthly invoices and collection history. Separate disputed invoices from regular customer credit so the bank can see whether the gap is temporary or part of the new trading model.
-
-### 31.06 · What if growth has slowed but utilisation stays high?
-
-Check overdue invoices, unsold stock and changes in supplier terms. Identify the expected release of funds before treating the entire balance as a recurring growth requirement.
-
-### 31.07 · Can a seasonal request be presented separately?
-
-Yes. Show when purchases begin, when stock peaks and when receipts should bring utilisation back down. Ask the lender which temporary or regular structures it can consider.
-
-### 31.08 · Explore next
-
-[Banking solutions](#page-28) · [Working capital](#page-12) · [Bank guarantees](#page-29) · [Loan takeover](#page-20)
-
-**[Prepare a limit review](#page-42)**
-
-#### SEO settings
-
-**Title** — CC, OD & Bank Limit Enhancement Advisory  
-**Description** — Prepare a request for higher cash credit, overdraft, export, BG or LC limits using order values, stock levels and collection history.  
-**Search themes** — CC, OD & Bank Limit Enhancement Advisory, CC limit enhancement, overdraft increase, export limit enhancement
-
-## Page 32
-
-**Finance / Banking / Lender selection** · `/lender-selection/`
-
-### 32.01 · Choosing a bank or NBFC for business finance
-
-A facility has to work on the day you need to pay a supplier. We help compare public sector banks, private banks, NBFCs and specialist institutions against the practical requirements of your business.
-
-### 32.02 · Compare like with like
-
-Use the same borrowing amount, expected utilisation and period for each comparison. List interest, processing charges, recurring fees, security costs and margin requirements separately. Check whether a quoted combined limit includes smaller sub-limits for particular uses.
-
-### 32.03 · Include your operating requirements
-
-An exporter may need regular bill handling. A contractor may need quick coordination on guarantee amendments. Ask how the proposed lender would handle the transactions you expect every month and who will manage them.
-
-### 32.04 · Compare the usable facility
-
-Two lenders may offer the same headline limit but treat stock, receivables or outstanding guarantees differently. Ask both to illustrate availability using the same month’s operating figures. Then compare the amount actually accessible on your busiest payment date.
-
-### 32.05 · Will you submit my proposal to every bank?
-
-We discuss potential lenders with you and coordinate submission with your approval. We cannot promise that an institution will accept a case or offer the lowest price.
-
-### 32.06 · What if only one offer includes trade facilities?
-
-Include the cost and practical work of arranging missing services separately. Review where export documents, import payments and guarantee amendments would be handled.
-
-### 32.07 · Explore next
-
-[Banking solutions](#page-28) · [Corporate finance](#page-11) · [Loan takeover](#page-20) · [Our process](#page-37)
-
-**[Compare banking channels](#page-42)**
-
-#### SEO settings
-
-**Title** — PSU Bank, Private Bank & NBFC Loan Advisory  
-**Description** — Compare potential lenders for your business using facility terms, margins, fees, security requirements and operational needs.  
-**Search themes** — PSU Bank, Private Bank & NBFC Loan Advisory, PSU bank loan consultant, private bank business loan, NBFC finance
-
-## Page 36
-
-**About / Our firm / About Akshararth** · `/about/`
-
-### 36.01 · Growth with Purpose
-
-Akshararth began in Ahmedabad in 2009 with seven clients. Today, the practice brings accounting, tax, audit support and financing advice together for businesses and families.
-
-### 36.02 · How the practice grew
-
-By 2019 the team had served more than 375 companies. By 2024 its relationships extended to more than 700 businesses. The questions grew alongside those businesses, from how to close the books each month to how to finance the next expansion.
-
-### 36.03 · What that means for you
-
-You can ask us to review a single GST issue, support your finance team throughout the year or prepare a borrowing proposal. When a decision spans both practices, we can coordinate the work with your permission.
-
-[Meet our two practices](#page-01) · [Discuss your priorities](#page-42)
-
-#### SEO settings
-
-**Title** — About Akshararth | Ahmedabad Practice Since 2009  
-**Description** — Akshararth began in Ahmedabad in 2009 with seven clients.  
-**Search themes** — Akshararth Ahmedabad, Growth with Purpose
-
-## Page 35
-
-**About / Our firm / Industries we serve** · `/industries/`
-
-### 35.01 · Business finance by industry
-
-A textile processor and an engineering contractor may report similar turnover but need different facilities. Start with the point where your business commits cash and the event that releases it.
-
-### 35.02 · Online sellers, founders and service teams
-
-For settlement differences, start with [bookkeeping](#page-03). For monthly decisions, review [virtual CFO services](#page-06). For the first year of operations, explore [start-up support](#page-07).
-
-### 35.03 · Manufacturing and processing
-
-A food processor may buy a season’s produce in a short window and sell finished stock over months. A ceramics plant may need to replace a kiln while existing orders continue. Separate seasonal purchasing needs from equipment and downtime costs.
-
-### 35.04 · Contracts, trade and services
-
-A contractor may wait for certified milestones and retention releases. A trader may pay an import bill before stock sells. A diagnostic centre may install equipment months before patient volumes stabilise. We use these dates to identify the right questions for each proposal.
-
-### 35.05 · Funding needs by sector
-
-#### Manufacturing
-
-Plant expansion, machinery, working capital, project finance and trade finance.
-
-#### Engineering
-
-Capex, working capital, BG/LC and project execution finance.
-
-#### Chemicals & Pharmaceuticals
-
-Expansion, machinery, working capital, import/export finance and project finance.
-
-#### Textiles
-
-Working capital, machinery, expansion, export finance and trade facilities.
-
-#### Ceramics
-
-Plant & machinery, working capital, raw-material finance, import finance and export finance.
-
-#### Food Processing
-
-Plant expansion, machinery, working capital and project finance.
-
-#### Trading
-
-Working capital, LC, BG, import finance and trade facilities.
-
-#### Construction & Infrastructure
-
-Term loans, BG, LC, project finance and working-capital facilities.
-
-#### Education
-
-Eligible institutional/project finance and other permissible banking facilities, subject to the Trust's legal authority, applicable regulations and lender policy.
-
-#### Healthcare
-
-Equipment finance, expansion finance, working capital and project finance.
-
-#### Export-Oriented Enterprises
-
-Pre-shipment, post-shipment, export working capital, trade finance and specialised export-finance solutions.
-
-### 35.06 · Choose a starting point by operating cycle
-
-Manufacturers can begin with [Machinery finance](#page-17) when equipment is the constraint. Contractors bidding on several jobs can start with [Bank guarantees](#page-29). Distributors waiting for customer payments can use [Working capital](#page-12). If materials cross borders before production, add [Import finance](#page-24) to the review.
-
-### 35.07 · What if our business spans several sectors?
-
-Give each activity its own cash schedule. Then identify shared suppliers, banking limits and equipment so the combined proposal avoids counting the same cash twice.
-
-### 35.08 · What makes an industry example useful?
-
-A recent order, a supplier invoice and the actual collection date reveal how your business operates. Bring a typical transaction and one that took unusually long so we can compare both.
-
-### 35.09 · Explore next
-
-[Credit assessment](#page-33) · [Machinery finance](#page-17) · [Bank guarantees](#page-29) · [Import finance](#page-24)
-
-**[Discuss my industry](#page-42)**
-
-#### SEO settings
-
-**Title** — Industry-Specific Business Finance Advisory in India  
-**Description** — Explore funding needs across manufacturing, textiles, trading, construction, healthcare and other sectors through practical operating examples.  
-**Search themes** — Industry-Specific Business Finance Advisory in India, manufacturing business loans, contractor finance, textile working capital
-
-## Page 37
-
-**About / Our firm / How we work** · `/process/`
-
-### 37.01 · What happens after you get in touch?
-
-Start with a short description of the problem. We will discuss the work involved, the records needed and who is responsible for each step.
-
-### 37.02 · 1. Define the decision
-
-Tell us whether you face a filing deadline, a reporting problem, a purchase or an upcoming payment. If the deadline is fixed, tell us the date first.
-
-### 37.03 · 2. Review the records
-
-For accounting work, we identify the periods and records to check. For financing, we assess the proposed use, existing commitments and timing. Agree how to share documents before sending them.
-
-### 37.04 · 3. Agree the scope
-
-Confirm responsibilities, fees, expected milestones and what you will receive. A one-time review and a recurring monthly engagement have different handover needs.
-
-### 37.05 · 4. Review before submission
-
-For a filing, review the draft and unresolved items with the responsible professional. For a loan, confirm the figures and selected lender before submission. The lender makes the credit decision.
-
-### 37.06 · 5. Plan the follow-up
-
-Agree who will track outstanding queries, future reporting dates or renewal conditions. If a sanction is offered, review the conditions that must be met before release.
-
-[Request a consultation](#page-42)
-
-#### SEO settings
-
-**Title** — How Akshararth Works | Consultation to Follow-up  
-**Description** — Start with a short description of the problem.  
-**Search themes** — advisory consultation, loan documentation process
 
 ## Page 38
 
 **Resources / Learn / Knowledge centre** · `/knowledge-centre/`
 
-### 38.01 · Business finance guides for owners and finance teams
+### 38.01 · Business finance knowledge centre
 
-Choose the question closest to your next business decision. Each guide uses an illustrative transaction you can adapt to your own dates and figures.
+Explore two worked examples and answers to common questions about MSME funding, imports, exports and banking.
 
-### 38.02 · Buying equipment and adding stock?
+### 38.02 · Working capital or a term loan?
 
-Follow a ₹30 lakh factory expansion. Separate the cost of a new machine from the money tied up in production and test what happens if a customer pays a month late.
+A ₹30 lakh expansion includes a new machine and a first production run. See why the cash requirements differ.
 
-### 38.03 · Taking on an overseas order?
+### 38.03 · Funding an export order
 
-Follow a ₹12 lakh order through production, shipment and collection. See how the buyer’s advance changes the amount the exporter needs and why the next order can create a second cash gap.
+Follow a ₹12 lakh order from supplier payment to buyer collection and see what a second order changes.
 
-### 38.04 · What figures should I have beside me?
+### 38.04 · MSME finance
 
-Use a supplier quotation, a customer order and the latest available balance on the relevant facility. Replace each example date with your own and mark the first day that expected payments exceed available funds.
+#### What Is an MSME Business Loan?
 
-### 38.05 · Explore by decision
+A business loan for a micro, small or medium enterprise can cover a specific purchase, expansion or the cash gap in daily operations. The purpose helps determine which facility to discuss.
 
-Start with [Working capital vs term loan](#page-39) if you are deciding how to fund equipment and stock. Read [Export order example](#page-40) if buyer payments arrive after the next production run begins. For application preparation, explore [CMA & project reports](#page-34) and [Credit assessment](#page-33).
+#### How Banks Evaluate MSME Loans
 
-### 38.06 · Where can I find answers about approvals?
+Lenders typically review the business model, promoter background, statements, banking conduct, existing debt, cash flow and capacity to repay. The weight given to each factor varies by lender.
 
-Visit [FAQs](#page-41) for questions about collateral, lender choice, timelines and the difference between an initial discussion and an application.
+#### What Is CMA Data?
 
-### 38.07 · Explore next
+Credit Monitoring Arrangement data brings together historical figures, estimates and projections so a lender can review performance and working capital needs.
 
-[Working capital vs term loan](#page-39) · [Export order example](#page-40) · [Credit assessment](#page-33)
+#### What Is DSCR?
 
-**[Discuss my figures](#page-42)**
+The debt service coverage ratio compares cash available for debt payments with principal and interest due over the same period. Confirm how the lender calculates both figures.
+
+#### What Is TOL/TNW?
+
+Total outside liabilities divided by tangible net worth compares outside obligations with the tangible capital base. Ask which adjustments the lender makes to each figure.
+
+#### What Is MPBF?
+
+Maximum permissible bank finance is an estimate of bank funding under a particular working capital assessment method. It is not a sanction or a universal lending formula.
+
+#### How Is Working Capital Calculated?
+
+Start with stock and customer receivables, then consider supplier credit, advances and cash already available. Plot payment dates to see when the gap is greatest. See the [worked example](#page-39).
+
+#### Cash Credit vs Overdraft
+
+Cash credit commonly supports a working capital cycle against eligible current assets. An overdraft allows an account to run below zero within agreed terms. Compare drawing conditions, security and costs.
+
+#### Term Loan vs Working Capital
+
+A term loan funds a defined purpose over an agreed repayment period. Working capital facilities cover recurring operating gaps. A factory expansion may need both.
+
+#### How Loan Takeover Works
+
+An incoming lender appraises the proposal. If approved, the parties coordinate settlement, security release and new documentation. Check charges and conditions before comparing options.
+
+### 38.05 · Export finance
+
+#### What Is Pre-Shipment Finance?
+
+Pre-shipment finance can cover eligible purchases, processing, production and packing before an export shipment.
+
+#### What Is Post-Shipment Finance?
+
+Post-shipment finance helps bridge the period between shipping goods and receiving export proceeds. It can involve eligible bills and receivables.
+
+#### What Is Packing Credit?
+
+Packing credit is a form of pre-shipment finance. A lender reviews the export order or other acceptable evidence and the costs required to fulfil it.
+
+#### What Is Export Bill Discounting?
+
+An exporter may receive funds against an eligible export bill before the buyer pays. Confirm charges and who bears the risk if the buyer does not pay.
+
+#### Export Working Capital Explained
+
+Export working capital covers costs from procurement through collection. The timing of advances, shipment and buyer payment determines how long funds are tied up.
+
+#### Export Finance for MSMEs
+
+An MSME exporter can map the costs of an order and discuss packing credit, bill finance or guarantees. See the [₹12 lakh export order example](#page-40).
+
+### 38.06 · Import finance
+
+#### What Is Import Finance?
+
+Import finance helps manage the gap between paying an overseas supplier and receiving cash from stock sales or equipment use.
+
+#### Import LC Explained
+
+An import letter of credit is a bank undertaking to pay against documents that comply with the credit. The importer and supplier agree on documents and timing.
+
+#### Sight LC vs Usance LC
+
+Under a sight LC, payment is due against a complying presentation. Under a usance LC, the credit specifies a later payment date or tenor.
+
+#### Machinery Import Finance
+
+A machinery import may involve a deposit, shipment payment and installation period. Check how supplier terms align with a term loan and the start of production.
+
+#### Raw Material Import Finance
+
+Raw material import funding can bridge the time from paying suppliers to selling finished goods and collecting from customers. Include freight and duties in the cash estimate.
+
+### 38.07 · EXIM Bank
+
+#### What Does EXIM Bank Finance?
+
+India Exim Bank supports eligible international trade, export projects, equipment and overseas investment through different programmes. Confirm the current terms directly with the institution.
+
+#### EXIM Bank Export Finance
+
+An exporter can explore pre-shipment and post-shipment credit, project exports and eligible equipment or expansion programmes. See [EXIM Bank finance](#page-26).
+
+#### EXIM Bank Import Finance
+
+An eligible importer can explore support for qualifying goods or equipment. The purpose, country, supplier and payment terms help determine the relevant programme.
+
+#### Buyers' Credit Explained
+
+In a buyer’s credit arrangement, financing is extended to the buyer or through its bank so the exporter can be paid under the agreed terms.
+
+#### Suppliers' Credit Explained
+
+In a supplier’s credit arrangement, the exporter allows the overseas buyer to pay later. The exporter may separately seek funding against those deferred receivables.
+
+#### Export Project Finance
+
+An overseas project may need funding for equipment and execution, guarantees for contract obligations and finance between milestones. Start with the contract schedule.
+
+### 38.08 · Banking
+
+#### What Is a Bank Guarantee?
+
+A bank guarantee is a bank’s undertaking to a beneficiary under specified terms. Performance, financial and advance payment guarantees cover different obligations.
+
+#### What Is a Letter of Credit?
+
+A letter of credit sets out the documents and terms against which a bank undertakes to pay. The contract and credit should agree on timing and documentary requirements.
+
+#### What Is a Sanction Letter?
+
+A sanction letter records the lender’s approval terms. Check the amount, pricing, security, repayment, validity and conditions to be completed before disbursement.
+
+#### What Is Drawing Power?
+
+Drawing power is the amount a borrower can draw at a given time under the facility rules. It may depend on eligible stock, receivables, margins and the sanctioned limit.
+
+#### What Is CIBIL Commercial?
+
+Commercial credit information describes the credit accounts and repayment record of a business. You can consult [TransUnion CIBIL](https://www.cibil.com/company-credit-report) about its company credit report.
+
+#### How do banks analyse financial statements?
+
+Banks compare sales, margins, cash flow, debt, capital and working capital trends. They may ask why, for example, receivables have grown faster than sales.
+
+### 38.09 · Explore next
+
+[FAQs](#page-41) · [Funding health check](#page-33) · [CMA & project reports](#page-34)
+
+**[Ask a finance question](#page-42)**
 
 #### SEO settings
 
-**Title** — Business Finance Knowledge Centre – Akshararth  
-**Description** — Practical examples for Indian business owners planning equipment purchases, managing customer credit and financing export orders.  
-**Search themes** — Business Finance Knowledge Centre, business finance guides, MSME loan education
+**Title** — Business Finance Guides & Answers | Akshararth  
+**Description** — Explore two worked examples and 33 answers about MSME finance, working capital, trade facilities, bank lending and India Exim Bank.  
+**Search themes** — Knowledge centre, Business finance knowledge centre, Akshararth Financial Advisory
 
 ## Page 39
 
@@ -1702,15 +2076,15 @@ Visit [FAQs](#page-41) for questions about collateral, lender choice, timelines 
 
 A packaging unit plans to spend ₹24 lakh on equipment and ₹6 lakh on the first production cycle. The owner describes it as a ₹30 lakh expansion. That is the total estimated cost, but the two parts recover cash at different speeds.
 
-### 39.02 · Step 1 • identify the lasting investment
+### 39.02 · Step 1 · identify the lasting investment
 
 The machine will be used across many orders. The owner expects extra operating income over several years. A term loan discussion should cover the supplier payment dates, contribution, installation period and cash available for scheduled repayments.
 
-### 39.03 · Step 2 • calculate the revolving requirement
+### 39.03 · Step 2 · calculate the revolving requirement
 
 The first cycle requires ₹4 lakh of materials and ₹2 lakh of other cash costs. A ₹1 lakh customer advance reduces the initial gap to ₹5 lakh. If the business has ₹2 lakh of available working capital for this purpose, the incremental gap is ₹3 lakh for that cycle.
 
-### 39.04 · Step 3 • test a delayed payment
+### 39.04 · Step 3 · test a delayed payment
 
 Suppose the customer pays a month late and another ₹4 lakh material purchase falls due first. With no other receipts or additional credit, the incremental gap rises to ₹7 lakh. This simplified illustration shows why the timing of the next batch matters. It is not a proposed loan limit.
 
@@ -1730,9 +2104,9 @@ Take the asset schedule to [Term loans](#page-16) and the weekly production sche
 
 #### SEO settings
 
-**Title** — Working Capital vs Term Loan – A Factory Example  
+**Title** — Working Capital vs Term Loan | ₹30 Lakh Factory Example  
 **Description** — See how a factory can separate equipment costs from stock and customer credit using a worked ₹30 lakh expansion example.  
-**Search themes** — Working Capital vs Term Loan, working capital vs term loan, business funding example
+**Search themes** — Working Capital vs Term Loan, business funding example
 
 ## Page 40
 
@@ -1742,15 +2116,15 @@ Take the asset schedule to [Term loans](#page-16) and the weekly production sche
 
 The selling price is rarely the amount a business has to spend before shipment. Consider an illustrative ₹12 lakh order with a ₹2 lakh advance and the remaining ₹10 lakh due 60 days after dispatch.
 
-### 40.02 · Day 1 to day 30 • production
+### 40.02 · Day 1 to day 30 · production
 
 Materials cost ₹5 lakh and processing and packing cost another ₹2 lakh. All are paid before shipment. After applying the buyer’s advance, the exporter needs ₹5 lakh from cash reserves or eligible facilities. The bank may ask to review the order, costs and dispatch plan.
 
-### 40.03 · Day 30 to day 90 • collection
+### 40.03 · Day 30 to day 90 · collection
 
 The exporter ships on day 30. The ₹10 lakh balance falls due on day 90. The exporter can ask about eligible bill finance and how any proceeds would settle packing credit. Counting both facilities as freely available at the same time could overstate cash on hand.
 
-### 40.04 · Day 50 • another order arrives
+### 40.04 · Day 50 · another order arrives
 
 A second order requires a ₹3 lakh deposit before day 90. Without new receipts or financing, the cumulative cash gap reaches ₹8 lakh. This simplified example excludes fees, taxes and exchange movements. Replace the dates and amounts with your actual commitments.
 
@@ -1770,7 +2144,7 @@ A change in commercial terms can affect the borrowing requirement even when sell
 
 #### SEO settings
 
-**Title** — How to Finance an Export Order – Worked Example  
+**Title** — How to Finance a ₹12 Lakh Export Order | Akshararth  
 **Description** — Follow a ₹12 lakh export order from supplier deposit to overseas payment and see how a second order changes the cash requirement.  
 **Search themes** — How to Finance an Export Order, export order cash flow, packing credit example
 
@@ -1778,33 +2152,11 @@ A change in commercial terms can affect the borrowing requirement even when sell
 
 **Resources / Learn / FAQs** · `/faqs/`
 
-### 41.01 · Questions before your first consultation
+### 41.01 · Frequently asked questions
 
-### 41.02 · Can I use only one service?
+Find answers about funding, lender decisions, eligibility and how to start a discussion.
 
-Yes. You can ask for one filing review, a financing discussion or recurring bookkeeping. You can keep your existing accountant.
-
-### 41.03 · Can I get help outside Ahmedabad?
-
-Accounting and tax advisory can be discussed across India. Tell us the location of a financing request so we can check regional coverage.
-
-### 41.04 · What should I bring to discuss a tax notice?
-
-Start with the type of notice, period and response deadline. Agree on a secure way to share the actual document.
-
-### 41.05 · How much can my business borrow?
-
-Start with the highest expected cash shortfall or the cost of the proposed investment. Subtract confirmed contributions and available funding for that purpose. A lender will independently assess the request against repayment capacity, existing commitments and its policy.
-
-### 41.06 · How long will a decision take?
-
-The timing depends on the lender, facility, documentation and any valuations or other checks. Tell us about tender deadlines or supplier payment dates early so outstanding steps can be identified.
-
-### 41.07 · Should I send financial statements with my enquiry?
-
-No. A short description and approximate figures are enough to begin. Ask for the agreed document-sharing method before sending confidential records.
-
-### 41.08 · Loan types, lenders and eligibility
+### 41.02 · Working with Akshararth
 
 #### What types of business loans do you arrange?
 
@@ -1830,6 +2182,8 @@ Yes. Our export-finance advisory covers areas such as pre-shipment, post-shipmen
 
 Yes. We assist eligible importers in evaluating import finance, import LC, machinery import finance and other trade-finance structures.
 
+### 41.03 · Eligibility and bank limits
+
 #### Can you arrange a loan without collateral?
 
 Some financing structures may be available without conventional collateral for eligible borrowers under applicable schemes and lender policies. Availability is not automatic and depends on eligibility, lender appraisal and applicable guidelines.
@@ -1842,8 +2196,6 @@ Yes. MSMEs are one of our primary client segments.
 
 Yes. We also assist established companies and corporate borrowers with larger and more complex financing requirements.
 
-### 41.09 · Existing facilities and approvals
-
 #### Can you increase my existing bank limit?
 
 We can evaluate the requirement and assist with proposal structuring and lender coordination. Enhancement remains subject to the lender's independent appraisal.
@@ -1851,6 +2203,8 @@ We can evaluate the requirement and assist with proposal structuring and lender 
 #### Can you take over my existing loan?
 
 We assist eligible borrowers in evaluating loan takeover/refinancing and enhancement opportunities.
+
+### 41.04 · Decisions and next steps
 
 #### Can you reduce my interest rate?
 
@@ -1864,70 +2218,110 @@ No. All lending decisions are made independently by the respective lender.
 
 Contact us with your basic business and funding details. We will understand the requirement and explain the possible financing routes.
 
-### 41.10 · Can I discuss several facilities together?
+### 41.05 · Explore next
 
-Yes. Start with the business event that connects them. A factory expansion might need a term loan, a working capital increase and an LC. We can review the combined dates before discussing separate applications.
-
-### 41.11 · Will an enquiry automatically go to a bank?
-
-No. The first conversation is with Akshararth. We discuss the proposed lender and seek your approval before submitting a proposal.
-
-### 41.12 · Explore next
-
-[Knowledge centre](#page-38) · [Our process](#page-37) · [CGTMSE](#page-21) · [Loan takeover](#page-20)
+[Knowledge centre](#page-38) · [Funding health check](#page-33) · [Our process](#page-37) · [Subsidies & incentives](#page-43)
 
 **[Ask a funding question](#page-42)**
 
 #### SEO settings
 
-**Title** — Akshararth FAQs | Accounting, Tax and Loan Support  
-**Description** — Find out how to start, work with your existing accountant and prepare for a financing discussion.  
-**Search themes** — advisory FAQs, loan documents
+**Title** — Business Loan & Finance Advisory FAQs | Akshararth  
+**Description** — Get answers to 14 questions about loan eligibility, lender selection, existing credit limits and starting a funding discussion with Akshararth.  
+**Search themes** — FAQs, Frequently asked questions, Akshararth Financial Advisory
+
+## Page 45
+
+**Resources / Learn / Website information** · `/website-information/`
+
+### 45.01 · Website information
+
+Information about this website, the enquiry process and the scope of our advisory services.
+
+### 45.02 · Privacy policy
+
+This site prepares an email draft on your device. The form does not upload your entries to a server or store them in a database. If you send the email, Akshararth receives the details you include to discuss your enquiry.
+
+Opening WhatsApp or an external link takes you to another service with its own privacy practices. Hosting providers may process standard request logs. Contact [contact@akshararth.com](mailto:contact@akshararth.com) with privacy questions.
+
+### 45.03 · Terms and conditions
+
+The website provides general information. A request for a discussion is not a loan or subsidy application. Confirm the scope, fees and terms of any engagement separately with Akshararth. Examples are illustrative.
+
+### 45.04 · Finance disclaimer
+
+Akshararth Financial Advisory is a financial consultancy/advisory and loan facilitation service provider and is not itself a bank, NBFC or lending institution unless expressly stated otherwise.
+
+We do not guarantee loan sanction, disbursement, interest rate, credit limit, collateral-free finance or approval by any Bank/NBFC/Financial Institution.
+
+All financing facilities are subject to the independent appraisal, credit policies, documentation, security requirements, eligibility criteria and approval of the concerned lender and applicable laws/regulations.
+
+Information provided on this website is for general informational purposes and should not be construed as a promise or assurance of financing.
+
+Availability of any government-backed, credit-guarantee, export-finance or specialised financing programme is subject to the applicable scheme guidelines and lender/institutional eligibility requirements prevailing at the relevant time.
+
+### 45.05 · Subsidy disclaimer
+
+Government subsidies, incentives, reimbursements, concessions and other benefits are subject to the applicable Central or State Government policy, scheme guidelines, eligibility conditions, notifications, implementing authority, application timelines, documentation, verification and approval.
+
+Akshararth Financial Advisory provides advisory, assessment, documentation and coordination support and does not represent that any particular subsidy, incentive or government benefit will necessarily be available, sanctioned or disbursed.
+
+Eligibility and benefits should be confirmed against the applicable official scheme/policy before making investment or financial decisions.
+
+### 45.06 · Explore next
+
+[FAQs](#page-41) · [Our process](#page-37)
+
+**[Contact Akshararth](#page-42)**
+
+#### SEO settings
+
+**Title** — Privacy, Terms & Advisory Disclaimers | Akshararth  
+**Description** — Read how Akshararth handles enquiries, what the website terms cover and how lender and government decisions affect funding and subsidy requests.  
+**Search themes** — Website information, Akshararth Financial Advisory
 
 ## Page 42
 
-**Contact / Enquiry / Contact** · `/contact/`
+**Contact / Enquiry / Funding assessment** · `/contact/`
 
-### 42.01 · Talk to Akshararth
+### 42.01 · Let’s discuss your funding requirement
 
-Tell us what you need help with and when you need it. Choose a service or ask us where to start.
+Tell us what your business needs. Choose a funding discussion or a subsidy assessment and prepare an email for the advisory team.
 
-### 42.02 · Phone and email
+### 42.02 · Business enquiries
 
-[Call +91 93165 16654](tel:+919316516654) · [info.akshararth@gmail.com](mailto:info.akshararth@gmail.com)
+[Call +91 97027 74559](tel:+919702774559) · [info@aksharath.com](mailto:info@aksharath.com) · [contact@akshararth.com](mailto:contact@akshararth.com)
 
 ### 42.03 · Ahmedabad office
 
 B-901, 9th Floor, Dev Aurum, near Anand Nagar Cross Road, 100 Feet Road, Satellite, Ahmedabad 380015, Gujarat.
 
-### 42.04 · Start an enquiry
+### 42.04 · Working hours
 
-Choose a topic, enter your name and preferred contact method, then describe the question in a sentence or two. If you need financing, include your city. Please leave out account numbers, PAN, Aadhaar, passwords and OTPs.
+Monday to Saturday, 9:00 am to 7:00 pm IST.
 
-Example — “I run an online store in Ahmedabad. My marketplace deposits do not match last month’s sales. Can you review the difference?”
+### 42.05 · Free initial discussion
 
-### 42.05 · What happens next?
+Our team can conduct an initial discussion to understand the requirement and explain potential financing routes.
 
-We will discuss your request and agree on the next step. Please confirm scope and fees before proceeding. An enquiry is not a loan application.
- 
-### 42.06 · Request a consultation
+An enquiry does not guarantee loan approval.
 
-- **Your name**
-- **How should we contact you?** Phone or email
-- **Service** Accounting, Loans, Finance or Help me decide
-- **City** For financing enquiries
-- **Your message** What are you planning, and is there a deadline?
+[Chat on WhatsApp](https://wa.me/919702774559)
+
+### 42.06 · What to share
+
+Approximate amounts are enough. Please leave out account numbers, PAN, Aadhaar, documents, passwords and one-time codes.
+
+### 42.07 · Request an assessment
 
 **Checkbox** — I agree that Akshararth may contact me about this enquiry.
 
-**Button** — Send enquiry
+**Button** — Prepare email draft
 
-**Confirmation** — Thank you. We’ve received your enquiry.
-
-**If delivery fails** — Your enquiry hasn’t gone through. Please try again or call +91 93165 16654.
+**If delivery fails** — Your email app did not open.
 
 #### SEO settings
 
-**Title** — Contact Akshararth | Satellite, Ahmedabad  
-**Description** — Tell us what you need help with and when you need it.  
-**Search themes** — Akshararth phone, consultation Ahmedabad
+**Title** — Contact Akshararth Financial Advisory | Ahmedabad  
+**Description** — Call +91 97027 74559 or email Akshararth in Ahmedabad to discuss business finance or government subsidies. Find office hours and enquiry options.  
+**Search themes** — business funding assessment, subsidy assessment, Akshararth contact

@@ -11,6 +11,8 @@ hydrateRoot(document.getElementById("root"), React.createElement(App, props));
 const legacy = {
   services: "/#services",
   accounting: "/accounting-advisory/",
+  subsidies: "/subsidies-incentives/",
+  testimonials: "/client-voices/",
   financing: "/loans/",
   loans: "/loans/",
   finance: "/finance/",
@@ -28,43 +30,9 @@ const legacy = {
 function followBookmark() {
   const id = location.hash.slice(1);
   const target = Object.hasOwn(legacy, id) && legacy[id];
-  if (
-    target &&
-    (!document.getElementById(id) || id === "faq") &&
-    target !== props.page.path
-  )
+  if (target && !document.getElementById(id) && target !== props.page.path)
     location.replace(target);
 }
 followBookmark();
 window.addEventListener("hashchange", followBookmark);
 mountBrandCursor();
-const hero = document.querySelector(".hero-visual .photo img");
-const progress = document.querySelector("header .progress");
-const reduced = matchMedia("(prefers-reduced-motion:reduce)");
-function scroll() {
-  const total = document.documentElement.scrollHeight - innerHeight;
-  const ratio = total > 0 ? Math.min(1, Math.max(0, scrollY / total)) : 0;
-  progress.style.transform = "scaleX(" + ratio + ")";
-  if (hero && !reduced.matches)
-    hero.style.transform =
-      "scale(1.1) translateY(" + Math.min(scrollY * 0.04, 20) + "px)";
-}
-scroll();
-window.addEventListener("scroll", scroll, { passive: true });
-window.addEventListener("resize", scroll);
-new ResizeObserver(scroll).observe(document.body);
-const observer = new IntersectionObserver(
-  (entries) =>
-    entries.forEach((e) => {
-      if (e.isIntersecting) {
-        e.target.classList.add("seen");
-        observer.unobserve(e.target);
-      }
-    }),
-  { threshold: 0.03 },
-);
-requestAnimationFrame(() =>
-  document
-    .querySelectorAll(".reveal")
-    .forEach((section) => observer.observe(section)),
-);

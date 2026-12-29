@@ -11,33 +11,21 @@ import {
   Call,
   num,
 } from "./ui.jsx";
-const photos = {
-  records: [3, 4, 8, 16, 21, 30, 34, 36, 37, 41],
-  reporting: [5, 6, 10, 12, 14, 20, 31, 33, 38],
-  towers: [1, 11, 18, 26, 28, 29],
-  office: [2, 9, 19, 32],
-  machinery: [13, 17, 39],
-  warehouse: [22, 23, 24, 25, 27, 35, 40],
-  team: [7, 15],
-};
-function imageFor(id) {
-  return Object.keys(photos).find((key) => photos[key].includes(id));
-}
+import { imageFor } from "./photos.js";
 export function Home() {
   const {
     page: { sections: s },
     directory,
+    faq,
   } = useContext(Context);
-  const [intro, practices, tasks, example, q1, q2, closing] = s;
+  const [intro, practices, tasks, example, why, trade, closing] = s;
   return (
     <>
       <Section className="hero">
         <div className="hero-grid">
           <div className="hero-copy">
             <div className="heading">
-              <div className="eyebrow">
-                Ahmedabad &nbsp; / &nbsp; Since 2009
-              </div>
+              <div className="eyebrow">AKSHARARTH FINANCIAL ADVISORY</div>
               <H1 title={intro.title} />
               <Blocks blocks={[intro.blocks[0]]} />
             </div>
@@ -53,26 +41,28 @@ export function Home() {
               ))}
             </div>
             <div className="practice-links">
-              {practices.groups.map((g) => (
-                <a href={g.blocks[1].links[0].href} key={g.title}>
-                  {g.title}
-                  <Icon size={18} />
-                </a>
-              ))}
+              <a href="/loans/">
+                Finance products
+                <Icon size={16} />
+              </a>
+              <a href="/subsidies-incentives/">
+                Subsidies &amp; incentives
+                <Icon size={16} />
+              </a>
             </div>
           </div>
           <div className="hero-visual">
             <Photo name="towers" hero />
-            <span className="photo-label">GROWTH WITH PURPOSE</span>
+
             <div className="journey-float">
-              <small>YOUR FINANCIAL JOURNEY</small>
-              {[2, 9, 10].map((id, i) => {
+              <small>EXPLORE FINANCE</small>
+              {[15, 11, 22].map((id, i) => {
                 const p = directory.find((p) => p.id === id);
                 return (
                   <div key={id}>
                     <a href={p.path}>
                       <span>{num(i + 1)}</span>
-                      {p.menu}
+                      {p.label}
                       <Icon />
                     </a>
                   </div>
@@ -86,12 +76,15 @@ export function Home() {
         <h2>{practices.title}</h2>
         <div className="pair">
           {practices.groups.map((g, i) => (
-            <article
-              key={g.title}
-              id={i ? "financing" : "accounting"}
-              className="practice"
-            >
-              <Icon name={i ? "chart" : "layers"} size={31} />
+            <article key={g.title} className="practice">
+              <Icon
+                name={
+                  ["layers", "building", "chart", "export", "import", "globe"][
+                    i
+                  ]
+                }
+                size={31}
+              />
               <h3>{g.title}</h3>
               <Blocks blocks={g.blocks} />
             </article>
@@ -101,7 +94,7 @@ export function Home() {
       <Section className="tasks">
         <div className="split">
           <div>
-            <div className="eyebrow">Accounting &amp; finance</div>
+            <div className="eyebrow">FIND A FACILITY</div>
             <h2>{tasks.title}</h2>
           </div>
           <div className="task-list">
@@ -118,10 +111,25 @@ export function Home() {
         <div className="split">
           <Photo name="machinery" />
           <div>
-            <div className="eyebrow">An example</div>
+            <div className="eyebrow">SUBSIDY &amp; INCENTIVE DESK</div>
             <h2>{example.title}</h2>
             <Blocks blocks={example.blocks} />
           </div>
+        </div>
+      </Section>
+      <Section className="blue trade-feature">
+        <div className="split">
+          <h2>{trade.title}</h2>
+          <Blocks blocks={trade.blocks} />
+        </div>
+      </Section>
+      <Section className="home-why">
+        <div className="split">
+          <div>
+            <div className="eyebrow">OUR APPROACH</div>
+            <h2>{why.title}</h2>
+          </div>
+          <Blocks blocks={why.blocks} />
         </div>
       </Section>
       <Section className="home-questions" id="faq">
@@ -134,8 +142,9 @@ export function Home() {
             </a>
           </div>
           <div className="questions">
-            <Question section={q1} />
-            <Question section={q2} />
+            {faq.map((item) => (
+              <Question section={item} key={item.title} />
+            ))}
           </div>
         </div>
       </Section>
@@ -154,7 +163,7 @@ export function Opening() {
   const { page, directory } = useContext(Context);
   const parent = directory.find((p) => p.menu === page.menu);
   const intro = page.sections[0];
-  const compact = [41, 42].includes(page.id);
+  const compact = [41, 42, 45].includes(page.id);
   return (
     <Section className={"opening page-opening" + (compact ? " compact" : "")}>
       <nav className="crumbs" aria-label="Breadcrumb">
@@ -170,7 +179,17 @@ export function Opening() {
       </nav>
       <div className={compact ? "" : "intro-grid"}>
         <div className="heading">
-          {page.id === 36 && <div className="eyebrow">Since 2009</div>}
+          {page.id === 43 && (
+            <div className="eyebrow">
+              AKSHARARTH SUBSIDY &amp; INCENTIVE DESK
+            </div>
+          )}
+          {page.previous && (
+            <p className="legacy-note">
+              <strong>{page.previous}</strong> is no longer listed as a
+              standalone service. Contact our team to check availability.
+            </p>
+          )}
           <H1 title={intro.title} />
           <Blocks blocks={intro.blocks} />
           {page.action && <Call />}
@@ -183,80 +202,6 @@ export function Opening() {
         {!compact && <Photo name={imageFor(page.id)} hero />}
       </div>
     </Section>
-  );
-}
-
-function Explorer({ items }) {
-  const [selected, select] = useState(0);
-  const [mobile, setMobile] = useState(false);
-  const { ready } = useContext(Context);
-  React.useEffect(() => {
-    const screen = matchMedia("(max-width:720px)");
-    function syncMode() {
-      setMobile(screen.matches);
-      if (!screen.matches) select((current) => current ?? 0);
-    }
-    syncMode();
-    screen.addEventListener("change", syncMode);
-    return () => {
-      screen.removeEventListener("change", syncMode);
-    };
-  }, []);
-  function choose(i, button) {
-    if (selected === i) {
-      if (mobile) select(null);
-      else button.nextElementSibling.querySelector("a")?.focus();
-      return;
-    }
-    select(i);
-    if (mobile)
-      requestAnimationFrame(() => {
-        const top = button.getBoundingClientRect().top;
-        const bottom = button.nextElementSibling.getBoundingClientRect().bottom;
-        if (top < 84 || bottom > window.innerHeight)
-          button.scrollIntoView({ block: "start", behavior: "instant" });
-      });
-  }
-  return (
-    <div className="explorer">
-      {items.map(([link, description], i) => (
-        <div key={link.id} className="service-row">
-          {ready ? (
-            <button
-              type="button"
-              aria-expanded={i === selected}
-              aria-controls={"service-" + link.id}
-              className={"service-tab" + (i === selected ? " active" : "")}
-              onClick={(event) => choose(i, event.currentTarget)}
-            >
-              <span className="number">{num(i + 1)}</span>
-              {link.label}
-              <Icon
-                name={mobile ? (i === selected ? "minus" : "plus") : "right"}
-              />
-            </button>
-          ) : (
-            <a className="service-tab" href={link.href}>
-              <span className="number">{num(i + 1)}</span>
-              {link.label}
-              <Icon />
-            </a>
-          )}
-          <article
-            className="detail"
-            id={"service-" + link.id}
-            hidden={selected !== i}
-          >
-            <Photo name={imageFor(link.id)} />
-            <div className="detail-copy">
-              <h3>{link.label}</h3>
-              <p>{description.replace(/^ — /, "")}</p>
-              <Button href={link.href}>{link.label}</Button>
-            </div>
-          </article>
-        </div>
-      ))}
-    </div>
   );
 }
 
@@ -376,15 +321,8 @@ export function Article() {
   const rest = page.sections.slice(1);
   const next = rest.at(-1).title === "Explore next" ? rest.pop() : null;
   const guides = page.id === 38 ? rest.splice(0, 2) : null;
-  const explorer = page.id === 2 ? rest.shift() : null;
   return (
     <>
-      {explorer && (
-        <Section className="catalog">
-          <h2>{explorer.title}</h2>
-          <Explorer items={explorer.blocks[0].list} />
-        </Section>
-      )}
       {guides && (
         <Section className="catalog">
           <GuideCards items={guides} />
@@ -419,7 +357,18 @@ export function Article() {
               ) : (
                 <Blocks blocks={s.blocks} />
               )}
-              {s.groups.length > 0 && <SubSections items={s.groups} />}
+              {s.groups.length > 0 &&
+                (page.id === 38 ? (
+                  <div className="questions">
+                    {s.groups.map((q) => (
+                      <Question key={q.title} section={q} />
+                    ))}
+                  </div>
+                ) : page.id === 44 && i === 1 ? (
+                  <ClientVoices stories={s.groups} />
+                ) : (
+                  <SubSections items={s.groups} />
+                ))}
             </section>
           ))}
         </div>
@@ -429,82 +378,62 @@ export function Article() {
   );
 }
 
+function ClientVoices({ stories }) {
+  const [current, choose] = useState(0);
+  const { ready } = useContext(Context);
+  const move = (delta) =>
+    choose((n) => (n + delta + stories.length) % stories.length);
+  return (
+    <div className="voices">
+      <div className="voices-controls" hidden={!ready}>
+        <button
+          type="button"
+          aria-label="Previous example"
+          onClick={() => move(-1)}
+        >
+          <Icon name="left" />
+        </button>
+        <span>
+          {num(current + 1)} / {stories.length}
+        </span>
+        <button type="button" aria-label="Next example" onClick={() => move(1)}>
+          <Icon name="right" />
+        </button>
+      </div>
+      <div aria-live="polite" aria-atomic="true">
+        {stories.map((story, i) => (
+          <figure key={story.title} hidden={ready && current !== i}>
+            <figcaption>
+              Illustrative example {num(i + 1)} · {story.blocks[0].text}
+            </figcaption>
+            <h3>{story.title}</h3>
+            <blockquote>{story.blocks[1].text}</blockquote>
+            <Blocks blocks={[story.blocks[2]]} />
+          </figure>
+        ))}
+      </div>
+    </div>
+  );
+}
 export function FAQ() {
   const {
     page: { sections: s },
   } = useContext(Context);
-  const group = (title, items) => (
-    <Section key={title} className="q-section">
-      <div className="split">
-        <h2>{title}</h2>
-        <div className="questions">
-          {items.map((item) => (
-            <Question section={item} key={item.title} />
-          ))}
-        </div>
-      </div>
-    </Section>
-  );
   return (
     <>
-      {group("Getting started", s.slice(1, 7))}
-      {group(s[7].title, s[7].groups)}
-      {group(s[8].title, [...s[8].groups, ...s.slice(9, -1)])}
-      <Next section={s.at(-1)} />
-    </>
-  );
-}
-export function About() {
-  const {
-    page: {
-      sections: [, history, meaning],
-    },
-  } = useContext(Context);
-  return (
-    <>
-      <Section className="growth">
-        <div className="split">
-          <h2>{history.title}</h2>
-          <Blocks blocks={history.blocks} />
-        </div>
-        <div className="timeline">
-          {[
-            ["2009", "Seven founding clients"],
-            ["2019", "375+ companies served"],
-            ["2024", "700+ business relationships"],
-          ].map(([n, t]) => (
-            <div key={n}>
-              <i />
-              <strong>{n}</strong>
-              {t}
+      {s.slice(1, -1).map((section) => (
+        <Section key={section.title} className="q-section">
+          <div className="split">
+            <h2>{section.title}</h2>
+            <div className="questions">
+              {section.groups.map((q) => (
+                <Question section={q} key={q.title} />
+              ))}
             </div>
-          ))}
-        </div>
-      </Section>
-      <Section className="blue purpose">
-        <div className="split">
-          <h2>{meaning.title}</h2>
-          <Blocks blocks={meaning.blocks} />
-        </div>
-        <div className="ribbon" aria-hidden="true">
-          <div className="ribbon-track">
-            {[0, 1].map((i) => (
-              <div key={i}>
-                {[
-                  "Accounting & Advisory",
-                  "Loans & Financing",
-                  "Growth with Purpose",
-                ].map((t) => (
-                  <span key={t}>
-                    {t}
-                    <Icon name="star" size={27} />
-                  </span>
-                ))}
-              </div>
-            ))}
           </div>
-        </div>
-      </Section>
+        </Section>
+      ))}
+      <Next section={s.at(-1)} />
     </>
   );
 }
@@ -573,7 +502,20 @@ export function Process() {
             <div className="step-top">
               <span>{num(i + 1)}</span>
               <Icon
-                name={["search", "chart", "layers", "check", "people"][i]}
+                name={
+                  [
+                    "search",
+                    "chart",
+                    "layers",
+                    "check",
+                    "building",
+                    "export",
+                    "people",
+                    "check",
+                    "copy",
+                    "import",
+                  ][i]
+                }
                 size={28}
               />
             </div>

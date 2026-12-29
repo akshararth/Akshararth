@@ -5,13 +5,16 @@ import React, {
   useRef,
   useState,
 } from "react";
+import { photoHeight } from "./photos.js";
 import { paths } from "./icons.js";
 export const Context = createContext(null);
 export const num = (n) => String(n).padStart(2, "0");
 export const topicFor = (p) =>
-  ["Accounting", "Loans", "Finance"].includes(p?.menu)
-    ? p.menu
-    : "Help me decide";
+  p?.id === 43
+    ? "Subsidy"
+    : ["Funding", "Trade"].includes(p?.menu)
+      ? "Funding"
+      : "General";
 
 export function Icon({ name = "arrow", size = 20 }) {
   return (
@@ -52,6 +55,8 @@ export function Photo({ name = "records", hero = false }) {
       <img
         src={"/photos/" + name + ".jpg"}
         alt=""
+        width={1000}
+        height={photoHeight(name)}
         loading={hero ? "eager" : "lazy"}
         fetchPriority={hero ? "high" : "auto"}
       />
@@ -59,8 +64,16 @@ export function Photo({ name = "records", hero = false }) {
   );
 }
 export function H1({ title }) {
+  if (title === "Financial Strategy. Structured Funding. Business Growth.")
+    return (
+      <h1>
+        <span>Financial Strategy.</span>{" "}
+        <span className="keyword">Structured Funding.</span>{" "}
+        <span>Business Growth.</span>
+      </h1>
+    );
   const hit = title.match(
-    /Ahmedabad|Purpose|Akshararth|GST|business finance|working capital|accounting|finance|advisory|loans?|credit|consultation|[\w]+(?=\??$)/i,
+    /subsidy|incentives|funding|voices|Akshararth|business finance|working capital|finance|advisory|loans?|credit|consultation|[\w]+(?=\??$)/i,
   );
   if (!hit) return <h1>{title}</h1>;
   const word = title.endsWith("Ahmedabad") ? "Ahmedabad" : hit[0],
@@ -476,8 +489,30 @@ export function Header() {
     </>
   );
 }
+export function ContactLinks({ footer = false }) {
+  const {
+    contacts: { phone, general, queries },
+  } = useContext(Context);
+  return [
+    [phone, "phone", ""],
+    [general, "mail", "General information"],
+    [queries, "mail", "Mail queries"],
+  ].map(([link, icon, caption]) => (
+    <a
+      key={link.href}
+      href={link.href}
+      className={footer ? "footer-row" : undefined}
+    >
+      <Icon name={icon} size={footer ? 20 : 19} />
+      <span>
+        {caption && <span className="contact-caption">{caption}</span>}
+        {link.label}
+      </span>
+    </a>
+  ));
+}
 export function Footer() {
-  const { directory, contacts, address, enquiry, disclaimer } =
+  const { directory, contacts, address, enquiry, disclaimer, hours } =
     useContext(Context);
   return (
     <footer className="blue brand-footer">
@@ -493,21 +528,26 @@ export function Footer() {
               />
             </a>
             <h2>
-              Growth with <br />
-              Purpose<span>.</span>
+              Expanding Life<span>,</span> <br />
+              Elevating Futures
             </h2>
-            <p>Ahmedabad, Gujarat.</p>
+            <p>Akshararth Financial Advisory</p>
             <Button href={enquiry}>Contact Akshararth</Button>
           </div>
           <nav aria-label="Footer navigation">
             <h3>Explore</h3>
             <div className="footer-links">
-              {byGroup(directory, "menu").map(([menu, [item]]) => (
-                <a key={menu} href={menu === "Contact" ? enquiry : item.path}>
-                  <Icon name="right" size={14} />
-                  {menu}
-                </a>
-              ))}
+              {[36, 15, 11, 12, 13, 22, 23, 24, 26, 28, 20, 43, 38, 41].map(
+                (id) => {
+                  const entry = directory.find((item) => item.id === id);
+                  return (
+                    <a key={id} href={entry.path}>
+                      <Icon name="right" size={14} />
+                      {entry.label}
+                    </a>
+                  );
+                },
+              )}
             </div>
           </nav>
           <div className="footer-contact">
@@ -516,14 +556,13 @@ export function Footer() {
               <Icon name="pin" />
               <span>{address}</span>
             </div>
-            {contacts.map((c, i) => (
-              <div key={c.href} className="footer-row">
-                <Icon name={i ? "mail" : "phone"} />
-                <a href={c.href}>{c.label}</a>
-              </div>
-            ))}
+            <div className="footer-row">
+              <Icon name="clock" />
+              <span>{hours}</span>
+            </div>
+            <ContactLinks footer />
             <a
-              href="https://wa.me/919316516654"
+              href={contacts.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
               className="footer-outline"
@@ -536,6 +575,11 @@ export function Footer() {
         </div>
         <div className="footer-bottom">
           <p>{disclaimer}</p>
+          <nav aria-label="Website information" className="legal-links">
+            <a href="/website-information/#section-1">Privacy policy</a>
+            <a href="/website-information/#section-2">Terms and conditions</a>
+            <a href="/website-information/#section-3">Disclaimer</a>
+          </nav>
           <div className="footer-bottom-row">
             <span>© 2026 Akshararth. All rights reserved.</span>
             <a href="#top" className="footer-outline">

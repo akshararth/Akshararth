@@ -14,8 +14,8 @@ const directory = parts.map((part) => {
   );
   return { id: Number(num), menu, group, label, path };
 });
-assert.equal(new Set(directory.map((p) => p.id)).size, 42);
-assert.equal(new Set(directory.map((p) => p.path)).size, 42);
+assert.equal(new Set(directory.map((p) => p.id)).size, 37);
+assert.equal(new Set(directory.map((p) => p.path)).size, 37);
 
 function inline(tokens) {
   return tokens.map((t) => {
@@ -106,10 +106,6 @@ export const pages = parts.map((part, i) => {
       form.match(new RegExp("\\*\\*" + name + "\\*\\* — (.+)"))[1].trim();
     page.form = {
       title: form.split("\n")[0],
-      fields: [...form.matchAll(/^- \*\*(.+?)\*\*(.*)$/gm)].map((m) => [
-        m[1],
-        m[2].trim(),
-      ]),
       consent: label("Checkbox"),
       button: label("Button"),
       failure: label("If delivery fails"),
@@ -118,11 +114,33 @@ export const pages = parts.map((part, i) => {
   return page;
 });
 const contact = pages.find((p) => p.id === 42);
+const [phone, general, queries] = contact.sections[1].blocks[0].links;
+assert(phone.href.startsWith("tel:+"));
+for (const email of [general, queries])
+  assert.equal(email.href, "mailto:" + email.label);
+const whatsapp = "https://wa.me/" + phone.href.slice(5);
 export const shared = {
   directory,
   address: contact.sections[2].blocks[0].text[0],
-  contacts: contact.sections[1].blocks[0].links,
+  contacts: { phone, general, queries, whatsapp },
+  hours: contact.sections[3].blocks[0].text[0],
+  faq: pages
+    .find((p) => p.id === 41)
+    .sections.slice(1, -1)
+    .flatMap((g) => g.groups)
+    .filter((q, i) => [0, 9, 12].includes(i)),
   disclaimer:
-    "Akshararth provides advisory and coordination services. Lenders independently determine eligibility, rates, security, sanction and release. Examples are illustrative. Confirm current scheme conditions and professional scope for individual cases.",
+    "Akshararth Financial Advisory provides advice and loan facilitation. We are not a lender. We cannot guarantee credit approval, disbursement, rates, limits, collateral terms or incentives. Lenders and government authorities make independent decisions under their current rules.",
 };
-export const aliases = { "/services/": 2, "/who-we-serve/": 35 };
+export const aliases = { "/services/": 9, "/who-we-serve/": 35 };
+// Preserve previous bookmarks without advertising services outside the new scope.
+export const retired = {
+  "/accounting-advisory/": "Accounting and advisory",
+  "/bookkeeping/": "Bookkeeping",
+  "/audit-compliance/": "Audit and compliance",
+  "/tax-gst/": "Tax and GST",
+  "/virtual-cfo/": "Virtual CFO",
+  "/startup-advisory/": "Start-up advisory",
+  "/transaction-advisory/": "Transaction advisory",
+  "/home-personal-loans/": "Home and personal loans",
+};
