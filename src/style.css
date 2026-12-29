@@ -1132,7 +1132,8 @@ footer small {
   height: auto;
 }
 .footer-brand h2 {
-  font-size: clamp(24px, 2.8vw, 34px);
+  font-size: clamp(23px, 2.48vw, 33px);
+  letter-spacing: -0.038em;
   line-height: 1.18;
   margin: 0;
 }
@@ -1177,7 +1178,22 @@ footer small {
   font-size: 14px;
   min-width: 0;
 }
-.footer-row a,
+a.footer-row {
+  align-items: center;
+  min-height: 40px;
+}
+a.footer-row:hover > span,
+.contact-links a:hover > span {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.contact-caption {
+  display: block;
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.025em;
+  line-height: 1.5;
+}
 .footer-row span {
   overflow-wrap: anywhere;
   min-width: 0;
@@ -1697,7 +1713,9 @@ body {
 }
 .copy p + p,
 .copy p + ul,
-.copy ul + p {
+.copy ul + p,
+.copy > * + .table-wrap,
+.copy > .table-wrap + * {
   margin-top: 18px;
 }
 .copy p a,
@@ -2528,4 +2546,313 @@ tbody tr:last-child td {
   .nav-wrap {
     padding-inline: 26px;
   }
+}
+
+/* Funding and trade pages */
+.hero-copy h1 span {
+  display: block;
+}
+.hero-copy .keyword {
+  position: relative;
+  width: fit-content;
+}
+.hero-copy .keyword::after {
+  content: "";
+  height: 0.068em;
+  width: 29%;
+  border-radius: 1em;
+  position: absolute;
+  left: 0.04em;
+  bottom: 0.005em;
+  background: var(--orange);
+}
+.hero-copy h1 {
+  font-size: clamp(28px, 4.06vw, 55px);
+  line-height: 1.18;
+}
+.hero-copy .eyebrow {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+}
+.hero-copy .eyebrow:before {
+  content: "";
+  width: 24px;
+  border-top: 3px solid var(--orange);
+}
+.hero-visual {
+  justify-content: flex-end;
+}
+.practices .pair {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.practice {
+  padding: clamp(20px, 2.1vw, 30px);
+}
+.practice h3 {
+  font-size: clamp(22px, 2vw, 27px);
+}
+.practice .copy p {
+  font-size: 14px;
+}
+.home-why {
+  border-bottom: 1px solid var(--line);
+}
+.legal-links,
+.voices-controls,
+.type-switch,
+.more-fields summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.legal-links {
+  margin-top: 10px;
+  flex-wrap: wrap;
+  gap: 0 28px;
+}
+.legal-links a {
+  font-size: 13px;
+  line-height: 1.6;
+  padding: 12px 0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.brand-footer .footer-links {
+  gap: 2px 12px;
+}
+.brand-footer .footer-links a {
+  font-size: 13px;
+  line-height: 1.45;
+}
+.footer-links a:hover,
+.legal-links a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--orange);
+  text-underline-offset: 4px;
+}
+.legacy-note {
+  padding: 12px 16px;
+  border-left: 3px solid var(--orange);
+  margin: 0 0 20px;
+}
+.voices-controls {
+  justify-content: flex-start;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+.voices-controls button {
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: white;
+}
+.voices-controls button:hover {
+  background: var(--blue);
+  color: white;
+}
+.voices figure {
+  padding: clamp(20px, 3.5vw, 42px);
+  background: var(--blue);
+  color: white;
+  margin: 0 0 14px;
+  border-radius: 14px;
+  animation: detail-in 0.23s ease;
+}
+.voices figcaption {
+  font-size: 13px;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+.voices h3 {
+  font-size: clamp(21px, 2.2vw, 29px);
+  letter-spacing: -0.025em;
+}
+.voices blockquote {
+  font-size: clamp(15px, 1.2vw, 18px);
+  margin: 18px 0;
+  line-height: 1.8;
+}
+.voices .copy {
+  border-top: 1px solid #ffffff50;
+  padding-top: 18px;
+}
+.voices .copy p {
+  font-size: 14px;
+}
+.voices .copy strong {
+  color: white;
+}
+.type-switch {
+  padding: 5px;
+  background: #004aad09;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  align-items: stretch;
+  gap: 4px;
+}
+.type-switch button {
+  background: transparent;
+  border: 0;
+  padding: 10px 5px;
+  border-radius: 9px;
+  min-height: 46px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.type-switch button[aria-pressed="true"] {
+  background: var(--blue);
+  color: white;
+}
+.form label:not(.consent) {
+  display: grid;
+  grid-template-rows: auto auto;
+  align-content: start;
+}
+.form label span:first-child {
+  line-height: 1.45;
+}
+.form .draft p {
+  margin: 12px 0;
+}
+.form .draft .btn {
+  width: auto;
+  margin: 0;
+}
+.more-fields {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.more-fields summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.55;
+  justify-content: space-between;
+  padding: 16px 0;
+  list-style: none;
+}
+.more-fields summary::-webkit-details-marker {
+  display: none;
+}
+.more-fields summary svg {
+  color: var(--orange);
+}
+.more-fields[open] summary svg {
+  transform: rotate(45deg);
+}
+.more-fields > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  padding-bottom: 20px;
+}
+.more-fields label > span:first-child {
+  min-height: 2.9em;
+}
+.chapter .card .checks {
+  grid-template-columns: 1fr;
+}
+.chapter .cards {
+  margin-top: 20px;
+}
+.steps .step,
+.checks li span,
+.practice-links a,
+.practice,
+.btn,
+.footer-links a,
+.voices,
+.dropdown a,
+.type-switch button,
+.step h2 {
+  overflow-wrap: anywhere;
+}
+@media (min-width: 1051px) {
+  .steps .step {
+    padding: 19px 15px;
+  }
+  .step h2 {
+    font-size: clamp(15px, 1.5vw, 19px);
+  }
+  .brand-footer .footer-grid {
+    grid-template-columns: 0.85fr 1.25fr 1fr;
+  }
+}
+@media (min-width: 721px) and (max-width: 1024px) {
+  .practices .pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hero-copy .btn {
+    font-size: 12px;
+    padding: 11px 15px;
+  }
+}
+@media (max-width: 720px) {
+  .practices .pair {
+    grid-template-columns: 1fr;
+  }
+  .hero-copy h1 {
+    font-size: clamp(26px, 8.55vw, 50px);
+  }
+  .hero-copy .eyebrow {
+    font-size: 10px;
+  }
+  .hero .actions .btn {
+    padding: 11px 14px;
+  }
+  .hero-copy .practice-links a {
+    font-size: 12px;
+  }
+  .step-dots {
+    gap: 3px;
+  }
+  .step-dots button {
+    min-width: 0;
+  }
+  .intro-grid .heading h1,
+  .opening h1 {
+    font-size: clamp(28px, 7.65vw, 44px);
+  }
+}
+@media (max-width: 599px) {
+  .form .more-fields > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .more-fields label > span:first-child {
+    min-height: 0;
+  }
+  .type-switch button {
+    font-size: 12px;
+  }
+  .form .draft .btn {
+    width: 100%;
+  }
+  .hero .practice-links {
+    gap: 8px 14px;
+  }
+  .hero .practice-links a {
+    gap: 3px;
+  }
+  .hero .btn {
+    letter-spacing: -0.015em;
+  }
+}
+@media (max-width: 365px) {
+  .hero .actions .btn {
+    width: 100%;
+  }
+  .hero-copy .practice-links a {
+    font-size: 11px;
+  }
+}
+[hidden] {
+  display: none !important;
 }

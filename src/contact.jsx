@@ -1,84 +1,153 @@
 import React, { useState, useContext, useEffect, useRef } from "react";
-import { Icon, Context, Section, Blocks, topicFor } from "./ui.jsx";
+import {
+  Icon,
+  Context,
+  Section,
+  Blocks,
+  topicFor,
+  ContactLinks,
+} from "./ui.jsx";
 
-const other = "Help me decide";
-const topics = ["Accounting", "Loans", "Finance", other];
-const phonePattern = String.raw`(?=(?:\D*\d){7,15}\D*$)\+?(?:[0-9 .\-]|\([0-9 ]+\))+`;
-const emailPattern = String.raw`[^@\s]+@[^@\s.]+(?:\.[^@\s.]+)+`;
-
-function validationMessage(field) {
-  switch (field.name) {
-    case "name":
-      return "Enter your name.";
-    case "city":
-      return "Enter your city for this financing enquiry.";
-    case "contact":
-      return field.type === "email"
-        ? "Enter an email address such as name@example.com."
-        : "Enter a phone number with 7 to 15 digits. Use + only at the start.";
-    case "message":
-      return "Describe what you need help with.";
-    case "consent":
-      return "Select the checkbox to allow Akshararth to contact you.";
-  }
+const identity = [
+  ["name", "Name", "name"],
+  ["company", "Company or firm", "organization"],
+  ["phone", "Mobile number", "tel"],
+  ["email", "Email", "email"],
+  ["city", "City or project location", "address-level2"],
+  ["industry", "Industry or business type"],
+];
+const trade = [
+  "trade",
+  "Export or import activity",
+  [
+    "Domestic only",
+    "Exports",
+    "Imports",
+    "Both exports and imports",
+    "Planning international trade",
+  ],
+];
+const finance = [
+  ["turnover", "Annual turnover"],
+  ["bank", "Existing bank"],
+  ["loan", "Existing loans"],
+  ["funding", "Funding required"],
+  ["purpose", "Purpose of funding"],
+  ["timeline", "Funding timeline"],
+  trade,
+  ["security", "Available security"],
+];
+const incentive = [
+  ["business", "Business status", ["New business", "Existing business"]],
+  [
+    "project",
+    "Project type",
+    [
+      "New unit",
+      "Expansion",
+      "Modernisation",
+      "Diversification",
+      "Relocation",
+      "Other",
+    ],
+  ],
+  ["investment", "Proposed investment"],
+  ["plant", "Plant and machinery investment"],
+  ["jobs", "Expected employment"],
+  trade,
+  ["bankFinance", "Existing bank finance"],
+  ["funding", "Funding required"],
+  ["stage", "Current project stage"],
+];
+const message = ["message", "Message"];
+const titles = { Funding: "Funding assessment", Subsidy: "Subsidy assessment" };
+const required = ["name", "company", "city", "message"];
+const labels = Object.fromEntries([
+  ...identity,
+  ...finance,
+  ...incentive,
+  message,
+]);
+const amountFields = [
+  "turnover",
+  "loan",
+  "funding",
+  "investment",
+  "plant",
+  "bankFinance",
+];
+function validate(data) {
+  const errors = {};
+  for (const k of required)
+    if (!data[k]?.trim())
+      errors[k] = "Please enter " + labels[k].toLowerCase() + ".";
+  const phone = data.phone?.trim(),
+    email = data.email?.trim();
+  if (!phone && !email)
+    errors.phone = "Add a mobile number or an email address.";
+  if (
+    (phone && !/^\+?[0-9 ()-]+$/.test(phone)) ||
+    (phone && !/^\d{7,15}$/.test(phone.replace(/\D/g, "")))
+  )
+    errors.phone = "Enter a phone number with 7 to 15 digits.";
+  if (email && !/^[^@\s]+@[^@\s.]+(?:\.[^@\s.]+)+$/.test(email))
+    errors.email = "Enter an email address such as name@example.com.";
+  if (!data.consent)
+    errors.consent = "Please confirm that Akshararth may contact you.";
+  return errors;
 }
-
-function Draft({ body, contacts, failed, failure }) {
-  const [copy, setCopy] = useState("");
-  const backup = useRef(null);
-  const feedback = useRef(null);
+function Draft({ body, contacts, subject }) {
+  const [copy, setCopy] = useState(false);
+  const ref = useRef(null);
   useEffect(() => {
-    if (feedback.current.getBoundingClientRect().bottom > window.innerHeight)
-      feedback.current.scrollIntoView({ block: "nearest" });
-  }, []);
-  async function copyMessage() {
+    ref.current?.focus({ preventScroll: true });
+    ref.current?.scrollIntoView({ block: "nearest" });
+  }, [body]);
+  async function copyDraft() {
     try {
       await navigator.clipboard.writeText(body);
-      setCopy("copied");
+      setCopy(true);
     } catch {
-      setCopy("manual");
-      requestAnimationFrame(() => {
-        backup.current?.focus();
-        backup.current?.select();
-      });
+      ref.current.focus();
+      ref.current.select();
     }
   }
+  const href =
+    contacts.queries.href +
+    "?subject=" +
+    encodeURIComponent(subject) +
+    "&body=" +
+    encodeURIComponent(body);
   return (
-    <div ref={feedback}>
+    <div className="full draft">
+      <label>
+        Review your draft
+        <textarea readOnly ref={ref} rows={7} value={body} />
+      </label>
       <p>
-        {failed
-          ? failure + " You can also copy your message and email it to"
-          : "Send the draft in your email app to complete your enquiry. If the app didn’t open, copy your message and email it to"}{" "}
-        <a href={contacts[1].href}>{contacts[1].label}</a> or{" "}
-        <a href={contacts[0].href}>{contacts[0].label}</a>.
+        Nothing has been sent. Send the draft from your email app or copy it
+        into a message to{" "}
+        <a href={contacts.queries.href}>{contacts.queries.label}</a>.
       </p>
-      <button type="button" className="btn outline" onClick={copyMessage}>
-        {copy === "copied" ? "Message copied" : "Copy message"}
-        <Icon name={copy === "copied" ? "check" : "copy"} size={18} />
-      </button>
-      {copy === "manual" && (
-        <label>
-          Copy the selected text into your email app
-          <textarea ref={backup} readOnly value={body} rows={6} />
-        </label>
-      )}
+      <div className="actions">
+        {href.length < 1900 && (
+          <a className="btn" href={href}>
+            Open email app <Icon name="mail" size={18} />
+          </a>
+        )}
+        <button
+          type="button"
+          className="btn outline"
+          onClick={copyDraft}
+          aria-live="polite"
+        >
+          {copy ? "Copied" : "Copy message"}
+          <Icon name={copy ? "check" : "copy"} size={18} />
+        </button>
+      </div>
     </div>
   );
 }
-const oldServices = {
-  "Accounting & Bookkeeping": 3,
-  "Audit, Assurance & Compliance": 4,
-  "Taxation & GST": 5,
-  "CFO & Strategic Finance": 6,
-  "Start-up & MSME Solutions": 7,
-  "M&A, IPO & Capital Markets": 8,
-  "Business & Working Capital Loans": 12,
-  "Project & Trade Finance": 22,
-  "Property-Backed Financing": 18,
-  "Machinery & Industrial Financing": 17,
-  "MSME & Start-up Financing": 15,
-  "Supply Chain & Debt Solutions": 27,
-};
 export function Contact() {
   const {
     page: { sections: s, form },
@@ -86,39 +155,63 @@ export function Contact() {
     directory,
     ready,
   } = useContext(Context);
-  const [service, choose] = useState(other);
+  const [service, setService] = useState("Funding");
   const [origin, setOrigin] = useState("");
-  const [channel, setChannel] = useState("Email");
-  const [details, setDetails] = useState({ Email: "", Phone: "", city: "" });
-  const [draft, setDraft] = useState("");
+  const [data, setData] = useState({});
   const [errors, setErrors] = useState({});
-  const [failed, setFailed] = useState(false);
-  const city = service === "Loans" || service === "Finance";
+  const [draft, setDraft] = useState("");
   useEffect(() => {
-    const params = new URLSearchParams(location.search);
-    const value = params.get("service");
-    const from = directory.find(
-      (p) =>
-        p.id === Number(params.get("from")) ||
-        p.id === oldServices[value] ||
-        p.label === value,
-    );
-    const topic = topics.includes(value) ? value : topicFor(from);
-    choose(topic);
-    if (from && topicFor(from) === topic && from.id !== 42)
-      setOrigin(from.label);
+    const query = new URLSearchParams(location.search);
+    const from = directory.find((p) => p.id === Number(query.get("from")));
+    const topic =
+      query.get("service") === "Subsidy" || topicFor(from) === "Subsidy"
+        ? "Subsidy"
+        : "Funding";
+    setService(topic);
+    if (from && topicFor(from) === topic) setOrigin(from.label);
   }, []);
-  function remember(field, value) {
-    setDetails((previous) => ({ ...previous, [field]: value }));
+  const detail = service === "Subsidy" ? incentive : finance;
+  const subject =
+    "Akshararth — " + titles[service] + (origin ? " — " + origin : "");
+  function onChange(e) {
+    const { name, value, checked } = e.target;
+    setDraft("");
+    setData({ ...data, [name]: name === "consent" ? checked : value });
+    setErrors((prev) => ({
+      ...prev,
+      [name]: undefined,
+      ...(["email", "phone"].includes(name)
+        ? { phone: undefined, email: undefined }
+        : {}),
+    }));
   }
-  function fieldProps(name) {
+  function prepare(e) {
+    e.preventDefault();
+    const invalid = validate(data);
+    setErrors(invalid);
+    if (Object.keys(invalid).length) {
+      const field = Array.from(e.currentTarget.elements).find(
+        (el) => invalid[el.name],
+      );
+      requestAnimationFrame(() => {
+        field?.focus({ preventScroll: true });
+        field?.scrollIntoView({ block: "center", behavior: "instant" });
+      });
+      return;
+    }
+    const entries = [...identity, ...detail, message]
+      .filter(([k]) => data[k]?.trim())
+      .map(([k, label]) => label + ": " + data[k].trim());
+    setDraft([subject, "", ...entries, "", form.consent].join("\r\n"));
+  }
+  function aria(name) {
     return {
       name,
       "aria-invalid": errors[name] ? true : undefined,
       "aria-describedby": errors[name] ? name + "-error" : undefined,
     };
   }
-  function errorFor(name) {
+  function error(name) {
     return (
       errors[name] && (
         <span className="error" id={name + "-error"}>
@@ -127,222 +220,153 @@ export function Contact() {
       )
     );
   }
-  function prepare(e) {
-    e.preventDefault();
-    const invalid = Array.from(e.currentTarget.elements).filter(
-      (field) => field.willValidate && !field.validity.valid,
+  function field([key, title, options]) {
+    const req = required.includes(key),
+      props = { ...aria(key), value: data[key] || "", onChange, required: req };
+    return (
+      <label key={key} className={key === "message" ? "full" : undefined}>
+        <span>
+          {title}
+          {req ? " *" : ""}
+        </span>
+        {key === "message" ? (
+          <textarea
+            {...props}
+            maxLength={600}
+            rows={4}
+            placeholder={
+              service === "Funding"
+                ? "What do you need to finance, and when?"
+                : "What are you investing in, and where?"
+            }
+          />
+        ) : Array.isArray(options) ? (
+          <select {...props}>
+            <option value="">Select if applicable</option>
+            {options.map((v) => (
+              <option key={v}>{v}</option>
+            ))}
+          </select>
+        ) : (
+          <input
+            {...props}
+            autoComplete={options || "off"}
+            type={key === "phone" ? "tel" : key === "email" ? "email" : "text"}
+            maxLength={key === "phone" ? 24 : 100}
+            placeholder={
+              amountFields.includes(key) ? "Approximate amount in ₹" : undefined
+            }
+          />
+        )}
+        {error(key)}
+      </label>
     );
-    if (invalid.length) {
-      setErrors(
-        Object.fromEntries(
-          invalid.map((field) => [field.name, validationMessage(field)]),
-        ),
-      );
-      requestAnimationFrame(() => {
-        invalid[0].focus({ preventScroll: true });
-        invalid[0].scrollIntoView({ block: "center", behavior: "instant" });
-      });
-      return;
-    }
-    const fields = new FormData(e.currentTarget);
-    const topic = service + (origin ? " — " + origin : "");
-    const body = [
-      "Name: " + fields.get("name").trim(),
-      channel + ": " + fields.get("contact").trim(),
-      "Service: " + topic,
-      ...(city ? ["City: " + fields.get("city").trim()] : []),
-      "",
-      fields.get("message").trim(),
-      "",
-      form.consent,
-    ].join("\r\n");
-    const href =
-      contacts[1].href +
-      "?subject=" +
-      encodeURIComponent("Akshararth enquiry — " + topic) +
-      "&body=" +
-      encodeURIComponent(body);
-    setDraft(body);
-    try {
-      window.location.assign(href);
-    } catch {
-      setFailed(true);
-    }
   }
-  const [name, how, topic, where, message] = form.fields;
   return (
     <Section className="contact-section">
       <div className="contact-grid">
         <div className="contact-info">
           <h2>{s[1].title}</h2>
           <div className="contact-links">
-            {contacts.map((l, i) => (
-              <a key={l.href} href={l.href}>
-                <Icon name={i ? "mail" : "phone"} size={19} />
-                {l.label}
-              </a>
-            ))}
+            <ContactLinks />
           </div>
-          {s.slice(2).map((b) => (
-            <div key={b.title}>
-              <h2>{b.title}</h2>
-              <Blocks blocks={b.blocks} />
+          {s.slice(2).map((section) => (
+            <div key={section.title}>
+              <h2>{section.title}</h2>
+              <Blocks blocks={section.blocks} />
             </div>
           ))}
         </div>
-        <form
-          id="enquiry"
-          method="post"
-          noValidate
-          onSubmit={prepare}
-          onChange={({ target }) => {
-            setDraft("");
-            setFailed(false);
-            const key =
-              target.name === "channel"
-                ? "contact"
-                : target.name === "service"
-                  ? "city"
-                  : target.name;
-            if (errors[key]) setErrors({ ...errors, [key]: undefined });
-          }}
-        >
-          {!ready && (
+        <form id="enquiry" method="post" noValidate onSubmit={prepare}>
+          {!ready ? (
             <div className="form basic-contact">
               <h2 className="full">{form.title}</h2>
-              <a className="btn full" href={contacts[1].href}>
+              <a className="btn full" href={contacts.queries.href}>
                 Enquire by email <Icon name="mail" />
               </a>
             </div>
-          )}
-          <fieldset className="form" disabled={!ready}>
-            <h2 className="full">{form.title}</h2>
-            <label className="full">
-              {topic[0]}
-              <select
-                name="service"
-                value={service}
-                onChange={(e) => {
-                  choose(e.target.value);
-                  setOrigin("");
-                }}
+          ) : (
+            <fieldset className="form">
+              <h2 className="full">{form.title}</h2>
+              <div
+                role="group"
+                aria-label="Assessment type"
+                className="full type-switch"
               >
-                {topics.map((t) => (
-                  <option key={t}>{t}</option>
+                {Object.entries(titles).map(([k, title]) => (
+                  <button
+                    key={k}
+                    type="button"
+                    aria-pressed={service === k}
+                    onClick={() => {
+                      if (k !== service) {
+                        setService(k);
+                        setErrors({});
+                        setDraft("");
+                        setOrigin("");
+                      }
+                    }}
+                  >
+                    {title}
+                  </button>
                 ))}
-              </select>
-            </label>
-            {origin && (
-              <p className="full origin">
-                Regarding {origin}{" "}
-                <button
-                  type="button"
-                  onClick={() => {
-                    setOrigin("");
-                    setDraft("");
-                    setFailed(false);
-                  }}
-                >
-                  Remove
-                </button>
-              </p>
-            )}
-            <label className={city ? "" : "full"}>
-              {name[0]}
-              <input
-                required
-                autoComplete="name"
-                {...fieldProps("name")}
-                maxLength={80}
-                pattern=".*\S.*"
-              />
-              {errorFor("name")}
-            </label>
-            {city && (
-              <label>
-                {where[0]}
-                <input
-                  required
-                  {...fieldProps("city")}
-                  value={details.city}
-                  onChange={(e) => remember("city", e.target.value)}
-                  autoComplete="address-level2"
-                  maxLength={70}
-                  pattern=".*\S.*"
-                />
-                {errorFor("city")}
-              </label>
-            )}
-            <label>
-              {how[0]}
-              <select
-                name="channel"
-                value={channel}
-                onChange={(e) => setChannel(e.target.value)}
-              >
-                <option>Email</option>
-                <option>Phone</option>
-              </select>
-            </label>
-            <label>
-              {channel}
-              <input
-                key={channel}
-                type={channel === "Email" ? "email" : "tel"}
-                pattern={channel === "Phone" ? phonePattern : emailPattern}
-                {...fieldProps("contact")}
-                value={details[channel]}
-                onChange={(e) => remember(channel, e.target.value)}
-                autoComplete={channel === "Email" ? "email" : "tel"}
-                required
-                maxLength={100}
-              />
-              {errorFor("contact")}
-            </label>
-            <label className="full">
-              {message[0]}
-              <textarea
-                {...fieldProps("message")}
-                rows={4}
-                placeholder={message[1]}
-                required
-                maxLength={600}
-                onInput={(e) =>
-                  e.currentTarget.setCustomValidity(
-                    e.currentTarget.value.trim()
-                      ? ""
-                      : "Please describe your question.",
-                  )
-                }
-              />
-              {errorFor("message")}
-            </label>
-            <div className="full">
-              <label className="consent">
-                <input type="checkbox" required {...fieldProps("consent")} />
-                {form.consent}
-              </label>
-              {errorFor("consent")}
-            </div>
-            <p className="full demo-note">
-              This preview opens a draft in your email app. Review it and send
-              it there. The website doesn’t store your details.
-            </p>
-            <button type="submit" className="btn full">
-              {form.button}
-              <Icon name="mail" size={17} />
-            </button>
-            <div className="full draft" role="status">
-              {draft && (
-                <Draft
-                  body={draft}
-                  contacts={contacts}
-                  failed={failed}
-                  failure={form.failure}
-                />
+              </div>
+              {origin && (
+                <p className="full origin">
+                  Regarding {origin}{" "}
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setOrigin("");
+                      setDraft("");
+                    }}
+                  >
+                    Remove
+                  </button>
+                </p>
               )}
-            </div>
-          </fieldset>
+              <p className="full">
+                Fields marked * are required. Add a mobile number or an email
+                address so we can respond.
+              </p>
+              {identity.map(field)}
+              <details className="full more-fields" key={service}>
+                <summary>
+                  {service === "Funding"
+                    ? "Funding details"
+                    : "Project and investment details"}{" "}
+                  (optional)
+                  <Icon name="plus" />
+                </summary>
+                <div>{detail.map(field)}</div>
+              </details>
+              {field(message)}
+              <div className="full">
+                <label className="consent">
+                  <input
+                    type="checkbox"
+                    required
+                    {...aria("consent")}
+                    checked={!!data.consent}
+                    onChange={onChange}
+                  />
+                  {form.consent} *
+                </label>
+                {error("consent")}
+              </div>
+              <p className="full demo-note">
+                This form prepares an email on your device. Please omit account
+                numbers and personal documents.
+              </p>
+              <button type="submit" className="btn full">
+                {form.button}
+                <Icon name="mail" size={17} />
+              </button>
+              {draft && (
+                <Draft body={draft} contacts={contacts} subject={subject} />
+              )}
+            </fieldset>
+          )}
         </form>
       </div>
     </Section>

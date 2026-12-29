@@ -1,21 +1,21 @@
 import React from "react";
 import { Header, Footer, Context, Section, Button, topicFor } from "./ui.jsx";
-import { Home, Article, FAQ, About, Process, Opening } from "./pages.jsx";
+import { Home, Article, FAQ, Process, Opening } from "./pages.jsx";
+import { mountPageMotion } from "./motion.js";
 import { Contact } from "./contact.jsx";
 
 export function App({ page, shared }) {
   // Before hydration, use native links and disclosures that also work without JS.
   const [ready, setReady] = React.useState(false);
   React.useEffect(() => setReady(true), []);
-  const Body =
-    { 35: Article, 36: About, 37: Process, 41: FAQ, 42: Contact }[page.id] ||
-    Article;
+  React.useEffect(mountPageMotion, []);
+  const Body = { 37: Process, 41: FAQ, 42: Contact }[page.id] || Article;
   const service = topicFor(page);
   const enquiry =
     page.id === 42
       ? "#enquiry"
       : "/contact/" +
-        (service === "Help me decide"
+        (service === "General"
           ? ""
           : "?service=" + service + "&from=" + page.id);
   return (
